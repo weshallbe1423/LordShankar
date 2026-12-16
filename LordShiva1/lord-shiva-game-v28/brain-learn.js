@@ -127,14 +127,29 @@ if(i>0){const prev=history[i-1];const pP=C.sp(prev.openPanel),pC=C.sp(prev.close
 if(i>1){const p1=C.sp(history[i-1].openPanel),p2=C.sp(history[i-2].openPanel);if(p1&&p1===p2){const k='same2';if(!wb.favorable[k])wb.favorable[k]={h:0,t:0};wb.favorable[k].t++;if(p1===aP)wb.favorable[k].h++}}
 }
 }
+function lowerBoundDate(rows,dateMs){
+let lo=0,hi=rows.length;
+while(lo<hi){const mid=(lo+hi)>>1;if(C.ms(rows[mid].date)<dateMs)lo=mid+1;else hi=mid}
+return lo;
+}
+function latestBefore(rows,dateMs){
+const i=lowerBoundDate(rows,dateMs);
+return i?rows[i-1]:null;
+}
+function onDate(rows,dateMs){
+const i=lowerBoundDate(rows,dateMs);
+return i<rows.length&&C.ms(rows[i].date)===dateMs?rows[i]:null;
+}
 function crossMarketLearn(brain,market,date,bm){
 const key='xMkt|'+market;if(!brain.crossMkt[key])brain.crossMkt[key]={pairs:{}};
 const mi=MKTS.indexOf(market);
+if(mi<0||!bm[market])return;
+const dateMs=C.ms(date),cur=onDate(bm[market],dateMs);
+if(!cur)return;
 for(let j=0;j<mi;j++){
 const pm=MKTS[j];if(!bm[pm])continue;
-const prior=bm[pm].filter(x=>C.ms(x.date)<C.ms(date)).pop();if(!prior)continue;
+const prior=latestBefore(bm[pm],dateMs);if(!prior)continue;
 const pa=C.ank(prior.openPanel);
-const cur=bm[market].find(x=>x.date===date);if(!cur)continue;
 const ca=C.ank(cur.openPanel);
 if(pa!==null&&ca!==null){const pk=pm+'|'+pa+'->'+ca;if(!brain.crossMkt[key].pairs[pk])brain.crossMkt[key].pairs[pk]={h:0,t:0};brain.crossMkt[key].pairs[pk].t++;if(pa===ca)brain.crossMkt[key].pairs[pk].h++}
 }
@@ -142,13 +157,26 @@ if(pa!==null&&ca!==null){const pk=pm+'|'+pa+'->'+ca;if(!brain.crossMkt[key].pair
 function crossMarketBoost(brain,market,date,bm){
 const boost={};const key='xMkt|'+market;if(!brain.crossMkt[key])return boost;
 const mi=MKTS.indexOf(market);
+if(mi<0)return boost;
+const dateMs=C.ms(date),pairs=brain.crossMkt[key].pairs||{};
 for(let j=0;j<mi;j++){
 const pm=MKTS[j];if(!bm[pm])continue;
-const prior=bm[pm].filter(x=>C.ms(x.date)<C.ms(date)).pop();if(!prior)continue;
+const prior=latestBefore(bm[pm],dateMs);if(!prior)continue;
 const pa=C.ank(prior.openPanel);if(pa===null)continue;
-const pk=pm+'|'+pa+'->'+pa;const p=brain.crossMkt[key].pairs[pk];
-if(p&&p.t>20){const rate=p.h/p.t;if(rate>0.15){for(const panel of(A2P[pa]||[]))boost[panel]=(boost[panel]||0)+rate*5}}
+let total=0;
+for(let ca=0;ca<10;ca++){const p=pairs[pm+'|'+pa+'->'+ca];if(p)total+=p.t||0}
+if(total<=20)continue;
+for(let ca=0;ca<10;ca++){
+const p=pairs[pm+'|'+pa+'->'+ca];if(!p)continue;
+const rate=p.t/total;
+if(rate>0.15)for(const panel of(A2P[ca]||[]))boost[panel]=(boost[panel]||0)+rate*5;
+}
 }
 return boost;
 }
-module.exports={Brain,walkBackwardAnalysis,crossMarketLearn,crossMarketBoost};
+function persistedMarketState(persisted,market){
+if(!persisted)return null;
+if(persisted.markets)return persisted.markets[market]||null;
+return persisted;
+}
+module.exports={Brain,walkBackwardAnalysis,crossMarketLearn,crossMarketBoost,persistedMarketState};

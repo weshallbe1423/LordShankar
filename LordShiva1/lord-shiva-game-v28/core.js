@@ -32,10 +32,20 @@ ms(ds){const[d,m,y]=ds.split('/').map(x=>+x);return new Date(y,m-1,d).getTime()}
 tr(){return{CUT:v=>[...v].map(d=>(+d+5)%10).join(''),FWD_1:v=>[...v].map(d=>(+d+1)%10).join(''),BWD_1:v=>[...v].map(d=>(+d+9)%10).join(''),ROT_L:v=>v.slice(1)+v[0],ROT_R:v=>v.slice(-1)+v.slice(0,-1),SWAP_12:v=>v[1]+v[0]+v[2],SWAP_23:v=>v[0]+v[2]+v[1],SWAP_13:v=>v[2]+v[1]+v[0],FWD_2:v=>[...v].map(d=>(+d+2)%10).join(''),BWD_2:v=>[...v].map(d=>(+d+8)%10).join('')}}
 };
 class LE{
-constructor(){this.lines=[];this.pc={}}
+constructor(){this.lines=[];this.pc={};this.bySource={};this.byKey={};this.gaps=new Set()}
 pk(l){return l.type+'|g'+l.gap+'|'+l.source+'|'+l.targetValue}
-al(l){this.lines.push(l);const k=this.pk(l);this.pc[k]=(this.pc[k]||0)+1}
+al(l){
+this.lines.push(l);
+const k=this.pk(l);this.pc[k]=(this.pc[k]||0)+1;
+const sourceKey=l.type+'|g'+l.gap+'|'+l.source;
+if(!this.bySource[sourceKey])this.bySource[sourceKey]=[];
+this.bySource[sourceKey].push(l);
+if(!this.byKey[k])this.byKey[k]=[];
+this.byKey[k].push(C.ms(l.tgtDate));
+this.gaps.add(l.gap);
+}
 build(h){
+this.lines=[];this.pc={};this.bySource={};this.byKey={};this.gaps=new Set();
 const f=h.map(r=>{const p=C.sp(r.openPanel);if(!p)return null;const c=r.closePanel&&C.ok(r.closePanel)?C.sp(r.closePanel):null;return{p,c,ank:C.ank(p),fam:C.fam(p),jodi:r.jodi,date:r.date}}).filter(x=>x);
 const T=C.tr();
 for(const gap of[1,2,3,5,7,14,21])for(let i=0;i+gap<f.length;i++){
@@ -51,20 +61,32 @@ for(const gd of[3,5,7,14,21])for(let i=0;i<f.length;i++){
 const tgt=C.add(f[i].date,gd);
 for(let j=i+1;j<f.length;j++){if(f[j].date===tgt){if(f[i].p===f[j].p)this.al({type:'CALENDAR_GAP',gap:gd,source:f[i].p,targetValue:f[j].p,field:'openPanel',srcDate:f[i].date,tgtDate:f[j].date});break}if(C.ms(f[j].date)>C.ms(tgt))break}
 }
+for(const dates of Object.values(this.byKey))dates.sort((a,b)=>a-b);
+return this;
 }
 predict(h,gapFilter=1){
 if(h.length<2)return[];
 const last=h[h.length-1],lp=C.sp(last.openPanel);if(!lp)return[];
-const la=C.ank(lp),lf=C.fam(lp),T=C.tr(),out=[];
-for(const l of this.lines){
-if(gapFilter!==null&&l.gap!==gapFilter)continue;
+const cutoff=C.ms(last.date),la=C.ank(lp),lf=C.fam(lp),T=C.tr(),out=[],candidates=new Set();
+const gaps=gapFilter===null?this.gaps:[gapFilter];
+const add=(type,source)=>{for(const gap of gaps){const lines=this.bySource[type+'|g'+gap+'|'+source]||[];for(const line of lines)candidates.add(line)}};
+add('SLIDING_PANEL',lp);add('ONE_DROP',lp);add('CALENDAR_GAP',lp);
+add('SLIDING_ANK',la);add('SLIDING_FAMILY',lf);add('SLIDING_JODI',last.jodi);
+for(const tn of Object.keys(T))add('JUMP_'+tn,lp);
+for(const l of candidates){
+const targetMs=C.ms(l.tgtDate);
+if(!Number.isFinite(targetMs)||targetMs>cutoff)continue;
 let trig=false;
 if(l.type==='SLIDING_PANEL'||l.type==='ONE_DROP'||l.type==='CALENDAR_GAP'){if(l.source===lp)trig=true}
 else if(l.type==='SLIDING_ANK'&&l.source===la)trig=true;
 else if(l.type==='SLIDING_FAMILY'&&l.source===lf)trig=true;
 else if(l.type==='SLIDING_JODI'&&l.source===last.jodi)trig=true;
-else if(l.type.startsWith('JUMP_')&&l.transform){const tf=T[l.transform];if(tf&&l.targetValue===tf(lp))trig=true}
-if(trig){const cnt=this.pc[this.pk(l)]||1;out.push({...l,confidence:Math.min(cnt/10,1)})}
+else if(l.type.startsWith('JUMP_')&&l.transform){const tf=T[l.transform];if(tf&&l.source===lp&&l.targetValue===tf(lp))trig=true}
+if(!trig)continue;
+const dates=this.byKey[this.pk(l)]||[];
+let lo=0,hi=dates.length;
+while(lo<hi){const mid=(lo+hi)>>1;if(dates[mid]<=cutoff)lo=mid+1;else hi=mid}
+if(lo)out.push({...l,confidence:Math.min(lo/10,1)});
 }
 return out;
 }

@@ -1,13 +1,16 @@
 ﻿const {C,LE,PatternLib,Profit,METRICS,SIGS,PAYOUT,CFG,A2P,ALL,LINETYPES,DW,JTC,BRAIN_FILE,OUT_DIR,MKTS,BOOT,loadAll,nD,pR,nP,nJ,parseAll} = require('./core');
-const {Brain,walkBackwardAnalysis,crossMarketLearn,crossMarketBoost} = require('./brain-learn');
+const {Brain,walkBackwardAnalysis,crossMarketLearn,crossMarketBoost,persistedMarketState} = require('./brain-learn');
 const fs = require('fs'),path = require('path');
 (async()=>{
 const t0=Date.now();
+const percentage=(value,total,digits=1)=>(total?value*100/total:0).toFixed(digits);
 console.log('='.repeat(60));
 console.log('LORD SHIVA GAME v28.1 — COMPLETE BRAIN');
 console.log('='.repeat(60));
 const persisted=Brain.load();
-console.log(persisted?'[Brain] Loaded (run '+(persisted.runs+1)+')':'[Brain] Fresh start');
+const runNumber=(persisted&&persisted.runs||0)+1;
+const marketBrains={...(persisted&&persisted.markets||{})};
+console.log(persisted?'[Brain] Loaded (run '+runNumber+')':'[Brain] Fresh start');
 console.log('[1/4] Loading HTML...');
 const bm=loadAll();
 console.log('  Markets: '+Object.keys(bm).length);
@@ -15,7 +18,7 @@ console.log('[2/4] Walk-backward analysis...');
 const results=[];
 for(const m of MKTS){
 if(!bm[m]){results.push({market:m,chart:[],note:'no data'});continue}
-const br=new Brain(persisted);
+const br=new Brain(persistedMarketState(persisted,m));
 for(let i=0;i<Math.min(BOOT,bm[m].length);i++)br.add(bm[m][i]);
 walkBackwardAnalysis(bm[m],br);
 results.push({market:m,brain:br,history:bm[m]});
@@ -44,8 +47,7 @@ br.add(tg);
 }
 r.chart=chart;r.auditTotals=auditT;
 for(const row of chart)for(const k of Object.keys(auditT))if(row.audit[k])auditT[k]++;
-const le2=new LE();le2.build(h);
-const lineSigs=le2.predict(h);
+const lineSigs=le.predict(h);
 const V=br.votes(lineSigs);
 let set=br.buildSet(V);
 set=br.imagine(set,V);
@@ -55,13 +57,14 @@ r.nextDate=C.add(br.st.date,1);r.nextSet=set;r.lastDate=br.st.date;r.cons=br.con
 r.integrity=br.integrity(set);
 r.nextConf=Object.fromEntries(METRICS.map(m=>[m,br.scoreMetricConfidence(m,set)]));
 r.nbPred=br.bayesPredict(V);
-br.save();
+marketBrains[r.market]=br.toJSON();
 console.log('  '+r.market.padEnd(18)+' '+String(chart.length).padStart(4)+'d · 50%cov='+auditT.fieldCoverage50);
 }
+fs.writeFileSync(BRAIN_FILE,JSON.stringify({version:2,runs:runNumber,markets:marketBrains,updated:new Date().toISOString()},null,2));
 console.log('[4/4] Writing report...');
 const md=[];
 md.push('# Lord Shiva Game v28.1 — Complete Brain Report');md.push('');
-md.push('**Generated:** '+new Date().toISOString());md.push('**Run #'+(persisted?persisted.runs+1:1)+'**');md.push('');
+md.push('**Generated:** '+new Date().toISOString());md.push('**Run #'+runNumber+'**');md.push('');
 md.push('## Confidence Score Legend');
 md.push('- **HIGH** (≥60): strong multi-signal agreement');
 md.push('- **MED** (35-59): moderate signals');
@@ -75,10 +78,10 @@ const ov={t:0,fieldCoverage50:0,openPanelExact:0,openPanelFamily:0,closePanelExa
 for(const r of results){
 if(!r.chart||!r.chart.length)continue;
 const t=r.chart.length;const c=r.auditTotals;
-md.push('| '+r.market+' | '+t+' | '+c.fieldCoverage50+' ('+(c.fieldCoverage50/t*100).toFixed(1)+'%) | '+c.openPanelExact+' | '+c.openPanelFamily+' | '+c.closePanelExact+' | '+c.closePanelFamily+' | '+c.openAnkMatch+' | '+c.closeAnkMatch+' | '+c.jodiMatch+' | '+c.openCPMatch+' | '+c.closeCPMatch+' | '+c.half50Match+' | '+c.full100Match+' |');
+md.push('| '+r.market+' | '+t+' | '+c.fieldCoverage50+' ('+percentage(c.fieldCoverage50,t)+'%) | '+c.openPanelExact+' | '+c.openPanelFamily+' | '+c.closePanelExact+' | '+c.closePanelFamily+' | '+c.openAnkMatch+' | '+c.closeAnkMatch+' | '+c.jodiMatch+' | '+c.openCPMatch+' | '+c.closeCPMatch+' | '+c.half50Match+' | '+c.full100Match+' |');
 for(const k of Object.keys(ov))ov[k]+=c[k]||0;ov.t+=t;
 }
-md.push('| **TOTAL** | '+ov.t+' | '+ov.fieldCoverage50+' ('+(ov.fieldCoverage50/ov.t*100).toFixed(1)+'%) | '+ov.openPanelExact+' | '+ov.openPanelFamily+' | '+ov.closePanelExact+' | '+ov.closePanelFamily+' | '+ov.openAnkMatch+' | '+ov.closeAnkMatch+' | '+ov.jodiMatch+' | '+ov.openCPMatch+' | '+ov.closeCPMatch+' | '+ov.half50Match+' | '+ov.full100Match+' |');
+md.push('| **TOTAL** | '+ov.t+' | '+ov.fieldCoverage50+' ('+percentage(ov.fieldCoverage50,ov.t)+'%) | '+ov.openPanelExact+' | '+ov.openPanelFamily+' | '+ov.closePanelExact+' | '+ov.closePanelFamily+' | '+ov.openAnkMatch+' | '+ov.closeAnkMatch+' | '+ov.jodiMatch+' | '+ov.openCPMatch+' | '+ov.closeCPMatch+' | '+ov.half50Match+' | '+ov.full100Match+' |');
 md.push('');
 md.push('## Today Predictions (with Confidence)');md.push('');
 for(const r of results){
@@ -109,7 +112,7 @@ fs.writeFileSync(path.join(OUT_DIR,'v28-today.json'),JSON.stringify(today,null,2
 console.log('');
 console.log('='.repeat(60));
 console.log('COVERAGE ('+ov.t+' days):');
-console.log('  Fields≥50% (4+): '+ov.fieldCoverage50+' ('+(ov.fieldCoverage50/ov.t*100).toFixed(2)+'%)');
+console.log('  Fields≥50% (4+): '+ov.fieldCoverage50+' ('+percentage(ov.fieldCoverage50,ov.t,2)+'%)');
 console.log('  Open exact: '+ov.openPanelExact+' · Open family: '+ov.openPanelFamily);
 console.log('  Close exact: '+ov.closePanelExact+' · Close family: '+ov.closePanelFamily);
 console.log('  OAnk: '+ov.openAnkMatch+' · CAnk: '+ov.closeAnkMatch);
