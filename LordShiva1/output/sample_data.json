@@ -1,0 +1,708 @@
+{
+  "exportedAt": "2026-10-20T03:00:05.847Z",
+  "totalRecords": 32857,
+  "totalUnique": 32817,
+  "sampleSize": 100,
+  "records": [
+    {
+      "date": "22/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "900",
+      "jodi": "91",
+      "closePanel": "470"
+    },
+    {
+      "date": "23/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "590",
+      "jodi": "40",
+      "closePanel": "118"
+    },
+    {
+      "date": "24/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "299",
+      "jodi": "03",
+      "closePanel": "346"
+    },
+    {
+      "date": "25/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "990",
+      "jodi": "80",
+      "closePanel": "118"
+    },
+    {
+      "date": "26/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "380",
+      "jodi": "10",
+      "closePanel": "145"
+    },
+    {
+      "date": "27/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "678",
+      "jodi": "16",
+      "closePanel": "268"
+    },
+    {
+      "date": "29/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "234",
+      "jodi": "99",
+      "closePanel": "450"
+    },
+    {
+      "date": "30/06/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "559",
+      "jodi": "97",
+      "closePanel": "269"
+    },
+    {
+      "date": "01/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "350",
+      "jodi": "81",
+      "closePanel": "236"
+    },
+    {
+      "date": "02/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "388",
+      "jodi": "90",
+      "closePanel": "370"
+    },
+    {
+      "date": "03/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "990",
+      "jodi": "89",
+      "closePanel": "577"
+    },
+    {
+      "date": "04/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "237",
+      "jodi": "20",
+      "closePanel": "235"
+    },
+    {
+      "date": "06/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "234",
+      "jodi": "95",
+      "closePanel": "690"
+    },
+    {
+      "date": "07/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "266",
+      "jodi": "42",
+      "closePanel": "237"
+    },
+    {
+      "date": "08/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "470",
+      "jodi": "13",
+      "closePanel": "238"
+    },
+    {
+      "date": "09/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "169",
+      "jodi": "63",
+      "closePanel": "256"
+    },
+    {
+      "date": "10/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "349",
+      "jodi": "66",
+      "closePanel": "150"
+    },
+    {
+      "date": "11/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "348",
+      "jodi": "56",
+      "closePanel": "367"
+    },
+    {
+      "date": "13/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "779",
+      "jodi": "36",
+      "closePanel": "114"
+    },
+    {
+      "date": "14/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "588",
+      "jodi": "10",
+      "closePanel": "668"
+    },
+    {
+      "date": "15/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "200",
+      "jodi": "25",
+      "closePanel": "249"
+    },
+    {
+      "date": "16/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "158",
+      "jodi": "41",
+      "closePanel": "227"
+    },
+    {
+      "date": "17/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "446",
+      "jodi": "40",
+      "closePanel": "389"
+    },
+    {
+      "date": "18/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "460",
+      "jodi": "06",
+      "closePanel": "240"
+    },
+    {
+      "date": "20/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "169",
+      "jodi": "63",
+      "closePanel": "355"
+    },
+    {
+      "date": "21/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "270",
+      "jodi": "93",
+      "closePanel": "337"
+    },
+    {
+      "date": "22/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "259",
+      "jodi": "64",
+      "closePanel": "338"
+    },
+    {
+      "date": "23/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "678",
+      "jodi": "13",
+      "closePanel": "346"
+    },
+    {
+      "date": "24/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "148",
+      "jodi": "35",
+      "closePanel": "357"
+    },
+    {
+      "date": "25/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "557",
+      "jodi": "79",
+      "closePanel": "289"
+    },
+    {
+      "date": "27/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "260",
+      "jodi": "81",
+      "closePanel": "579"
+    },
+    {
+      "date": "28/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "246",
+      "jodi": "25",
+      "closePanel": "690"
+    },
+    {
+      "date": "29/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "190",
+      "jodi": "03",
+      "closePanel": "689"
+    },
+    {
+      "date": "30/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "690",
+      "jodi": "51",
+      "closePanel": "137"
+    },
+    {
+      "date": "31/07/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "790",
+      "jodi": "60",
+      "closePanel": "280"
+    },
+    {
+      "date": "01/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "146",
+      "jodi": "17",
+      "closePanel": "359"
+    },
+    {
+      "date": "03/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "890",
+      "jodi": "73",
+      "closePanel": "166"
+    },
+    {
+      "date": "04/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "158",
+      "jodi": "45",
+      "closePanel": "780"
+    },
+    {
+      "date": "05/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "169",
+      "jodi": "60",
+      "closePanel": "479"
+    },
+    {
+      "date": "06/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "379",
+      "jodi": "91",
+      "closePanel": "380"
+    },
+    {
+      "date": "07/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "480",
+      "jodi": "28",
+      "closePanel": "350"
+    },
+    {
+      "date": "08/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "489",
+      "jodi": "15",
+      "closePanel": "249"
+    },
+    {
+      "date": "10/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "570",
+      "jodi": "26",
+      "closePanel": "259"
+    },
+    {
+      "date": "11/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "179",
+      "jodi": "77",
+      "closePanel": "340"
+    },
+    {
+      "date": "12/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "890",
+      "jodi": "73",
+      "closePanel": "157"
+    },
+    {
+      "date": "13/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "688",
+      "jodi": "27",
+      "closePanel": "278"
+    },
+    {
+      "date": "14/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "557",
+      "jodi": "71",
+      "closePanel": "489"
+    },
+    {
+      "date": "17/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "127",
+      "jodi": "03",
+      "closePanel": "148"
+    },
+    {
+      "date": "18/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "556",
+      "jodi": "63",
+      "closePanel": "580"
+    },
+    {
+      "date": "19/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "149",
+      "jodi": "46",
+      "closePanel": "556"
+    },
+    {
+      "date": "20/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "126",
+      "jodi": "90",
+      "closePanel": "127"
+    },
+    {
+      "date": "21/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "400",
+      "jodi": "41",
+      "closePanel": "588"
+    },
+    {
+      "date": "22/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "445",
+      "jodi": "32",
+      "closePanel": "589"
+    },
+    {
+      "date": "24/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "567",
+      "jodi": "81",
+      "closePanel": "380"
+    },
+    {
+      "date": "25/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "266",
+      "jodi": "48",
+      "closePanel": "440"
+    },
+    {
+      "date": "26/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "119",
+      "jodi": "17",
+      "closePanel": "269"
+    },
+    {
+      "date": "27/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "235",
+      "jodi": "03",
+      "closePanel": "346"
+    },
+    {
+      "date": "28/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "137",
+      "jodi": "19",
+      "closePanel": "900"
+    },
+    {
+      "date": "29/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "135",
+      "jodi": "92",
+      "closePanel": "246"
+    },
+    {
+      "date": "31/08/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "380",
+      "jodi": "15",
+      "closePanel": "366"
+    },
+    {
+      "date": "01/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "360",
+      "jodi": "90",
+      "closePanel": "280"
+    },
+    {
+      "date": "02/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "270",
+      "jodi": "97",
+      "closePanel": "377"
+    },
+    {
+      "date": "03/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "660",
+      "jodi": "21",
+      "closePanel": "146"
+    },
+    {
+      "date": "04/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "230",
+      "jodi": "53",
+      "closePanel": "247"
+    },
+    {
+      "date": "05/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "379",
+      "jodi": "92",
+      "closePanel": "589"
+    },
+    {
+      "date": "07/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "259",
+      "jodi": "67",
+      "closePanel": "133"
+    },
+    {
+      "date": "08/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "259",
+      "jodi": "60",
+      "closePanel": "488"
+    },
+    {
+      "date": "09/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "233",
+      "jodi": "84",
+      "closePanel": "158"
+    },
+    {
+      "date": "10/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "280",
+      "jodi": "08",
+      "closePanel": "369"
+    },
+    {
+      "date": "11/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "348",
+      "jodi": "58",
+      "closePanel": "125"
+    },
+    {
+      "date": "12/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "389",
+      "jodi": "04",
+      "closePanel": "257"
+    },
+    {
+      "date": "14/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "158",
+      "jodi": "45",
+      "closePanel": "889"
+    },
+    {
+      "date": "16/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "244",
+      "jodi": "05",
+      "closePanel": "230"
+    },
+    {
+      "date": "17/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "357",
+      "jodi": "52",
+      "closePanel": "237"
+    },
+    {
+      "date": "18/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "178",
+      "jodi": "61",
+      "closePanel": "137"
+    },
+    {
+      "date": "19/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "245",
+      "jodi": "16",
+      "closePanel": "178"
+    },
+    {
+      "date": "21/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "369",
+      "jodi": "83",
+      "closePanel": "247"
+    },
+    {
+      "date": "22/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "678",
+      "jodi": "12",
+      "closePanel": "480"
+    },
+    {
+      "date": "23/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "228",
+      "jodi": "28",
+      "closePanel": "350"
+    },
+    {
+      "date": "24/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "178",
+      "jodi": "62",
+      "closePanel": "660"
+    },
+    {
+      "date": "25/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "589",
+      "jodi": "29",
+      "closePanel": "478"
+    },
+    {
+      "date": "26/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "566",
+      "jodi": "74",
+      "closePanel": "257"
+    },
+    {
+      "date": "28/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "156",
+      "jodi": "26",
+      "closePanel": "358"
+    },
+    {
+      "date": "29/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "250",
+      "jodi": "76",
+      "closePanel": "169"
+    },
+    {
+      "date": "30/09/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "256",
+      "jodi": "30",
+      "closePanel": "280"
+    },
+    {
+      "date": "01/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "699",
+      "jodi": "48",
+      "closePanel": "260"
+    },
+    {
+      "date": "02/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "590",
+      "jodi": "49",
+      "closePanel": "180"
+    },
+    {
+      "date": "03/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "360",
+      "jodi": "99",
+      "closePanel": "478"
+    },
+    {
+      "date": "05/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "479",
+      "jodi": "02",
+      "closePanel": "138"
+    },
+    {
+      "date": "06/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "336",
+      "jodi": "22",
+      "closePanel": "138"
+    },
+    {
+      "date": "07/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "788",
+      "jodi": "34",
+      "closePanel": "158"
+    },
+    {
+      "date": "08/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "670",
+      "jodi": "33",
+      "closePanel": "580"
+    },
+    {
+      "date": "09/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "179",
+      "jodi": "71",
+      "closePanel": "380"
+    },
+    {
+      "date": "10/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "177",
+      "jodi": "57",
+      "closePanel": "179"
+    },
+    {
+      "date": "12/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "299",
+      "jodi": "03",
+      "closePanel": "580"
+    },
+    {
+      "date": "13/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "335",
+      "jodi": "19",
+      "closePanel": "270"
+    },
+    {
+      "date": "14/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "246",
+      "jodi": "24",
+      "closePanel": "167"
+    },
+    {
+      "date": "15/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "136",
+      "jodi": "01",
+      "closePanel": "399"
+    },
+    {
+      "date": "16/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "377",
+      "jodi": "78",
+      "closePanel": "567"
+    },
+    {
+      "date": "17/10/2026",
+      "marketName": "TIME BAZAR",
+      "openPanel": "126",
+      "jodi": "95",
+      "closePanel": "159"
+    }
+  ]
+}

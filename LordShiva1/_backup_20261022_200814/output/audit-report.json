@@ -1,0 +1,255 @@
+{
+  "generatedAt": "2026-10-21T15:15:29.962Z",
+  "version": "v16.1-audit",
+  "dataIsolation": {
+    "issues": [
+      "High cross-market duplicates: 690 (likely same result reported by multiple sources, not a bug)"
+    ],
+    "dateRanges": {
+      "KALYAN": {
+        "min": "31/12/2012",
+        "max": "19/10/2026",
+        "count": 4090
+      },
+      "MAIN BAZAR": {
+        "min": "28/12/2015",
+        "max": "19/10/2026",
+        "count": 2648
+      },
+      "MILAN DAY": {
+        "min": "24/12/2018",
+        "max": "19/10/2026",
+        "count": 2452
+      },
+      "MILAN NIGHT": {
+        "min": "24/12/2018",
+        "max": "19/10/2026",
+        "count": 2310
+      },
+      "MUMBAI MORNING": {
+        "min": "13/03/2017",
+        "max": "19/10/2026",
+        "count": 3358
+      },
+      "PUNA BAZAR": {
+        "min": "01/04/2019",
+        "max": "19/10/2026",
+        "count": 2560
+      },
+      "RAJDHANI DAY": {
+        "min": "06/05/2013",
+        "max": "19/10/2026",
+        "count": 4059
+      },
+      "RAJDHANI NIGHT": {
+        "min": "11/07/2016",
+        "max": "19/10/2026",
+        "count": 2600
+      },
+      "SRIDEVI": {
+        "min": "05/03/2018",
+        "max": "19/10/2026",
+        "count": 3081
+      },
+      "SRIDEVI NIGHT": {
+        "min": "28/01/2019",
+        "max": "19/10/2026",
+        "count": 2755
+      },
+      "TIME BAZAR": {
+        "min": "21/08/2017",
+        "max": "19/10/2026",
+        "count": 2915
+      }
+    },
+    "cacheFiles": 0
+  },
+  "backtest": {
+    "window": {
+      "start": "19/09/2026",
+      "end": "19/10/2026"
+    },
+    "strategies": {
+      "random": {
+        "total": 296,
+        "panelHits": 2,
+        "panelRate": 0.006756756756756757,
+        "ankHits": 34,
+        "ankRate": 0.11486486486486487,
+        "famHits": 37,
+        "famRate": 0.125
+      },
+      "last-panel": {
+        "total": 296,
+        "panelHits": 0,
+        "panelRate": 0,
+        "ankHits": 31,
+        "ankRate": 0.10472972972972973,
+        "famHits": 22,
+        "famRate": 0.07432432432432433
+      },
+      "top-freq-30": {
+        "total": 296,
+        "panelHits": 2,
+        "panelRate": 0.006756756756756757,
+        "ankHits": 32,
+        "ankRate": 0.10810810810810811,
+        "famHits": 15,
+        "famRate": 0.05067567567567568
+      },
+      "top-freq-90": {
+        "total": 296,
+        "panelHits": 0,
+        "panelRate": 0,
+        "ankHits": 26,
+        "ankRate": 0.08783783783783784,
+        "famHits": 23,
+        "famRate": 0.0777027027027027
+      },
+      "same-dow-7": {
+        "total": 296,
+        "panelHits": 0,
+        "panelRate": 0,
+        "ankHits": 37,
+        "ankRate": 0.125,
+        "famHits": 23,
+        "famRate": 0.0777027027027027
+      },
+      "reverse-cut": {
+        "total": 296,
+        "panelHits": 0,
+        "panelRate": 0,
+        "ankHits": 28,
+        "ankRate": 0.0945945945945946,
+        "famHits": 29,
+        "famRate": 0.09797297297297297
+      }
+    }
+  },
+  "crossMarket": {
+    "totalPredictions": 296,
+    "sameMarketHits": 0,
+    "sameRate": 0,
+    "crossMarketHits": 16,
+    "crossRate": 0.05405405405405406,
+    "expectedCrossRate": 0.045454545454545456,
+    "ratio": 540.5405405405405,
+    "isBug": true,
+    "examples": [
+      {
+        "date": "19/09/2026",
+        "predFromA": "PUNA BAZAR",
+        "predPanel": "158",
+        "actualInB": "MUMBAI MORNING"
+      },
+      {
+        "date": "22/09/2026",
+        "predFromA": "SRIDEVI",
+        "predPanel": "469",
+        "actualInB": "RAJDHANI DAY"
+      },
+      {
+        "date": "25/09/2026",
+        "predFromA": "KALYAN",
+        "predPanel": "235",
+        "actualInB": "SRIDEVI NIGHT"
+      },
+      {
+        "date": "25/09/2026",
+        "predFromA": "MAIN BAZAR",
+        "predPanel": "156",
+        "actualInB": "RAJDHANI DAY"
+      },
+      {
+        "date": "25/09/2026",
+        "predFromA": "MAIN BAZAR",
+        "predPanel": "156",
+        "actualInB": "KALYAN"
+      },
+      {
+        "date": "28/09/2026",
+        "predFromA": "RAJDHANI DAY",
+        "predPanel": "249",
+        "actualInB": "PUNA BAZAR"
+      },
+      {
+        "date": "29/09/2026",
+        "predFromA": "SRIDEVI NIGHT",
+        "predPanel": "137",
+        "actualInB": "RAJDHANI NIGHT"
+      },
+      {
+        "date": "02/10/2026",
+        "predFromA": "TIME BAZAR",
+        "predPanel": "699",
+        "actualInB": "RAJDHANI DAY"
+      },
+      {
+        "date": "03/10/2026",
+        "predFromA": "MILAN DAY",
+        "predPanel": "234",
+        "actualInB": "KALYAN"
+      },
+      {
+        "date": "05/10/2026",
+        "predFromA": "SRIDEVI NIGHT",
+        "predPanel": "257",
+        "actualInB": "MILAN DAY"
+      },
+      {
+        "date": "08/10/2026",
+        "predFromA": "MAIN BAZAR",
+        "predPanel": "469",
+        "actualInB": "RAJDHANI NIGHT"
+      },
+      {
+        "date": "13/10/2026",
+        "predFromA": "MUMBAI MORNING",
+        "predPanel": "239",
+        "actualInB": "MAIN BAZAR"
+      },
+      {
+        "date": "16/10/2026",
+        "predFromA": "SRIDEVI",
+        "predPanel": "047",
+        "actualInB": "MILAN DAY"
+      },
+      {
+        "date": "16/10/2026",
+        "predFromA": "MUMBAI MORNING",
+        "predPanel": "257",
+        "actualInB": "RAJDHANI NIGHT"
+      },
+      {
+        "date": "19/10/2026",
+        "predFromA": "SRIDEVI",
+        "predPanel": "357",
+        "actualInB": "RAJDHANI DAY"
+      },
+      {
+        "date": "19/10/2026",
+        "predFromA": "MAIN BAZAR",
+        "predPanel": "159",
+        "actualInB": "KALYAN"
+      }
+    ]
+  },
+  "operator": {
+    "total": 31500,
+    "top1Rate": 0.005619047619047619,
+    "top5Rate": 0.028285714285714286,
+    "top1Lift": 1.2361904761904763,
+    "top5Lift": 1.2445714285714284
+  },
+  "verdict": {
+    "bestStrategy": "top-freq-30",
+    "bestRate": 0.006756756756756757,
+    "randomRate": 0.006756756756756757,
+    "lift": 1,
+    "crossMarketBug": true,
+    "operatorFavoursPopular": false,
+    "operatorDodgesPopular": false,
+    "signalExists": false,
+    "ceilingEstimate": 0.006756756756756757
+  }
+}

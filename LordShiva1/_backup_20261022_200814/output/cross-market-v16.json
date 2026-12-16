@@ -1,0 +1,222 @@
+{
+  "SRIDEVI→TIME BAZAR": {
+    "ankRate": 0.09866468842729971,
+    "samples": 2696
+  },
+  "SRIDEVI→PUNA BAZAR": {
+    "ankRate": 0.10007911392405064,
+    "samples": 2528
+  },
+  "SRIDEVI→MUMBAI MORNING": {
+    "ankRate": 0.10131268933019186,
+    "samples": 2971
+  },
+  "SRIDEVI→RAJDHANI DAY": {
+    "ankRate": 0.10440835266821345,
+    "samples": 2586
+  },
+  "SRIDEVI→MILAN DAY": {
+    "ankRate": 0.10256410256410256,
+    "samples": 2418
+  },
+  "SRIDEVI→KALYAN": {
+    "ankRate": 0.09924272618573136,
+    "samples": 2509
+  },
+  "SRIDEVI→SRIDEVI NIGHT": {
+    "ankRate": 0.07882310207046858,
+    "samples": 2753
+  },
+  "SRIDEVI→MILAN NIGHT": {
+    "ankRate": 0.0920648838228847,
+    "samples": 2281
+  },
+  "SRIDEVI→RAJDHANI NIGHT": {
+    "ankRate": 0.1000463177396943,
+    "samples": 2159
+  },
+  "SRIDEVI→MAIN BAZAR": {
+    "ankRate": 0.10228353948620361,
+    "samples": 2102
+  },
+  "TIME BAZAR→PUNA BAZAR": {
+    "ankRate": 0.10194174757281553,
+    "samples": 2266
+  },
+  "TIME BAZAR→MUMBAI MORNING": {
+    "ankRate": 0.10720441227163047,
+    "samples": 2901
+  },
+  "TIME BAZAR→RAJDHANI DAY": {
+    "ankRate": 0.09856035437430787,
+    "samples": 2709
+  },
+  "TIME BAZAR→MILAN DAY": {
+    "ankRate": 0.11587107303141575,
+    "samples": 2451
+  },
+  "TIME BAZAR→KALYAN": {
+    "ankRate": 0.1034095166729112,
+    "samples": 2669
+  },
+  "TIME BAZAR→SRIDEVI NIGHT": {
+    "ankRate": 0.10603520536462699,
+    "samples": 2386
+  },
+  "TIME BAZAR→MILAN NIGHT": {
+    "ankRate": 0.09358752166377816,
+    "samples": 2308
+  },
+  "TIME BAZAR→RAJDHANI NIGHT": {
+    "ankRate": 0.11224038886433937,
+    "samples": 2263
+  },
+  "TIME BAZAR→MAIN BAZAR": {
+    "ankRate": 0.10618279569892473,
+    "samples": 2232
+  },
+  "PUNA BAZAR→MUMBAI MORNING": {
+    "ankRate": 0.10225921521997622,
+    "samples": 2523
+  },
+  "PUNA BAZAR→RAJDHANI DAY": {
+    "ankRate": 0.09924343569203382,
+    "samples": 2247
+  },
+  "PUNA BAZAR→MILAN DAY": {
+    "ankRate": 0.09796999117387467,
+    "samples": 2266
+  },
+  "PUNA BAZAR→KALYAN": {
+    "ankRate": 0.10455159981973862,
+    "samples": 2219
+  },
+  "PUNA BAZAR→SRIDEVI NIGHT": {
+    "ankRate": 0.10288880094974277,
+    "samples": 2527
+  },
+  "PUNA BAZAR→MILAN NIGHT": {
+    "ankRate": 0.10292134831460674,
+    "samples": 2225
+  },
+  "PUNA BAZAR→RAJDHANI NIGHT": {
+    "ankRate": 0.1072,
+    "samples": 1875
+  },
+  "PUNA BAZAR→MAIN BAZAR": {
+    "ankRate": 0.09439050701186623,
+    "samples": 1854
+  },
+  "MUMBAI MORNING→RAJDHANI DAY": {
+    "ankRate": 0.0910049191848208,
+    "samples": 2846
+  },
+  "MUMBAI MORNING→MILAN DAY": {
+    "ankRate": 0.09803117309269893,
+    "samples": 2438
+  },
+  "MUMBAI MORNING→KALYAN": {
+    "ankRate": 0.10569395017793594,
+    "samples": 2810
+  },
+  "MUMBAI MORNING→SRIDEVI NIGHT": {
+    "ankRate": 0.09992458521870287,
+    "samples": 2652
+  },
+  "MUMBAI MORNING→MILAN NIGHT": {
+    "ankRate": 0.09229429690901175,
+    "samples": 2297
+  },
+  "MUMBAI MORNING→RAJDHANI NIGHT": {
+    "ankRate": 0.0989057239057239,
+    "samples": 2376
+  },
+  "MUMBAI MORNING→MAIN BAZAR": {
+    "ankRate": 0.10264054514480409,
+    "samples": 2348
+  },
+  "RAJDHANI DAY→MILAN DAY": {
+    "ankRate": 0.10428385980095196,
+    "samples": 2311
+  },
+  "RAJDHANI DAY→KALYAN": {
+    "ankRate": 0.10242792109256449,
+    "samples": 3954
+  },
+  "RAJDHANI DAY→SRIDEVI NIGHT": {
+    "ankRate": 0.11970613656006915,
+    "samples": 2314
+  },
+  "RAJDHANI DAY→MILAN NIGHT": {
+    "ankRate": 0.09575389948006932,
+    "samples": 2308
+  },
+  "RAJDHANI DAY→RAJDHANI NIGHT": {
+    "ankRate": 0.10504040015390535,
+    "samples": 2599
+  },
+  "RAJDHANI DAY→MAIN BAZAR": {
+    "ankRate": 0.0989010989010989,
+    "samples": 2639
+  },
+  "MILAN DAY→KALYAN": {
+    "ankRate": 0.10057344508160565,
+    "samples": 2267
+  },
+  "MILAN DAY→SRIDEVI NIGHT": {
+    "ankRate": 0.11022632020117351,
+    "samples": 2386
+  },
+  "MILAN DAY→MILAN NIGHT": {
+    "ankRate": 0.11178509532062392,
+    "samples": 2308
+  },
+  "MILAN DAY→RAJDHANI NIGHT": {
+    "ankRate": 0.11093831000518403,
+    "samples": 1929
+  },
+  "MILAN DAY→MAIN BAZAR": {
+    "ankRate": 0.10959622443628736,
+    "samples": 1907
+  },
+  "KALYAN→SRIDEVI NIGHT": {
+    "ankRate": 0.08969804618117229,
+    "samples": 2252
+  },
+  "KALYAN→MILAN NIGHT": {
+    "ankRate": 0.10437859354268023,
+    "samples": 2261
+  },
+  "KALYAN→RAJDHANI NIGHT": {
+    "ankRate": 0.11491053677932406,
+    "samples": 2515
+  },
+  "KALYAN→MAIN BAZAR": {
+    "ankRate": 0.1093210586881473,
+    "samples": 2607
+  },
+  "SRIDEVI NIGHT→MILAN NIGHT": {
+    "ankRate": 0.10563692853972481,
+    "samples": 2253
+  },
+  "SRIDEVI NIGHT→RAJDHANI NIGHT": {
+    "ankRate": 0.10207253886010363,
+    "samples": 1930
+  },
+  "SRIDEVI NIGHT→MAIN BAZAR": {
+    "ankRate": 0.10117145899893504,
+    "samples": 1878
+  },
+  "MILAN NIGHT→RAJDHANI NIGHT": {
+    "ankRate": 0.09906639004149377,
+    "samples": 1928
+  },
+  "MILAN NIGHT→MAIN BAZAR": {
+    "ankRate": 0.10650577124868835,
+    "samples": 1906
+  },
+  "RAJDHANI NIGHT→MAIN BAZAR": {
+    "ankRate": 0.09409888357256778,
+    "samples": 2508
+  }
+}

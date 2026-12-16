@@ -1,0 +1,23 @@
+﻿{
+  "name": "lord-shiva-1",
+  "version": "1.0.0",
+  "description": "Lord Shiva 1 - Historical HTML Data Analysis, Pattern Discovery, Backtesting and Prediction Engine",
+  "main": "lord-shiva-1.js",
+  "scripts": {
+    "start": "node lord-shiva-1.js",
+    "parse": "node lord-shiva-1.js --mode=parse",
+    "backtest": "node lord-shiva-1.js --mode=backtest",
+    "predict": "node lord-shiva-1.js --mode=predict",
+    "test": "node lord-shiva-1.js --mode=test"
+  },
+  "keywords": ["matka", "prediction", "historical-analysis", "pattern-discovery"],
+  "author": "Lord Shiva 1 Engine",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

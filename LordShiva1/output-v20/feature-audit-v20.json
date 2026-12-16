@@ -1,0 +1,177 @@
+[
+  {
+    "name": "panelTrans",
+    "populated": "add()",
+    "read": "predict() — PANEL signal",
+    "status": "ACTIVE",
+    "weight": "W.panelTrans=100"
+  },
+  {
+    "name": "ankTrans",
+    "populated": "add()",
+    "read": "predict() — ANK signal",
+    "status": "ACTIVE",
+    "weight": "W.ankTrans=50"
+  },
+  {
+    "name": "famTrans",
+    "populated": "add()",
+    "read": "predict() — FAMILY signal",
+    "status": "ACTIVE",
+    "weight": "W.famTrans=30"
+  },
+  {
+    "name": "jodiTrans",
+    "populated": "add()",
+    "read": "predict() — JODI signal",
+    "status": "ACTIVE",
+    "weight": "W.jodi=40"
+  },
+  {
+    "name": "cpTrans",
+    "populated": "add()",
+    "read": "predict() — CP signal",
+    "status": "ACTIVE",
+    "weight": "W.cp=30"
+  },
+  {
+    "name": "cutTrans",
+    "populated": "add()",
+    "read": "predict() — CUT signal",
+    "status": "ACTIVE",
+    "weight": "W.cut=40"
+  },
+  {
+    "name": "rotTrans",
+    "populated": "add()",
+    "read": "predict() — ROT signal",
+    "status": "ACTIVE",
+    "weight": "W.rotation=40"
+  },
+  {
+    "name": "chain2",
+    "populated": "add()",
+    "read": "predict() — CHAIN2 signal",
+    "status": "ACTIVE",
+    "weight": "W.chain2=150"
+  },
+  {
+    "name": "chain3",
+    "populated": "add()",
+    "read": "predict() — CHAIN3 signal",
+    "status": "ACTIVE",
+    "weight": "W.chain3=200"
+  },
+  {
+    "name": "dowP",
+    "populated": "add()",
+    "read": "predict() — DOW signal",
+    "status": "ACTIVE",
+    "weight": "W.dow=60"
+  },
+  {
+    "name": "afterSangam.panels",
+    "populated": "add()",
+    "read": "predict() — AFTER_SANGAM signal",
+    "status": "ACTIVE",
+    "weight": "W.afterSangam=100"
+  },
+  {
+    "name": "jodiFamTrans",
+    "populated": "add()",
+    "read": "predictJodi()",
+    "status": "ACTIVE",
+    "weight": "bonus in predictJodi"
+  },
+  {
+    "name": "berijTrans",
+    "populated": "add()",
+    "read": "predictJodi() (v19 fix)",
+    "status": "ACTIVE (v19)",
+    "weight": "bonus in predictJodi"
+  },
+  {
+    "name": "afterHalfSangam.panels",
+    "populated": "add()",
+    "read": "predict() — AFTER_HALF_SANGAM (v19 fix)",
+    "status": "INACTIVE in v16.1 → ACTIVE in v19",
+    "weight": "W.afterHalfSangam=40 (v19)"
+  },
+  {
+    "name": "freq.panel",
+    "populated": "add()",
+    "read": "predict() — FREQ_PANEL (v19 fix, recent 60 only)",
+    "status": "INACTIVE in v16.1 → ACTIVE in v19",
+    "weight": "W.freqPanel=20 (v19)"
+  },
+  {
+    "name": "freq.ank",
+    "populated": "add()",
+    "read": "NOT read even in v19",
+    "status": "INACTIVE (dead code)",
+    "weight": "—"
+  },
+  {
+    "name": "freq.jodi",
+    "populated": "add()",
+    "read": "NOT read even in v19",
+    "status": "INACTIVE (dead code)",
+    "weight": "—"
+  },
+  {
+    "name": "freq.fam",
+    "populated": "add()",
+    "read": "NOT read even in v19",
+    "status": "INACTIVE (dead code)",
+    "weight": "—"
+  },
+  {
+    "name": "posChanges",
+    "populated": "add()",
+    "read": "predict() — POS_CHANGE (v19 fix)",
+    "status": "INACTIVE in v16.1 → ACTIVE in v19",
+    "weight": "W.posChange=15 (v19)"
+  },
+  {
+    "name": "forwardLog",
+    "populated": "add()",
+    "read": "predict() — FORWARD_LOG (v19 fix)",
+    "status": "INACTIVE in v16.1 → ACTIVE in v19",
+    "weight": "W.forwardLog=25 (v19)"
+  },
+  {
+    "name": "backwardLog",
+    "populated": "add() (v16 full)",
+    "read": "NOT read in v16.1 (was BACKWARD signal in v16 full)",
+    "status": "INACTIVE — dropped in v16.1",
+    "weight": "—"
+  },
+  {
+    "name": "popularPanel",
+    "populated": "add()",
+    "read": "predict() — DODGE_POP (v16.1) → NOT used as dodge in v19",
+    "status": "ACTIVE in v16.1 → replaced in v19",
+    "weight": "—"
+  },
+  {
+    "name": "s.fiftyPct",
+    "populated": "add()",
+    "read": "display only",
+    "status": "ACTIVE as METRIC ONLY (not in scoring)",
+    "weight": "—"
+  },
+  {
+    "name": "s.sangamCount",
+    "populated": "add()",
+    "read": "display only",
+    "status": "METRIC ONLY",
+    "weight": "—"
+  },
+  {
+    "name": "s.halfSangamCount",
+    "populated": "add()",
+    "read": "display only",
+    "status": "METRIC ONLY",
+    "weight": "—"
+  }
+]

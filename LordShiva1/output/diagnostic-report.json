@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-10-21T14:59:39.854Z",
+  "integrity": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "config.json",
+        "pass": true,
+        "detail": "35 families, 10 ank tables"
+      },
+      {
+        "name": "HTML folder",
+        "pass": true,
+        "detail": "11 files"
+      },
+      {
+        "name": "All 11 markets",
+        "pass": true,
+        "detail": "All present"
+      },
+      {
+        "name": "Panel family coverage",
+        "pass": true,
+        "detail": "220 panels covered"
+      },
+      {
+        "name": "Ank table coverage",
+        "pass": true,
+        "detail": "220 panels mapped"
+      },
+      {
+        "name": "Output dir",
+        "pass": true,
+        "detail": "C:\\Users\\admin\\LordShiva1\\output"
+      }
+    ]
+  },
+  "backtest": {
+    "window": {
+      "days": 30,
+      "tests": 296
+    },
+    "exactHits": 2,
+    "exactRate": 0.006756756756756757,
+    "missBreakdown": {
+      "oneDigit": 17,
+      "twoDigit": 108,
+      "familyMiss": 0,
+      "ankMiss": 15,
+      "cutShift": 0,
+      "exact": 2
+    }
+  },
+  "crossMarket": {
+    "totalPairs": 110,
+    "anomalies": 0,
+    "topCorrelations": [
+      {
+        "from": "MILAN DAY",
+        "to": "RAJDHANI DAY",
+        "sameDayAnkRate": 0.10423875432525952,
+        "sameDayPanelRate": 0.008217993079584774,
+        "sameDayFamilyRate": 0.1115916955017301,
+        "lag1AnkRate": 0.12187958883994127,
+        "samples": 2312
+      },
+      {
+        "from": "MILAN NIGHT",
+        "to": "RAJDHANI NIGHT",
+        "sameDayAnkRate": 0.09901503369621566,
+        "sameDayPanelRate": 0.002592016588906169,
+        "sameDayFamilyRate": 0.09901503369621566,
+        "lag1AnkRate": 0.11876640419947507,
+        "samples": 1929
+      },
+      {
+        "from": "KALYAN",
+        "to": "RAJDHANI NIGHT",
+        "sameDayAnkRate": 0.11526232114467408,
+        "sameDayPanelRate": 0.003577106518282989,
+        "sameDayFamilyRate": 0.08664546899841018,
+        "lag1AnkRate": 0.1186780170255383,
+        "samples": 2516
+      },
+      {
+        "from": "MILAN DAY",
+        "to": "KALYAN",
+        "sameDayAnkRate": 0.10052910052910052,
+        "sameDayPanelRate": 0.0048500881834215165,
+        "sameDayFamilyRate": 0.09700176366843033,
+        "lag1AnkRate": 0.11788211788211789,
+        "samples": 2268
+      },
+      {
+        "from": "KALYAN",
+        "to": "SRIDEVI NIGHT",
+        "sameDayAnkRate": 0.08965823346648913,
+        "sameDayPanelRate": 0.001775410563692854,
+        "sameDayFamilyRate": 0.07367953839325345,
+        "lag1AnkRate": 0.11553963278101209,
+        "samples": 2253
+      }
+    ]
+  },
+  "operator": {
+    "avgTopPopularHit": 0.032323232323232316,
+    "markets": [
+      {
+        "market": "SRIDEVI",
+        "topHit": 0.022222222222222223
+      },
+      {
+        "market": "TIME BAZAR",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "PUNA BAZAR",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "MUMBAI MORNING",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "RAJDHANI DAY",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "MILAN DAY",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "KALYAN",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "SRIDEVI NIGHT",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "MILAN NIGHT",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "RAJDHANI NIGHT",
+        "topHit": 0.03333333333333333
+      },
+      {
+        "market": "MAIN BAZAR",
+        "topHit": 0.03333333333333333
+      }
+    ]
+  },
+  "correctiveRules": [
+    "RULE 6: Operator DOES NOT dodge popular panels — they appear MORE often. Remove popular-suppression logic."
+  ]
+}

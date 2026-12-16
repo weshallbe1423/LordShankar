@@ -1,0 +1,1020 @@
+[
+  {
+    "market": "KALYAN",
+    "lastDate": "16/10/2026",
+    "predictFor": "17/10/2026",
+    "panel": "124",
+    "alternates": [
+      "359",
+      "368",
+      "458"
+    ],
+    "openAnk": 7,
+    "jodi": "72",
+    "jodiAlts": [
+      "77",
+      "74",
+      "79"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "DOW",
+      "ROT_SAME",
+      "ROT_CUT",
+      "CP_CONSTRAINT",
+      "LINE_ANK"
+    ],
+    "topScores": [
+      {
+        "panel": "124",
+        "score": 13627.238107358775,
+        "sources": [
+          "ANK_TRANS",
+          "DOW",
+          "ROT_SAME",
+          "ROT_CUT",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "359",
+        "score": 13625.927460749308,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "368",
+        "score": 13623.126852665091,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "458",
+        "score": 13622.429158631285,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "179",
+        "score": 13620.444739748275,
+        "sources": [
+          "ANK_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "MAIN BAZAR",
+    "lastDate": "16/10/2026",
+    "predictFor": "17/10/2026",
+    "panel": "159",
+    "alternates": [
+      "348",
+      "357",
+      "168"
+    ],
+    "openAnk": 5,
+    "jodi": "58",
+    "jodiAlts": [
+      "54",
+      "59",
+      "52"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "159",
+        "score": 19229.13033343372,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "348",
+        "score": 8311.94401331211,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "357",
+        "score": 8310.61499033272,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "168",
+        "score": 8310.242178027696,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "258",
+        "score": 8309.119886539482,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "MILAN DAY",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "579",
+    "alternates": [
+      "468",
+      "128",
+      "137"
+    ],
+    "openAnk": 1,
+    "jodi": "12",
+    "jodiAlts": [
+      "17",
+      "11",
+      "10"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "579",
+        "score": 18815.094040045555,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "468",
+        "score": 9401.127911612863,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "128",
+        "score": 8959.03677645986,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "137",
+        "score": 8956.294378794919,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "678",
+        "score": 8955.717995705,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "MILAN NIGHT",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "269",
+    "alternates": [
+      "179",
+      "467",
+      "458"
+    ],
+    "openAnk": 7,
+    "jodi": "72",
+    "jodiAlts": [
+      "78",
+      "70",
+      "75"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "269",
+        "score": 17184.433905668753,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "179",
+        "score": 7481.195530318571,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "467",
+        "score": 7478.8214251209365,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "458",
+        "score": 7476.819656736816,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "124",
+        "score": 7475.997428855764,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "677",
+    "alternates": [
+      "788",
+      "334",
+      "145"
+    ],
+    "openAnk": 0,
+    "jodi": "05",
+    "jodiAlts": [
+      "08",
+      "09",
+      "00"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "DOW",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "677",
+        "score": 24603.943694944042,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "788",
+        "score": 10896.011443620519,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "334",
+        "score": 10527.17944304195,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_CUT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "145",
+        "score": 10520.377334601106,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "127",
+        "score": 10520.298737830697,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "PUNA BAZAR",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "267",
+    "alternates": [
+      "156",
+      "378",
+      "249"
+    ],
+    "openAnk": 5,
+    "jodi": "55",
+    "jodiAlts": [
+      "51",
+      "56",
+      "50"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "DOW",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "267",
+        "score": 15184.582105246112,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "156",
+        "score": 9999.695421885523,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "378",
+        "score": 9385.126567193971,
+        "sources": [
+          "ANK_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "249",
+        "score": 6689.673238196875,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "348",
+        "score": 6688.256055928226,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "147",
+    "alternates": [
+      "679",
+      "129",
+      "156"
+    ],
+    "openAnk": 2,
+    "jodi": "20",
+    "jodiAlts": [
+      "23",
+      "28",
+      "29"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "147",
+        "score": 27956.36949972026,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "679",
+        "score": 14487.52978849392,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_FWD_1",
+          "ROT_CUT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "129",
+        "score": 14469.80814835008,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "156",
+        "score": 14469.004429893937,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "246",
+        "score": 14467.32471117688,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "lastDate": "16/10/2026",
+    "predictFor": "17/10/2026",
+    "panel": "257",
+    "alternates": [
+      "356",
+      "347",
+      "789"
+    ],
+    "openAnk": 4,
+    "jodi": "41",
+    "jodiAlts": [
+      "47",
+      "44",
+      "42"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "257",
+        "score": 19298.65318933419,
+        "sources": [
+          "ANK_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "356",
+        "score": 10203.957815931277,
+        "sources": [
+          "ANK_TRANS",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "347",
+        "score": 10203.065362845324,
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "789",
+        "score": 10201.310556791364,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "239",
+        "score": 10200.013693601182,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "SRIDEVI",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "357",
+    "alternates": [
+      "246",
+      "468",
+      "267"
+    ],
+    "openAnk": 5,
+    "jodi": "54",
+    "jodiAlts": [
+      "59",
+      "52",
+      "57"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "DOW",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "357",
+        "score": 15404.108140418837,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "246",
+        "score": 10902.988214491723,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "468",
+        "score": 9695.731091814681,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "267",
+        "score": 8123.5308786177875,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "456",
+        "score": 8119.153983862873,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "256",
+    "alternates": [
+      "346",
+      "157",
+      "238"
+    ],
+    "openAnk": 3,
+    "jodi": "31",
+    "jodiAlts": [
+      "32",
+      "37",
+      "38"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "DOW",
+      "ROT_FWD_1",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "256",
+        "score": 15715.37157950775,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_FWD_1",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "346",
+        "score": 8121.7948686303735,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "157",
+        "score": 8121.614679690871,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "238",
+        "score": 8120.339568184205,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "139",
+        "score": 8120.045136901749,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  },
+  {
+    "market": "TIME BAZAR",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "126",
+    "alternates": [
+      "237",
+      "469",
+      "568"
+    ],
+    "openAnk": 9,
+    "jodi": "97",
+    "jodiAlts": [
+      "99",
+      "94",
+      "91"
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "DOW",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28",
+      "LINE_ANK",
+      "LINE"
+    ],
+    "topScores": [
+      {
+        "panel": "126",
+        "score": 18838.263067337713,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28",
+          "LINE_ANK",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "237",
+        "score": 9239.23038587358,
+        "sources": [
+          "ANK_TRANS",
+          "DOW",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "469",
+        "score": 7466.112705315164,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "568",
+        "score": 7465.9579556191775,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "478",
+        "score": 7464.797663145554,
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_ANK"
+        ]
+      }
+    ]
+  }
+]

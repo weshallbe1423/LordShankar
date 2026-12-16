@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-10-21T15:57:48.376Z",
+  "cpPersistence": {
+    "anyCP": {
+      "hits": 4255,
+      "total": 32809
+    },
+    "first2": {
+      "hits": 1585,
+      "total": 32809
+    },
+    "last2": {
+      "hits": 1520,
+      "total": 32809
+    },
+    "firstLast": {
+      "hits": 1802,
+      "total": 32809
+    }
+  },
+  "bestCombos": [
+    {
+      "variant": "firstLast",
+      "pos": 2,
+      "delta": 1,
+      "hits": 16,
+      "total": 2586,
+      "rate": 0.006187161639597835
+    },
+    {
+      "variant": "last2",
+      "pos": 1,
+      "delta": 2,
+      "hits": 18,
+      "total": 3245,
+      "rate": 0.005546995377503852
+    },
+    {
+      "variant": "firstLast",
+      "pos": 0,
+      "delta": 9,
+      "hits": 14,
+      "total": 2675,
+      "rate": 0.005233644859813084
+    },
+    {
+      "variant": "firstLast",
+      "pos": 1,
+      "delta": 9,
+      "hits": 117,
+      "total": 22901,
+      "rate": 0.005108947207545522
+    },
+    {
+      "variant": "first2",
+      "pos": 2,
+      "delta": 1,
+      "hits": 79,
+      "total": 16588,
+      "rate": 0.004762478900409935
+    },
+    {
+      "variant": "firstLast",
+      "pos": 1,
+      "delta": 1,
+      "hits": 106,
+      "total": 22857,
+      "rate": 0.004637528984556154
+    },
+    {
+      "variant": "first2",
+      "pos": 1,
+      "delta": 8,
+      "hits": 15,
+      "total": 3244,
+      "rate": 0.004623921085080148
+    },
+    {
+      "variant": "first2",
+      "pos": 1,
+      "delta": 9,
+      "hits": 14,
+      "total": 3322,
+      "rate": 0.004214328717639976
+    },
+    {
+      "variant": "first2",
+      "pos": 2,
+      "delta": 9,
+      "hits": 92,
+      "total": 23644,
+      "rate": 0.0038910505836575876
+    },
+    {
+      "variant": "first2",
+      "pos": 2,
+      "delta": 2,
+      "hits": 70,
+      "total": 18255,
+      "rate": 0.003834565872363736
+    },
+    {
+      "variant": "firstLast",
+      "pos": 2,
+      "delta": 2,
+      "hits": 10,
+      "total": 2648,
+      "rate": 0.0037764350453172208
+    },
+    {
+      "variant": "first2",
+      "pos": 0,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "first2",
+      "pos": 1,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "first2",
+      "pos": 2,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "last2",
+      "pos": 0,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "last2",
+      "pos": 1,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "last2",
+      "pos": 2,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "firstLast",
+      "pos": 0,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "firstLast",
+      "pos": 1,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    },
+    {
+      "variant": "firstLast",
+      "pos": 2,
+      "delta": 0,
+      "hits": 87,
+      "total": 23602,
+      "rate": 0.003686128294212355
+    }
+  ]
+}

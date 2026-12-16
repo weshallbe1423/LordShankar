@@ -1,0 +1,1925 @@
+[
+  {
+    "market": "KALYAN",
+    "lastDate": "17/10/2026",
+    "nextDate": "18/10/2026",
+    "panel": "250",
+    "alternates": [
+      "789",
+      "135",
+      "139"
+    ],
+    "openAnk": 7,
+    "jodi": "70",
+    "jodiAlts": [
+      "79",
+      "73",
+      "78"
+    ],
+    "closePanel": "567",
+    "closeAnk": 8,
+    "scores": [
+      {
+        "panel": "250",
+        "score": "63.0",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "CUT_TRANS",
+          "ROT_FORWARD_1",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "789",
+        "score": "46.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_BACKWARD_1",
+          "ROT_CUT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "135",
+        "score": "46.5",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "139",
+        "score": "45.3",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "150",
+        "score": "44.7",
+        "sources": [
+          "ANK_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "JODI_TRANS",
+          "POS_NEIGHBOR"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "CUT_TRANS",
+      "ROT_FORWARD_1",
+      "RECENT_28D",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0008",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0021",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0044",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0056",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0057",
+        "gap": 3,
+        "predictedValue": "77",
+        "panel": null,
+        "field": "jodi"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0071",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0077",
+        "gap": 3,
+        "predictedValue": "255",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0129",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0149",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_KALYAN_0163",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "MAIN BAZAR",
+    "lastDate": "16/10/2026",
+    "nextDate": "17/10/2026",
+    "panel": "145",
+    "alternates": [
+      "159",
+      "150",
+      "129"
+    ],
+    "openAnk": 0,
+    "jodi": "01",
+    "jodiAlts": [
+      "03",
+      "04",
+      "00"
+    ],
+    "closePanel": "239",
+    "closeAnk": 4,
+    "scores": [
+      {
+        "panel": "145",
+        "score": "66.7",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_SAME",
+          "ROT_BACKWARD_1",
+          "ROT_CUT",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "159",
+        "score": "64.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "CUT_TRANS",
+          "RECENT_28D"
+        ]
+      },
+      {
+        "panel": "150",
+        "score": "55.4",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28D",
+          "JODI_TRANS",
+          "POS_NEIGHBOR"
+        ]
+      },
+      {
+        "panel": "129",
+        "score": "51.0",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_BACKWARD_1",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "368",
+        "score": "49.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_BACKWARD_1",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "ROT_SAME",
+      "ROT_BACKWARD_1",
+      "ROT_CUT",
+      "JODI_TRANS",
+      "FAMILY_SIBLING"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0027",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0033",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0054",
+        "gap": 3,
+        "predictedValue": "145",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0081",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0103",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0117",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0152",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0174",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0175",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MAIN_BAZAR_0228",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "MILAN DAY",
+    "lastDate": "17/10/2026",
+    "nextDate": "18/10/2026",
+    "panel": "579",
+    "alternates": [
+      "248",
+      "457",
+      "458"
+    ],
+    "openAnk": 1,
+    "jodi": "14",
+    "jodiAlts": [
+      "13",
+      "18",
+      "11"
+    ],
+    "closePanel": "146",
+    "closeAnk": 1,
+    "scores": [
+      {
+        "panel": "579",
+        "score": "63.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "248",
+        "score": "51.0",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_FORWARD_1",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "457",
+        "score": "50.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_SAME",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "458",
+        "score": "49.3",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_SAME",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "240",
+        "score": "46.7",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "CUT_TRANS",
+      "RECENT_28D",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0002",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0045",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0048",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0085",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0106",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0117",
+        "gap": 3,
+        "predictedValue": "245",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0125",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0186",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0195",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_DAY_0203",
+        "gap": 3,
+        "predictedValue": 1,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "MILAN NIGHT",
+    "lastDate": "17/10/2026",
+    "nextDate": "18/10/2026",
+    "panel": "269",
+    "alternates": [
+      "125",
+      "124",
+      "467"
+    ],
+    "openAnk": 7,
+    "jodi": "78",
+    "jodiAlts": [
+      "72",
+      "77",
+      "75"
+    ],
+    "closePanel": "190",
+    "closeAnk": 0,
+    "scores": [
+      {
+        "panel": "269",
+        "score": "66.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "125",
+        "score": "58.8",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_CUT",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "124",
+        "score": "56.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28D",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "467",
+        "score": "56.6",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "123",
+        "score": "53.4",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "CUT_TRANS",
+      "RECENT_28D",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0046",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0047",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0071",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0076",
+        "gap": 3,
+        "predictedValue": "124",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0148",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0158",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0159",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0161",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0185",
+        "gap": 3,
+        "predictedValue": 7,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MILAN_NIGHT_0186",
+        "gap": 3,
+        "predictedValue": "124",
+        "panel": null,
+        "field": "family"
+      }
+    ]
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "lastDate": "18/10/2026",
+    "nextDate": "19/10/2026",
+    "panel": "677",
+    "alternates": [
+      "127",
+      "122",
+      "148"
+    ],
+    "openAnk": 0,
+    "jodi": "05",
+    "jodiAlts": [
+      "00",
+      "09",
+      "04"
+    ],
+    "closePanel": "368",
+    "closeAnk": 7,
+    "scores": [
+      {
+        "panel": "677",
+        "score": "78.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS",
+          "FAMILY_SIBLING",
+          "CUT_SHIFT"
+        ]
+      },
+      {
+        "panel": "127",
+        "score": "70.5",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "122",
+        "score": "64.2",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "CUT_DIRECT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "148",
+        "score": "60.7",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "334",
+        "score": "58.8",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_CUT",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "DOW_PATTERN",
+      "CUT_TRANS",
+      "RECENT_28D",
+      "JODI_TRANS",
+      "FAMILY_SIBLING",
+      "CUT_SHIFT"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0074",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0076",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0123",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0167",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0168",
+        "gap": 3,
+        "predictedValue": "00",
+        "panel": null,
+        "field": "jodi"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0191",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0227",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0262",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0292",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_MUMBAI_MORNING_0293",
+        "gap": 3,
+        "predictedValue": 0,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "PUNA BAZAR",
+    "lastDate": "18/10/2026",
+    "nextDate": "19/10/2026",
+    "panel": "234",
+    "alternates": [
+      "780",
+      "789",
+      "239"
+    ],
+    "openAnk": 9,
+    "jodi": "91",
+    "jodiAlts": [
+      "92",
+      "93",
+      "94"
+    ],
+    "closePanel": "578",
+    "closeAnk": 0,
+    "scores": [
+      {
+        "panel": "234",
+        "score": "74.7",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "RECENT_28D",
+          "JODI_TRANS",
+          "FAMILY_SIBLING",
+          "CUT_SHIFT"
+        ]
+      },
+      {
+        "panel": "780",
+        "score": "67.8",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_FORWARD_1",
+          "ROT_CUT",
+          "JODI_TRANS",
+          "POS_NEIGHBOR"
+        ]
+      },
+      {
+        "panel": "789",
+        "score": "62.7",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_BACKWARD_1",
+          "ROT_CUT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "239",
+        "score": "59.4",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "267",
+        "score": "57.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "PANEL_TRANS",
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "DOW_PATTERN",
+      "RECENT_28D",
+      "JODI_TRANS",
+      "FAMILY_SIBLING",
+      "CUT_SHIFT"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0002",
+        "gap": 3,
+        "predictedValue": "122",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0027",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0037",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0091",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0121",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0171",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0174",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0178",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0182",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_PUNA_BAZAR_0183",
+        "gap": 3,
+        "predictedValue": "54",
+        "panel": null,
+        "field": "jodi"
+      }
+    ]
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "lastDate": "17/10/2026",
+    "nextDate": "18/10/2026",
+    "panel": "147",
+    "alternates": [
+      "145",
+      "129",
+      "124"
+    ],
+    "openAnk": 2,
+    "jodi": "20",
+    "jodiAlts": [
+      "24",
+      "27",
+      "28"
+    ],
+    "closePanel": "260",
+    "closeAnk": 8,
+    "scores": [
+      {
+        "panel": "147",
+        "score": "65.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "145",
+        "score": "62.0",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_SAME",
+          "ROT_CUT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "129",
+        "score": "53.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28D",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "124",
+        "score": "53.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "679",
+        "score": "52.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_FORWARD_1",
+          "ROT_CUT",
+          "RECENT_28D",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "CUT_TRANS",
+      "RECENT_28D",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0024",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0028",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0034",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0066",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0093",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0111",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0119",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0120",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0140",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_DAY_0151",
+        "gap": 3,
+        "predictedValue": 2,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "lastDate": "16/10/2026",
+    "nextDate": "17/10/2026",
+    "panel": "257",
+    "alternates": [
+      "157",
+      "244",
+      "578"
+    ],
+    "openAnk": 4,
+    "jodi": "41",
+    "jodiAlts": [
+      "47",
+      "44",
+      "43"
+    ],
+    "closePanel": "135",
+    "closeAnk": 9,
+    "scores": [
+      {
+        "panel": "257",
+        "score": "70.0",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "157",
+        "score": "54.6",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_BACKWARD_1",
+          "JODI_TRANS",
+          "POS_NEIGHBOR"
+        ]
+      },
+      {
+        "panel": "244",
+        "score": "54.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_CUT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "578",
+        "score": "49.9",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "126",
+        "score": "49.5",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "CUT_TRANS",
+      "RECENT_28D",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0006",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0066",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0095",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0102",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0105",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0135",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0157",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0167",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0179",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_RAJDHANI_NIGHT_0182",
+        "gap": 3,
+        "predictedValue": 4,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "SRIDEVI",
+    "lastDate": "18/10/2026",
+    "nextDate": "19/10/2026",
+    "panel": "357",
+    "alternates": [
+      "780",
+      "680",
+      "569"
+    ],
+    "openAnk": 5,
+    "jodi": "58",
+    "jodiAlts": [
+      "57",
+      "54",
+      "26"
+    ],
+    "closePanel": "137",
+    "closeAnk": 1,
+    "scores": [
+      {
+        "panel": "357",
+        "score": "58.4",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "CUT_TRANS",
+          "RECENT_28D"
+        ]
+      },
+      {
+        "panel": "780",
+        "score": "55.6",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "680",
+        "score": "51.1",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_CUT",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "569",
+        "score": "50.1",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "590",
+        "score": "49.8",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "DOW_PATTERN",
+      "CUT_TRANS",
+      "RECENT_28D"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0010",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0012",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0037",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0038",
+        "gap": 3,
+        "predictedValue": "235",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0056",
+        "gap": 3,
+        "predictedValue": "235",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0058",
+        "gap": 3,
+        "predictedValue": "235",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0066",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0112",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0133",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_0194",
+        "gap": 3,
+        "predictedValue": 5,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "lastDate": "18/10/2026",
+    "nextDate": "19/10/2026",
+    "panel": "259",
+    "alternates": [
+      "256",
+      "137",
+      "139"
+    ],
+    "openAnk": 6,
+    "jodi": "61",
+    "jodiAlts": [
+      "67",
+      "64",
+      "15"
+    ],
+    "closePanel": "237",
+    "closeAnk": 2,
+    "scores": [
+      {
+        "panel": "259",
+        "score": "74.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_SAME",
+          "ROT_FORWARD_1",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "256",
+        "score": "73.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "137",
+        "score": "54.2",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "139",
+        "score": "52.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_BACKWARD_1",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "136",
+        "score": "49.4",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "DOW_PATTERN",
+      "ROT_SAME",
+      "ROT_FORWARD_1",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0025",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0050",
+        "gap": 3,
+        "predictedValue": "125",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0126",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0172",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0217",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0228",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0244",
+        "gap": 3,
+        "predictedValue": "125",
+        "panel": null,
+        "field": "family"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0303",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0373",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_SRIDEVI_NIGHT_0378",
+        "gap": 3,
+        "predictedValue": 3,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  },
+  {
+    "market": "TIME BAZAR",
+    "lastDate": "17/10/2026",
+    "nextDate": "18/10/2026",
+    "panel": "126",
+    "alternates": [
+      "149",
+      "167",
+      "266"
+    ],
+    "openAnk": 9,
+    "jodi": "90",
+    "jodiAlts": [
+      "97",
+      "98",
+      "99"
+    ],
+    "closePanel": "280",
+    "closeAnk": 0,
+    "scores": [
+      {
+        "panel": "126",
+        "score": "64.0",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "CUT_TRANS",
+          "RECENT_28D",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "149",
+        "score": "54.4",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "DOW_PATTERN",
+          "ROT_BACKWARD_1",
+          "JODI_TRANS"
+        ]
+      },
+      {
+        "panel": "167",
+        "score": "50.4",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "266",
+        "score": "50.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "FAMILY_SIBLING"
+        ]
+      },
+      {
+        "panel": "455",
+        "score": "49.3",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "ROT_FORWARD_1",
+          "JODI_TRANS"
+        ]
+      }
+    ],
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "DOW_PATTERN",
+      "CUT_TRANS",
+      "RECENT_28D",
+      "JODI_TRANS"
+    ],
+    "lineSignals": [
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0055",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0108",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0109",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0180",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0214",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0234",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0316",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0334",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0366",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      },
+      {
+        "type": "SLIDING_CONTINUE",
+        "lineId": "L_TIME_BAZAR_0397",
+        "gap": 3,
+        "predictedValue": 9,
+        "panel": null,
+        "field": "openAnk"
+      }
+    ]
+  }
+]

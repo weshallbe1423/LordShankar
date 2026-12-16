@@ -1,0 +1,285 @@
+[
+  {
+    "market": "KALYAN",
+    "date": "28/11/2026",
+    "primaryOpenPanel": "460",
+    "alternatesOpen": [
+      "140",
+      "159",
+      "145"
+    ],
+    "openSingle": 0,
+    "openFamily": "145",
+    "primaryJodi": "34",
+    "alternatesJodi": [
+      "43",
+      "89",
+      "98"
+    ],
+    "confidence": 4.666949870989765,
+    "sources": [
+      "POS_ML",
+      "SANGAM_145",
+      "HALF_145",
+      "FIFTY_0"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.030604809327179985,
+      "halfRate": 0.07312925170068027,
+      "fiftyRate": 0.44752186588921283
+    }
+  },
+  {
+    "market": "MAIN BAZAR",
+    "date": "27/11/2026",
+    "primaryOpenPanel": "117",
+    "alternatesOpen": [
+      "157",
+      "380",
+      "135"
+    ],
+    "openSingle": 9,
+    "openFamily": "112",
+    "primaryJodi": "97",
+    "alternatesJodi": [
+      "23",
+      "32",
+      "78"
+    ],
+    "confidence": 3.599206349206349,
+    "sources": [
+      "NG1"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.02995132909022838,
+      "halfRate": 0.06329588014981273,
+      "fiftyRate": 0.4400749063670412
+    }
+  },
+  {
+    "market": "MILAN DAY",
+    "date": "28/11/2026",
+    "primaryOpenPanel": "160",
+    "alternatesOpen": [
+      "115",
+      "566",
+      "359"
+    ],
+    "openSingle": 7,
+    "openFamily": "115",
+    "primaryJodi": "76",
+    "alternatesJodi": [
+      "45",
+      "54",
+      "12"
+    ],
+    "confidence": 4.157715215368087,
+    "sources": [
+      "POS_ML",
+      "SANGAM_115",
+      "HALF_115",
+      "FIFTY_7"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.03307785397337636,
+      "halfRate": 0.08151735270379339,
+      "fiftyRate": 0.43825665859564167
+    }
+  },
+  {
+    "market": "MILAN NIGHT",
+    "date": "28/11/2026",
+    "primaryOpenPanel": "457",
+    "alternatesOpen": [
+      "245",
+      "170",
+      "300"
+    ],
+    "openSingle": 6,
+    "openFamily": "245",
+    "primaryJodi": "68",
+    "alternatesJodi": [
+      "64",
+      "67",
+      "13"
+    ],
+    "confidence": 3.320515521842955,
+    "sources": [
+      "NG1"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.04236200256739409,
+      "halfRate": 0.07106164383561644,
+      "fiftyRate": 0.4306506849315068
+    }
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "date": "29/11/2026",
+    "primaryOpenPanel": "150",
+    "alternatesOpen": [
+      "160",
+      "137",
+      "128"
+    ],
+    "openSingle": 6,
+    "openFamily": "155",
+    "primaryJodi": "61",
+    "alternatesJodi": [
+      "05",
+      "50",
+      "49"
+    ],
+    "confidence": 4.706446760139832,
+    "sources": [
+      "POS_ML",
+      "FIFTY_6"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.04619005589879376,
+      "halfRate": 0.07680988816951148,
+      "fiftyRate": 0.4290759270158917
+    }
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "date": "28/11/2026",
+    "primaryOpenPanel": "159",
+    "alternatesOpen": [
+      "690",
+      "190",
+      "140"
+    ],
+    "openSingle": 5,
+    "openFamily": "145",
+    "primaryJodi": "13",
+    "alternatesJodi": [
+      "31",
+      "68",
+      "86"
+    ],
+    "confidence": 4.554155943142529,
+    "sources": [
+      "POS_ML",
+      "SANGAM_145",
+      "HALF_145",
+      "FIFTY_5"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.04136074400391581,
+      "halfRate": 0.062178702570379434,
+      "fiftyRate": 0.40416156670746634
+    }
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "date": "27/11/2026",
+    "primaryOpenPanel": "455",
+    "alternatesOpen": [
+      "268",
+      "367",
+      "123"
+    ],
+    "openSingle": 4,
+    "openFamily": "455",
+    "primaryJodi": "43",
+    "alternatesJodi": [
+      "01",
+      "10",
+      "56"
+    ],
+    "confidence": 68.76968922945935,
+    "sources": [
+      "NG2"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.035455585207777356,
+      "halfRate": 0.06788710907704043,
+      "fiftyRate": 0.41495041952707856
+    }
+  },
+  {
+    "market": "SRIDEVI",
+    "date": "29/11/2026",
+    "primaryOpenPanel": "170",
+    "alternatesOpen": [
+      "567",
+      "359",
+      "800"
+    ],
+    "openSingle": 8,
+    "openFamily": "125",
+    "primaryJodi": "89",
+    "alternatesJodi": [
+      "86",
+      "34",
+      "43"
+    ],
+    "confidence": 3.8468903226352436,
+    "sources": [
+      "POS_ML",
+      "FIFTY_8"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.02754644458680333,
+      "halfRate": 0.06472284524190965,
+      "fiftyRate": 0.450176225568728
+    }
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "date": "29/11/2026",
+    "primaryOpenPanel": "390",
+    "alternatesOpen": [
+      "148",
+      "139",
+      "346"
+    ],
+    "openSingle": 2,
+    "openFamily": "345",
+    "primaryJodi": "22",
+    "alternatesJodi": [
+      "21",
+      "24",
+      "33"
+    ],
+    "confidence": 68,
+    "sources": [
+      "NG2"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.031831187410586555,
+      "halfRate": 0.06082289803220036,
+      "fiftyRate": 0.42397137745974955
+    }
+  },
+  {
+    "market": "TIME BAZAR",
+    "date": "28/11/2026",
+    "primaryOpenPanel": "347",
+    "alternatesOpen": [
+      "248",
+      "239",
+      "360"
+    ],
+    "openSingle": 4,
+    "openFamily": "234",
+    "primaryJodi": "12",
+    "alternatesJodi": [
+      "21",
+      "67",
+      "76"
+    ],
+    "confidence": 5.8057947682414515,
+    "sources": [
+      "POS_ML",
+      "SANGAM_234",
+      "HALF_234"
+    ],
+    "sangamStats": {
+      "sangamRate": 0.03331067301155676,
+      "halfRate": 0.07378442706562394,
+      "fiftyRate": 0.4382862971778307
+    }
+  }
+]

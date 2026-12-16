@@ -1,0 +1,1828 @@
+{
+  "summary": [
+    {
+      "signal": "PANEL",
+      "fires": 22981,
+      "exact": 144,
+      "exactRate": 0.627,
+      "exactLift": 1.38,
+      "ankHit": 2368,
+      "ankRate": 10.304,
+      "ankLift": 1.03,
+      "famHit": 1153,
+      "famRate": 5.017,
+      "shift1": 91,
+      "shift1Rate": 0.396,
+      "shiftM1": 113
+    },
+    {
+      "signal": "ANK",
+      "fires": 24595,
+      "exact": 185,
+      "exactRate": 0.752,
+      "exactLift": 1.65,
+      "ankHit": 2610,
+      "ankRate": 10.612,
+      "ankLift": 1.06,
+      "famHit": 2408,
+      "famRate": 9.791,
+      "shift1": 286,
+      "shift1Rate": 1.163,
+      "shiftM1": 180
+    },
+    {
+      "signal": "FAMILY",
+      "fires": 17529,
+      "exact": 84,
+      "exactRate": 0.479,
+      "exactLift": 1.05,
+      "ankHit": 1812,
+      "ankRate": 10.337,
+      "ankLift": 1.03,
+      "famHit": 1205,
+      "famRate": 6.874,
+      "shift1": 156,
+      "shift1Rate": 0.89,
+      "shiftM1": 86
+    },
+    {
+      "signal": "CHAIN2",
+      "fires": 1108,
+      "exact": 6,
+      "exactRate": 0.542,
+      "exactLift": 1.19,
+      "ankHit": 100,
+      "ankRate": 9.025,
+      "ankLift": 0.9,
+      "famHit": 101,
+      "famRate": 9.116,
+      "shift1": 8,
+      "shift1Rate": 0.722,
+      "shiftM1": 3
+    },
+    {
+      "signal": "CHAIN3",
+      "fires": 6,
+      "exact": 0,
+      "exactRate": 0,
+      "exactLift": 0,
+      "ankHit": 1,
+      "ankRate": 16.667,
+      "ankLift": 1.67,
+      "famHit": 0,
+      "famRate": 0,
+      "shift1": 0,
+      "shift1Rate": 0,
+      "shiftM1": 0
+    },
+    {
+      "signal": "DOW",
+      "fires": 24594,
+      "exact": 145,
+      "exactRate": 0.59,
+      "exactLift": 1.3,
+      "ankHit": 2442,
+      "ankRate": 9.929,
+      "ankLift": 0.99,
+      "famHit": 1851,
+      "famRate": 7.526,
+      "shift1": 166,
+      "shift1Rate": 0.675,
+      "shiftM1": 165
+    },
+    {
+      "signal": "ROT",
+      "fires": 22937,
+      "exact": 132,
+      "exactRate": 0.575,
+      "exactLift": 1.27,
+      "ankHit": 2269,
+      "ankRate": 9.892,
+      "ankLift": 0.99,
+      "famHit": 757,
+      "famRate": 3.3,
+      "shift1": 161,
+      "shift1Rate": 0.702,
+      "shiftM1": 131
+    },
+    {
+      "signal": "CUT",
+      "fires": 24595,
+      "exact": 99,
+      "exactRate": 0.403,
+      "exactLift": 0.89,
+      "ankHit": 2703,
+      "ankRate": 10.99,
+      "ankLift": 1.1,
+      "famHit": 2460,
+      "famRate": 10.002,
+      "shift1": 24587,
+      "shift1Rate": 99.967,
+      "shiftM1": 123
+    },
+    {
+      "signal": "CP",
+      "fires": 24595,
+      "exact": 133,
+      "exactRate": 0.541,
+      "exactLift": 1.19,
+      "ankHit": 2421,
+      "ankRate": 9.843,
+      "ankLift": 0.98,
+      "famHit": 2128,
+      "famRate": 8.652,
+      "shift1": 91,
+      "shift1Rate": 0.37,
+      "shiftM1": 142
+    },
+    {
+      "signal": "JODI",
+      "fires": 24033,
+      "exact": 133,
+      "exactRate": 0.553,
+      "exactLift": 1.22,
+      "ankHit": 2445,
+      "ankRate": 10.174,
+      "ankLift": 1.02,
+      "famHit": 2528,
+      "famRate": 10.519,
+      "shift1": 165,
+      "shift1Rate": 0.687,
+      "shiftM1": 167
+    },
+    {
+      "signal": "RECENT",
+      "fires": 24595,
+      "exact": 114,
+      "exactRate": 0.464,
+      "exactLift": 1.02,
+      "ankHit": 2456,
+      "ankRate": 9.986,
+      "ankLift": 1,
+      "famHit": 1512,
+      "famRate": 6.148,
+      "shift1": 1752,
+      "shift1Rate": 7.123,
+      "shiftM1": 115
+    },
+    {
+      "signal": "AFTER_SANGAM",
+      "fires": 56,
+      "exact": 0,
+      "exactRate": 0,
+      "exactLift": 0,
+      "ankHit": 1,
+      "ankRate": 1.786,
+      "ankLift": 0.18,
+      "famHit": 0,
+      "famRate": 0,
+      "shift1": 2,
+      "shift1Rate": 3.571,
+      "shiftM1": 0
+    },
+    {
+      "signal": "AFTER_HALF_SANGAM",
+      "fires": 410,
+      "exact": 2,
+      "exactRate": 0.488,
+      "exactLift": 1.07,
+      "ankHit": 40,
+      "ankRate": 9.756,
+      "ankLift": 0.98,
+      "famHit": 15,
+      "famRate": 3.659,
+      "shift1": 6,
+      "shift1Rate": 1.463,
+      "shiftM1": 2
+    },
+    {
+      "signal": "FORWARD_LOG",
+      "fires": 22981,
+      "exact": 144,
+      "exactRate": 0.627,
+      "exactLift": 1.38,
+      "ankHit": 2368,
+      "ankRate": 10.304,
+      "ankLift": 1.03,
+      "famHit": 1153,
+      "famRate": 5.017,
+      "shift1": 91,
+      "shift1Rate": 0.396,
+      "shiftM1": 113
+    },
+    {
+      "signal": "FREQ_PANEL",
+      "fires": 24595,
+      "exact": 129,
+      "exactRate": 0.524,
+      "exactLift": 1.15,
+      "ankHit": 2484,
+      "ankRate": 10.1,
+      "ankLift": 1.01,
+      "famHit": 1667,
+      "famRate": 6.778,
+      "shift1": 1109,
+      "shift1Rate": 4.509,
+      "shiftM1": 131
+    },
+    {
+      "signal": "POS_CHANGE",
+      "fires": 1079,
+      "exact": 11,
+      "exactRate": 1.019,
+      "exactLift": 2.24,
+      "ankHit": 112,
+      "ankRate": 10.38,
+      "ankLift": 1.04,
+      "famHit": 29,
+      "famRate": 2.688,
+      "shift1": 14,
+      "shift1Rate": 1.297,
+      "shiftM1": 12
+    }
+  ],
+  "weights": [
+    {
+      "signal": "PANEL",
+      "empiricalWeight": 26.4,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "ANK",
+      "empiricalWeight": 61.29,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "FAMILY",
+      "empiricalWeight": 22.24,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "CHAIN2",
+      "empiricalWeight": 38.53,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "CHAIN3",
+      "empiricalWeight": 13.4,
+      "verdict": "USEFUL"
+    },
+    {
+      "signal": "DOW",
+      "empiricalWeight": 35.01,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "ROT",
+      "empiricalWeight": 12.66,
+      "verdict": "USEFUL"
+    },
+    {
+      "signal": "CUT",
+      "empiricalWeight": 0,
+      "verdict": "DEAD"
+    },
+    {
+      "signal": "CP",
+      "empiricalWeight": 36.39,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "JODI",
+      "empiricalWeight": 47.17,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "RECENT",
+      "empiricalWeight": 13.69,
+      "verdict": "USEFUL"
+    },
+    {
+      "signal": "AFTER_SANGAM",
+      "empiricalWeight": 0,
+      "verdict": "DEAD"
+    },
+    {
+      "signal": "AFTER_HALF_SANGAM",
+      "empiricalWeight": 6.08,
+      "verdict": "USEFUL"
+    },
+    {
+      "signal": "FORWARD_LOG",
+      "empiricalWeight": 26.4,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "FREQ_PANEL",
+      "empiricalWeight": 23.55,
+      "verdict": "STRONG"
+    },
+    {
+      "signal": "POS_CHANGE",
+      "empiricalWeight": 49.75,
+      "verdict": "STRONG"
+    }
+  ],
+  "markets": [
+    {
+      "market": "SRIDEVI",
+      "stats": {
+        "PANEL": {
+          "fires": 2146,
+          "exact": 9,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 6,
+          "ankHit": 213,
+          "famHit": 90
+        },
+        "ANK": {
+          "fires": 2307,
+          "exact": 14,
+          "alt": 0,
+          "shift1": 13,
+          "shiftM1": 15,
+          "ankHit": 256,
+          "famHit": 192
+        },
+        "FAMILY": {
+          "fires": 1762,
+          "exact": 9,
+          "alt": 0,
+          "shift1": 21,
+          "shiftM1": 4,
+          "ankHit": 206,
+          "famHit": 134
+        },
+        "CHAIN2": {
+          "fires": 80,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 5,
+          "famHit": 6
+        },
+        "CHAIN3": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 2307,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 21,
+          "shiftM1": 17,
+          "ankHit": 223,
+          "famHit": 77
+        },
+        "ROT": {
+          "fires": 2307,
+          "exact": 13,
+          "alt": 0,
+          "shift1": 15,
+          "shiftM1": 13,
+          "ankHit": 239,
+          "famHit": 73
+        },
+        "CUT": {
+          "fires": 2307,
+          "exact": 3,
+          "alt": 0,
+          "shift1": 2307,
+          "shiftM1": 8,
+          "ankHit": 295,
+          "famHit": 182
+        },
+        "CP": {
+          "fires": 2307,
+          "exact": 13,
+          "alt": 0,
+          "shift1": 10,
+          "shiftM1": 12,
+          "ankHit": 232,
+          "famHit": 105
+        },
+        "JODI": {
+          "fires": 2253,
+          "exact": 7,
+          "alt": 0,
+          "shift1": 13,
+          "shiftM1": 13,
+          "ankHit": 206,
+          "famHit": 193
+        },
+        "RECENT": {
+          "fires": 2307,
+          "exact": 7,
+          "alt": 0,
+          "shift1": 159,
+          "shiftM1": 6,
+          "ankHit": 241,
+          "famHit": 101
+        },
+        "AFTER_SANGAM": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 34,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 1,
+          "ankHit": 2,
+          "famHit": 4
+        },
+        "FORWARD_LOG": {
+          "fires": 2146,
+          "exact": 9,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 6,
+          "ankHit": 213,
+          "famHit": 90
+        },
+        "FREQ_PANEL": {
+          "fires": 2307,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 101,
+          "shiftM1": 10,
+          "ankHit": 232,
+          "famHit": 112
+        },
+        "POS_CHANGE": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "TIME BAZAR",
+      "stats": {
+        "PANEL": {
+          "fires": 2671,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 11,
+          "shiftM1": 12,
+          "ankHit": 292,
+          "famHit": 120
+        },
+        "ANK": {
+          "fires": 2832,
+          "exact": 23,
+          "alt": 0,
+          "shift1": 53,
+          "shiftM1": 23,
+          "ankHit": 272,
+          "famHit": 224
+        },
+        "FAMILY": {
+          "fires": 2051,
+          "exact": 8,
+          "alt": 0,
+          "shift1": 14,
+          "shiftM1": 11,
+          "ankHit": 199,
+          "famHit": 123
+        },
+        "CHAIN2": {
+          "fires": 111,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 2,
+          "shiftM1": 2,
+          "ankHit": 9,
+          "famHit": 10
+        },
+        "CHAIN3": {
+          "fires": 1,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 1,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 2832,
+          "exact": 16,
+          "alt": 0,
+          "shift1": 17,
+          "shiftM1": 19,
+          "ankHit": 283,
+          "famHit": 217
+        },
+        "ROT": {
+          "fires": 2762,
+          "exact": 18,
+          "alt": 0,
+          "shift1": 22,
+          "shiftM1": 18,
+          "ankHit": 292,
+          "famHit": 70
+        },
+        "CUT": {
+          "fires": 2832,
+          "exact": 19,
+          "alt": 0,
+          "shift1": 2832,
+          "shiftM1": 21,
+          "ankHit": 319,
+          "famHit": 244
+        },
+        "CP": {
+          "fires": 2832,
+          "exact": 12,
+          "alt": 0,
+          "shift1": 7,
+          "shiftM1": 16,
+          "ankHit": 250,
+          "famHit": 165
+        },
+        "JODI": {
+          "fires": 2779,
+          "exact": 12,
+          "alt": 0,
+          "shift1": 25,
+          "shiftM1": 17,
+          "ankHit": 274,
+          "famHit": 283
+        },
+        "RECENT": {
+          "fires": 2832,
+          "exact": 12,
+          "alt": 0,
+          "shift1": 191,
+          "shiftM1": 12,
+          "ankHit": 281,
+          "famHit": 163
+        },
+        "AFTER_SANGAM": {
+          "fires": 15,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 38,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 3,
+          "famHit": 0
+        },
+        "FORWARD_LOG": {
+          "fires": 2671,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 11,
+          "shiftM1": 12,
+          "ankHit": 292,
+          "famHit": 120
+        },
+        "FREQ_PANEL": {
+          "fires": 2832,
+          "exact": 11,
+          "alt": 0,
+          "shift1": 127,
+          "shiftM1": 13,
+          "ankHit": 295,
+          "famHit": 157
+        },
+        "POS_CHANGE": {
+          "fires": 59,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 1,
+          "ankHit": 6,
+          "famHit": 2
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "MUMBAI MORNING",
+      "stats": {
+        "PANEL": {
+          "fires": 3184,
+          "exact": 18,
+          "alt": 0,
+          "shift1": 35,
+          "shiftM1": 24,
+          "ankHit": 328,
+          "famHit": 199
+        },
+        "ANK": {
+          "fires": 3350,
+          "exact": 31,
+          "alt": 0,
+          "shift1": 24,
+          "shiftM1": 36,
+          "ankHit": 420,
+          "famHit": 233
+        },
+        "FAMILY": {
+          "fires": 2166,
+          "exact": 18,
+          "alt": 0,
+          "shift1": 37,
+          "shiftM1": 20,
+          "ankHit": 207,
+          "famHit": 181
+        },
+        "CHAIN2": {
+          "fires": 181,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 1,
+          "ankHit": 16,
+          "famHit": 26
+        },
+        "CHAIN3": {
+          "fires": 1,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 3350,
+          "exact": 25,
+          "alt": 0,
+          "shift1": 19,
+          "shiftM1": 29,
+          "ankHit": 353,
+          "famHit": 310
+        },
+        "ROT": {
+          "fires": 3350,
+          "exact": 19,
+          "alt": 0,
+          "shift1": 21,
+          "shiftM1": 19,
+          "ankHit": 334,
+          "famHit": 79
+        },
+        "CUT": {
+          "fires": 3350,
+          "exact": 21,
+          "alt": 0,
+          "shift1": 3349,
+          "shiftM1": 22,
+          "ankHit": 339,
+          "famHit": 487
+        },
+        "CP": {
+          "fires": 3350,
+          "exact": 19,
+          "alt": 0,
+          "shift1": 39,
+          "shiftM1": 16,
+          "ankHit": 331,
+          "famHit": 595
+        },
+        "JODI": {
+          "fires": 3294,
+          "exact": 23,
+          "alt": 0,
+          "shift1": 25,
+          "shiftM1": 36,
+          "ankHit": 369,
+          "famHit": 345
+        },
+        "RECENT": {
+          "fires": 3350,
+          "exact": 25,
+          "alt": 0,
+          "shift1": 244,
+          "shiftM1": 22,
+          "ankHit": 346,
+          "famHit": 381
+        },
+        "AFTER_SANGAM": {
+          "fires": 11,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 62,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 8,
+          "famHit": 2
+        },
+        "FORWARD_LOG": {
+          "fires": 3184,
+          "exact": 18,
+          "alt": 0,
+          "shift1": 35,
+          "shiftM1": 24,
+          "ankHit": 328,
+          "famHit": 199
+        },
+        "FREQ_PANEL": {
+          "fires": 3350,
+          "exact": 33,
+          "alt": 0,
+          "shift1": 172,
+          "shiftM1": 33,
+          "ankHit": 352,
+          "famHit": 458
+        },
+        "POS_CHANGE": {
+          "fires": 4,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "RAJDHANI DAY",
+      "stats": {
+        "PANEL": {
+          "fires": 3876,
+          "exact": 28,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 17,
+          "ankHit": 385,
+          "famHit": 225
+        },
+        "ANK": {
+          "fires": 4036,
+          "exact": 30,
+          "alt": 0,
+          "shift1": 8,
+          "shiftM1": 27,
+          "ankHit": 458,
+          "famHit": 386
+        },
+        "FAMILY": {
+          "fires": 2805,
+          "exact": 13,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 15,
+          "ankHit": 301,
+          "famHit": 197
+        },
+        "CHAIN2": {
+          "fires": 258,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 23,
+          "famHit": 23
+        },
+        "CHAIN3": {
+          "fires": 1,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 4036,
+          "exact": 25,
+          "alt": 0,
+          "shift1": 26,
+          "shiftM1": 29,
+          "ankHit": 404,
+          "famHit": 377
+        },
+        "ROT": {
+          "fires": 3881,
+          "exact": 23,
+          "alt": 0,
+          "shift1": 27,
+          "shiftM1": 23,
+          "ankHit": 374,
+          "famHit": 149
+        },
+        "CUT": {
+          "fires": 4036,
+          "exact": 2,
+          "alt": 0,
+          "shift1": 4036,
+          "shiftM1": 2,
+          "ankHit": 340,
+          "famHit": 438
+        },
+        "CP": {
+          "fires": 4036,
+          "exact": 20,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 23,
+          "ankHit": 406,
+          "famHit": 470
+        },
+        "JODI": {
+          "fires": 3980,
+          "exact": 31,
+          "alt": 0,
+          "shift1": 16,
+          "shiftM1": 29,
+          "ankHit": 410,
+          "famHit": 445
+        },
+        "RECENT": {
+          "fires": 4036,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 317,
+          "shiftM1": 20,
+          "ankHit": 403,
+          "famHit": 248
+        },
+        "AFTER_SANGAM": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 82,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 2,
+          "shiftM1": 1,
+          "ankHit": 11,
+          "famHit": 3
+        },
+        "FORWARD_LOG": {
+          "fires": 3876,
+          "exact": 28,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 17,
+          "ankHit": 385,
+          "famHit": 225
+        },
+        "FREQ_PANEL": {
+          "fires": 4036,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 179,
+          "shiftM1": 15,
+          "ankHit": 417,
+          "famHit": 283
+        },
+        "POS_CHANGE": {
+          "fires": 474,
+          "exact": 7,
+          "alt": 0,
+          "shift1": 9,
+          "shiftM1": 8,
+          "ankHit": 52,
+          "famHit": 15
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "MILAN DAY",
+      "stats": {
+        "PANEL": {
+          "fires": 747,
+          "exact": 3,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 4,
+          "ankHit": 72,
+          "famHit": 40
+        },
+        "ANK": {
+          "fires": 908,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 13,
+          "shiftM1": 9,
+          "ankHit": 83,
+          "famHit": 84
+        },
+        "FAMILY": {
+          "fires": 636,
+          "exact": 3,
+          "alt": 0,
+          "shift1": 8,
+          "shiftM1": 1,
+          "ankHit": 70,
+          "famHit": 38
+        },
+        "CHAIN2": {
+          "fires": 9,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 1,
+          "famHit": 1
+        },
+        "CHAIN3": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 908,
+          "exact": 5,
+          "alt": 0,
+          "shift1": 4,
+          "shiftM1": 6,
+          "ankHit": 96,
+          "famHit": 55
+        },
+        "ROT": {
+          "fires": 694,
+          "exact": 4,
+          "alt": 0,
+          "shift1": 7,
+          "shiftM1": 4,
+          "ankHit": 52,
+          "famHit": 32
+        },
+        "CUT": {
+          "fires": 908,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 908,
+          "shiftM1": 5,
+          "ankHit": 117,
+          "famHit": 75
+        },
+        "CP": {
+          "fires": 908,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 8,
+          "shiftM1": 7,
+          "ankHit": 90,
+          "famHit": 62
+        },
+        "JODI": {
+          "fires": 852,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 5,
+          "ankHit": 94,
+          "famHit": 97
+        },
+        "RECENT": {
+          "fires": 908,
+          "exact": 3,
+          "alt": 0,
+          "shift1": 63,
+          "shiftM1": 3,
+          "ankHit": 100,
+          "famHit": 45
+        },
+        "AFTER_SANGAM": {
+          "fires": 3,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 13,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 3,
+          "famHit": 1
+        },
+        "FORWARD_LOG": {
+          "fires": 747,
+          "exact": 3,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 4,
+          "ankHit": 72,
+          "famHit": 40
+        },
+        "FREQ_PANEL": {
+          "fires": 908,
+          "exact": 4,
+          "alt": 0,
+          "shift1": 45,
+          "shiftM1": 4,
+          "ankHit": 98,
+          "famHit": 71
+        },
+        "POS_CHANGE": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "KALYAN",
+      "stats": {
+        "PANEL": {
+          "fires": 3847,
+          "exact": 22,
+          "alt": 0,
+          "shift1": 33,
+          "shiftM1": 24,
+          "ankHit": 386,
+          "famHit": 190
+        },
+        "ANK": {
+          "fires": 4007,
+          "exact": 23,
+          "alt": 0,
+          "shift1": 81,
+          "shiftM1": 23,
+          "ankHit": 378,
+          "famHit": 459
+        },
+        "FAMILY": {
+          "fires": 2970,
+          "exact": 13,
+          "alt": 0,
+          "shift1": 36,
+          "shiftM1": 11,
+          "ankHit": 311,
+          "famHit": 185
+        },
+        "CHAIN2": {
+          "fires": 250,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 3,
+          "shiftM1": 0,
+          "ankHit": 25,
+          "famHit": 20
+        },
+        "CHAIN3": {
+          "fires": 1,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 4006,
+          "exact": 28,
+          "alt": 0,
+          "shift1": 31,
+          "shiftM1": 19,
+          "ankHit": 398,
+          "famHit": 248
+        },
+        "ROT": {
+          "fires": 3432,
+          "exact": 19,
+          "alt": 0,
+          "shift1": 23,
+          "shiftM1": 18,
+          "ankHit": 329,
+          "famHit": 136
+        },
+        "CUT": {
+          "fires": 4007,
+          "exact": 25,
+          "alt": 0,
+          "shift1": 4000,
+          "shiftM1": 29,
+          "ankHit": 461,
+          "famHit": 363
+        },
+        "CP": {
+          "fires": 4007,
+          "exact": 20,
+          "alt": 0,
+          "shift1": 19,
+          "shiftM1": 29,
+          "ankHit": 408,
+          "famHit": 203
+        },
+        "JODI": {
+          "fires": 3948,
+          "exact": 18,
+          "alt": 0,
+          "shift1": 23,
+          "shiftM1": 21,
+          "ankHit": 384,
+          "famHit": 445
+        },
+        "RECENT": {
+          "fires": 4007,
+          "exact": 25,
+          "alt": 0,
+          "shift1": 284,
+          "shiftM1": 24,
+          "ankHit": 405,
+          "famHit": 212
+        },
+        "AFTER_SANGAM": {
+          "fires": 9,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 1,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 63,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 4,
+          "famHit": 1
+        },
+        "FORWARD_LOG": {
+          "fires": 3847,
+          "exact": 22,
+          "alt": 0,
+          "shift1": 33,
+          "shiftM1": 24,
+          "ankHit": 386,
+          "famHit": 190
+        },
+        "FREQ_PANEL": {
+          "fires": 4007,
+          "exact": 18,
+          "alt": 0,
+          "shift1": 180,
+          "shiftM1": 20,
+          "ankHit": 388,
+          "famHit": 224
+        },
+        "POS_CHANGE": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "SRIDEVI NIGHT",
+      "stats": {
+        "PANEL": {
+          "fires": 1489,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 7,
+          "ankHit": 147,
+          "famHit": 61
+        },
+        "ANK": {
+          "fires": 1652,
+          "exact": 14,
+          "alt": 0,
+          "shift1": 25,
+          "shiftM1": 8,
+          "ankHit": 173,
+          "famHit": 137
+        },
+        "FAMILY": {
+          "fires": 1216,
+          "exact": 3,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 6,
+          "ankHit": 124,
+          "famHit": 75
+        },
+        "CHAIN2": {
+          "fires": 49,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 4,
+          "famHit": 2
+        },
+        "CHAIN3": {
+          "fires": 1,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 1652,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 9,
+          "shiftM1": 13,
+          "ankHit": 172,
+          "famHit": 103
+        },
+        "ROT": {
+          "fires": 1462,
+          "exact": 7,
+          "alt": 0,
+          "shift1": 11,
+          "shiftM1": 7,
+          "ankHit": 129,
+          "famHit": 45
+        },
+        "CUT": {
+          "fires": 1652,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1652,
+          "shiftM1": 4,
+          "ankHit": 191,
+          "famHit": 117
+        },
+        "CP": {
+          "fires": 1652,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 2,
+          "shiftM1": 10,
+          "ankHit": 154,
+          "famHit": 101
+        },
+        "JODI": {
+          "fires": 1596,
+          "exact": 8,
+          "alt": 0,
+          "shift1": 13,
+          "shiftM1": 13,
+          "ankHit": 166,
+          "famHit": 160
+        },
+        "RECENT": {
+          "fires": 1652,
+          "exact": 4,
+          "alt": 0,
+          "shift1": 116,
+          "shiftM1": 5,
+          "ankHit": 167,
+          "famHit": 76
+        },
+        "AFTER_SANGAM": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 33,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 2,
+          "famHit": 3
+        },
+        "FORWARD_LOG": {
+          "fires": 1489,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 7,
+          "ankHit": 147,
+          "famHit": 61
+        },
+        "FREQ_PANEL": {
+          "fires": 1652,
+          "exact": 4,
+          "alt": 0,
+          "shift1": 82,
+          "shiftM1": 4,
+          "ankHit": 149,
+          "famHit": 76
+        },
+        "POS_CHANGE": {
+          "fires": 35,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 3,
+          "famHit": 1
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "MILAN NIGHT",
+      "stats": {
+        "PANEL": {
+          "fires": 933,
+          "exact": 5,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 2,
+          "ankHit": 106,
+          "famHit": 35
+        },
+        "ANK": {
+          "fires": 1093,
+          "exact": 8,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 7,
+          "ankHit": 99,
+          "famHit": 110
+        },
+        "FAMILY": {
+          "fires": 782,
+          "exact": 2,
+          "alt": 0,
+          "shift1": 16,
+          "shiftM1": 2,
+          "ankHit": 64,
+          "famHit": 48
+        },
+        "CHAIN2": {
+          "fires": 18,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 1,
+          "famHit": 1
+        },
+        "CHAIN3": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 1093,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 5,
+          "shiftM1": 6,
+          "ankHit": 109,
+          "famHit": 39
+        },
+        "ROT": {
+          "fires": 955,
+          "exact": 8,
+          "alt": 0,
+          "shift1": 10,
+          "shiftM1": 8,
+          "ankHit": 99,
+          "famHit": 26
+        },
+        "CUT": {
+          "fires": 1093,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 1093,
+          "shiftM1": 6,
+          "ankHit": 118,
+          "famHit": 110
+        },
+        "CP": {
+          "fires": 1093,
+          "exact": 7,
+          "alt": 0,
+          "shift1": 4,
+          "shiftM1": 7,
+          "ankHit": 114,
+          "famHit": 59
+        },
+        "JODI": {
+          "fires": 1039,
+          "exact": 5,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 9,
+          "ankHit": 90,
+          "famHit": 101
+        },
+        "RECENT": {
+          "fires": 1093,
+          "exact": 4,
+          "alt": 0,
+          "shift1": 76,
+          "shiftM1": 3,
+          "ankHit": 94,
+          "famHit": 46
+        },
+        "AFTER_SANGAM": {
+          "fires": 8,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 22,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 3,
+          "famHit": 1
+        },
+        "FORWARD_LOG": {
+          "fires": 933,
+          "exact": 5,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 2,
+          "ankHit": 106,
+          "famHit": 35
+        },
+        "FREQ_PANEL": {
+          "fires": 1093,
+          "exact": 5,
+          "alt": 0,
+          "shift1": 36,
+          "shiftM1": 5,
+          "ankHit": 114,
+          "famHit": 49
+        },
+        "POS_CHANGE": {
+          "fires": 81,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 4,
+          "famHit": 0
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "RAJDHANI NIGHT",
+      "stats": {
+        "PANEL": {
+          "fires": 1695,
+          "exact": 14,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 9,
+          "ankHit": 173,
+          "famHit": 61
+        },
+        "ANK": {
+          "fires": 1854,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 31,
+          "shiftM1": 13,
+          "ankHit": 192,
+          "famHit": 228
+        },
+        "FAMILY": {
+          "fires": 1355,
+          "exact": 7,
+          "alt": 0,
+          "shift1": 8,
+          "shiftM1": 7,
+          "ankHit": 136,
+          "famHit": 111
+        },
+        "CHAIN2": {
+          "fires": 48,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 6,
+          "famHit": 4
+        },
+        "CHAIN3": {
+          "fires": 0,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 1854,
+          "exact": 9,
+          "alt": 0,
+          "shift1": 12,
+          "shiftM1": 8,
+          "ankHit": 167,
+          "famHit": 87
+        },
+        "ROT": {
+          "fires": 1838,
+          "exact": 8,
+          "alt": 0,
+          "shift1": 11,
+          "shiftM1": 8,
+          "ankHit": 186,
+          "famHit": 43
+        },
+        "CUT": {
+          "fires": 1854,
+          "exact": 11,
+          "alt": 0,
+          "shift1": 1854,
+          "shiftM1": 12,
+          "ankHit": 231,
+          "famHit": 163
+        },
+        "CP": {
+          "fires": 1854,
+          "exact": 11,
+          "alt": 0,
+          "shift1": 2,
+          "shiftM1": 10,
+          "ankHit": 192,
+          "famHit": 86
+        },
+        "JODI": {
+          "fires": 1799,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 15,
+          "shiftM1": 12,
+          "ankHit": 185,
+          "famHit": 173
+        },
+        "RECENT": {
+          "fires": 1854,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 123,
+          "shiftM1": 10,
+          "ankHit": 180,
+          "famHit": 87
+        },
+        "AFTER_SANGAM": {
+          "fires": 5,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 36,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 3,
+          "famHit": 0
+        },
+        "FORWARD_LOG": {
+          "fires": 1695,
+          "exact": 14,
+          "alt": 0,
+          "shift1": 6,
+          "shiftM1": 9,
+          "ankHit": 173,
+          "famHit": 61
+        },
+        "FREQ_PANEL": {
+          "fires": 1854,
+          "exact": 9,
+          "alt": 0,
+          "shift1": 78,
+          "shiftM1": 8,
+          "ankHit": 179,
+          "famHit": 103
+        },
+        "POS_CHANGE": {
+          "fires": 370,
+          "exact": 2,
+          "alt": 0,
+          "shift1": 2,
+          "shiftM1": 2,
+          "ankHit": 41,
+          "famHit": 9
+        }
+      },
+      "note": null
+    },
+    {
+      "market": "MAIN BAZAR",
+      "stats": {
+        "PANEL": {
+          "fires": 2393,
+          "exact": 20,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 8,
+          "ankHit": 266,
+          "famHit": 132
+        },
+        "ANK": {
+          "fires": 2556,
+          "exact": 17,
+          "alt": 0,
+          "shift1": 32,
+          "shiftM1": 19,
+          "ankHit": 279,
+          "famHit": 355
+        },
+        "FAMILY": {
+          "fires": 1786,
+          "exact": 8,
+          "alt": 0,
+          "shift1": 4,
+          "shiftM1": 9,
+          "ankHit": 194,
+          "famHit": 113
+        },
+        "CHAIN2": {
+          "fires": 104,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 10,
+          "famHit": 8
+        },
+        "CHAIN3": {
+          "fires": 1,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "DOW": {
+          "fires": 2556,
+          "exact": 15,
+          "alt": 0,
+          "shift1": 22,
+          "shiftM1": 19,
+          "ankHit": 237,
+          "famHit": 338
+        },
+        "ROT": {
+          "fires": 2256,
+          "exact": 13,
+          "alt": 0,
+          "shift1": 14,
+          "shiftM1": 13,
+          "ankHit": 235,
+          "famHit": 104
+        },
+        "CUT": {
+          "fires": 2556,
+          "exact": 6,
+          "alt": 0,
+          "shift1": 2556,
+          "shiftM1": 14,
+          "ankHit": 292,
+          "famHit": 281
+        },
+        "CP": {
+          "fires": 2556,
+          "exact": 10,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 12,
+          "ankHit": 244,
+          "famHit": 282
+        },
+        "JODI": {
+          "fires": 2493,
+          "exact": 13,
+          "alt": 0,
+          "shift1": 23,
+          "shiftM1": 12,
+          "ankHit": 267,
+          "famHit": 286
+        },
+        "RECENT": {
+          "fires": 2556,
+          "exact": 9,
+          "alt": 0,
+          "shift1": 179,
+          "shiftM1": 10,
+          "ankHit": 239,
+          "famHit": 153
+        },
+        "AFTER_SANGAM": {
+          "fires": 5,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 0,
+          "ankHit": 0,
+          "famHit": 0
+        },
+        "AFTER_HALF_SANGAM": {
+          "fires": 27,
+          "exact": 0,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 0,
+          "ankHit": 1,
+          "famHit": 0
+        },
+        "FORWARD_LOG": {
+          "fires": 2393,
+          "exact": 20,
+          "alt": 0,
+          "shift1": 0,
+          "shiftM1": 8,
+          "ankHit": 266,
+          "famHit": 132
+        },
+        "FREQ_PANEL": {
+          "fires": 2556,
+          "exact": 20,
+          "alt": 0,
+          "shift1": 109,
+          "shiftM1": 19,
+          "ankHit": 260,
+          "famHit": 134
+        },
+        "POS_CHANGE": {
+          "fires": 56,
+          "exact": 1,
+          "alt": 0,
+          "shift1": 1,
+          "shiftM1": 1,
+          "ankHit": 6,
+          "famHit": 2
+        }
+      },
+      "note": null
+    }
+  ]
+}

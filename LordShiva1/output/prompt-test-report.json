@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-10-21T15:08:51.690Z",
+  "integrity": {
+    "tests": [
+      {
+        "name": "config.json parse",
+        "pass": true,
+        "detail": "OK"
+      },
+      {
+        "name": "HTML folder",
+        "pass": true,
+        "detail": "11 files"
+      },
+      {
+        "name": "All 11 market files",
+        "pass": true,
+        "detail": "11/11"
+      },
+      {
+        "name": "Panel coverage (220)",
+        "pass": true,
+        "detail": "220 panels"
+      },
+      {
+        "name": "Ank table coverage",
+        "pass": true,
+        "detail": "220 panels"
+      },
+      {
+        "name": "Output dir writable",
+        "pass": true,
+        "detail": "OK"
+      }
+    ],
+    "issues": [],
+    "pass": true
+  },
+  "backtest": {
+    "summary": {
+      "random": {
+        "total": 296,
+        "panelRate": 0,
+        "ankRate": 0.09121621621621621,
+        "famRate": 0.07432432432432433
+      },
+      "last-panel": {
+        "total": 296,
+        "panelRate": 0,
+        "ankRate": 0.10472972972972973,
+        "famRate": 0.07432432432432433
+      },
+      "top-freq-30": {
+        "total": 296,
+        "panelRate": 0.006756756756756757,
+        "ankRate": 0.10810810810810811,
+        "famRate": 0.05067567567567568
+      },
+      "top-freq-90": {
+        "total": 296,
+        "panelRate": 0,
+        "ankRate": 0.08783783783783784,
+        "famRate": 0.0777027027027027
+      },
+      "top-freq-180": {
+        "total": 296,
+        "panelRate": 0,
+        "ankRate": 0.10135135135135136,
+        "famRate": 0.0777027027027027
+      },
+      "top-ank-90": {
+        "total": 296,
+        "panelRate": 0,
+        "ankRate": 0.07094594594594594,
+        "famRate": 0.12162162162162163
+      },
+      "top-fam-90": {
+        "total": 296,
+        "panelRate": 0.010135135135135136,
+        "ankRate": 0.07094594594594594,
+        "famRate": 0.08445945945945946
+      },
+      "same-dow-7": {
+        "total": 296,
+        "panelRate": 0,
+        "ankRate": 0.125,
+        "famRate": 0.0777027027027027
+      }
+    },
+    "missCounts": {
+      "one-digit": 16,
+      "two-digit": 104,
+      "ank-only": 18,
+      "family-only": 0,
+      "cut-shift": 0,
+      "full-miss": 158
+    },
+    "window": {
+      "start": "19/09/2026",
+      "end": "19/10/2026"
+    }
+  },
+  "crossMarket": {
+    "leakVerdict": {
+      "sameDayLeak": "NONE",
+      "lag1Leak": "WEAK",
+      "maxAnkPair": {
+        "from": "RAJDHANI DAY",
+        "to": "SRIDEVI NIGHT",
+        "sameAnk": 277,
+        "samePanel": 18,
+        "sameFam": 232,
+        "total": 2315,
+        "lag1Ank": 249,
+        "lag1Total": 2294,
+        "ankRate": 0.11965442764578833,
+        "panelRate": 0.007775377969762419,
+        "famRate": 0.1002159827213823,
+        "lag1Rate": 0.10854402789886661
+      },
+      "maxLagPair": {
+        "from": "MILAN DAY",
+        "to": "RAJDHANI DAY",
+        "sameAnk": 241,
+        "samePanel": 19,
+        "sameFam": 258,
+        "total": 2312,
+        "lag1Ank": 249,
+        "lag1Total": 2043,
+        "ankRate": 0.10423875432525952,
+        "panelRate": 0.008217993079584774,
+        "famRate": 0.1115916955017301,
+        "lag1Rate": 0.12187958883994127
+      }
+    },
+    "anomalies": 0
+  },
+  "operator": {
+    "verdict": "Popular panels appear at random rate (1.24×). Operator does NOT dodge or favour popular.",
+    "top5Rate": 0.028285714285714286,
+    "expected": 0.022727272727272728
+  },
+  "correctiveRules": [
+    {
+      "id": "R5",
+      "desc": "Full miss dominates (53.4%) — no current rule helps",
+      "testable": null
+    }
+  ],
+  "verdict": {
+    "bestStrategy": "top-fam-90",
+    "bestPanelRate": 0.010135135135135136,
+    "randomBaseline": 0,
+    "lift": 0,
+    "bestAnkStrategy": "same-dow-7",
+    "bestAnkRate": 0.125,
+    "signalExists": false
+  }
+}

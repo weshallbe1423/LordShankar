@@ -1,0 +1,71 @@
+{
+  "weights": {
+    "panelTrans": 33,
+    "ankTrans": 33,
+    "famTrans": 32,
+    "chain2": 32,
+    "chain3": 30,
+    "dow": 33,
+    "rotation": 32,
+    "cut": 32,
+    "cp": 32,
+    "jodi": 32,
+    "recent": 32,
+    "afterSangam": 30,
+    "line": 216
+  },
+  "accuracy": {
+    "panelTrans": {
+      "hits": 59,
+      "total": 9831
+    },
+    "ankTrans": {
+      "hits": 50,
+      "total": 9851
+    },
+    "famTrans": {
+      "hits": 49,
+      "total": 9849
+    },
+    "chain2": {
+      "hits": 3,
+      "total": 952
+    },
+    "chain3": {
+      "hits": 0,
+      "total": 4
+    },
+    "dow": {
+      "hits": 61,
+      "total": 9851
+    },
+    "rotation": {
+      "hits": 44,
+      "total": 9851
+    },
+    "cut": {
+      "hits": 41,
+      "total": 9851
+    },
+    "cp": {
+      "hits": 46,
+      "total": 9850
+    },
+    "jodi": {
+      "hits": 49,
+      "total": 9851
+    },
+    "recent": {
+      "hits": 42,
+      "total": 9851
+    },
+    "afterSangam": {
+      "hits": 0,
+      "total": 0
+    },
+    "line": {
+      "hits": 3656,
+      "total": 9851
+    }
+  }
+}

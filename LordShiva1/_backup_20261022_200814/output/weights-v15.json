@@ -1,0 +1,92 @@
+{
+  "weights": {
+    "panelTrans": 33,
+    "ankTrans": 33,
+    "famTrans": 32,
+    "chain2": 37,
+    "chain3": 30,
+    "dow": 35,
+    "rotation": 34,
+    "cut": 33,
+    "cp": 32,
+    "jodi": 34,
+    "recent": 34,
+    "afterSangam": 100,
+    "line": 396,
+    "strongAnk": 36
+  },
+  "rawWeights": {
+    "PANEL_TRANS": 33,
+    "ANK_TRANS": 33,
+    "FAMILY_TRANS": 32,
+    "CHAIN_2": 37,
+    "CHAIN_3": 30,
+    "DOW": 35,
+    "ROTATION": 34,
+    "CUT": 33,
+    "CP": 32,
+    "JODI": 34,
+    "RECENT_28": 34,
+    "AFTER_SANGAM": 100,
+    "LINE": 396,
+    "STRONG_ANK": 36
+  },
+  "accuracy": {
+    "PANEL_TRANS": {
+      "hits": 14,
+      "total": 3277
+    },
+    "ANK_TRANS": {
+      "hits": 13,
+      "total": 3285
+    },
+    "FAMILY_TRANS": {
+      "hits": 7,
+      "total": 2361
+    },
+    "CHAIN_2": {
+      "hits": 2,
+      "total": 239
+    },
+    "CHAIN_3": {
+      "hits": 0,
+      "total": 2
+    },
+    "DOW": {
+      "hits": 22,
+      "total": 3285
+    },
+    "ROTATION": {
+      "hits": 18,
+      "total": 3285
+    },
+    "CUT": {
+      "hits": 14,
+      "total": 3285
+    },
+    "CP": {
+      "hits": 9,
+      "total": 3285
+    },
+    "JODI": {
+      "hits": 16,
+      "total": 3285
+    },
+    "RECENT_28": {
+      "hits": 18,
+      "total": 3285
+    },
+    "AFTER_SANGAM": {
+      "hits": 0,
+      "total": 0
+    },
+    "LINE": {
+      "hits": 1504,
+      "total": 3285
+    },
+    "STRONG_ANK": {
+      "hits": 18,
+      "total": 2338
+    }
+  }
+}

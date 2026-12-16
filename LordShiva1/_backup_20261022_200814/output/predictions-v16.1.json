@@ -1,0 +1,1209 @@
+[
+  {
+    "market": "SRIDEVI",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "288",
+    "alternates": [
+      "233",
+      "378",
+      "369"
+    ],
+    "openAnk": 8,
+    "jodi": "80",
+    "jodiAlts": [
+      "83",
+      "84",
+      "88"
+    ],
+    "closePanel": "267",
+    "closeAnk": 5,
+    "sources": [
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "288",
+        "score": "19175.3",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "233",
+        "score": "19175.1",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "378",
+        "score": "16713.5",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM"
+        ]
+      },
+      {
+        "panel": "369",
+        "score": "16009.4",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "468",
+        "score": "16006.4",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 3081,
+      "sangam": 1,
+      "halfSangam": 45,
+      "fiftyRate": 0.10781841109709962,
+      "lines": 3717,
+      "triggers": 290
+    }
+  },
+  {
+    "market": "TIME BAZAR",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "378",
+    "alternates": [
+      "288",
+      "233",
+      "134"
+    ],
+    "openAnk": 8,
+    "jodi": "81",
+    "jodiAlts": [
+      "83",
+      "89",
+      "88"
+    ],
+    "closePanel": "138",
+    "closeAnk": 2,
+    "sources": [
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "ROT",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "378",
+        "score": "14809.5",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "288",
+        "score": "14804.4",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "233",
+        "score": "13183.1",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "134",
+        "score": "12355.6",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "558",
+        "score": "12340.1",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2915,
+      "sangam": 16,
+      "halfSangam": 42,
+      "fiftyRate": 0.08289909995262909,
+      "lines": 3316,
+      "triggers": 223
+    }
+  },
+  {
+    "market": "PUNA BAZAR",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "128",
+    "alternates": [
+      "678",
+      "137",
+      "236"
+    ],
+    "openAnk": 1,
+    "jodi": "18",
+    "jodiAlts": [
+      "13",
+      "14",
+      "16"
+    ],
+    "closePanel": "224",
+    "closeAnk": 8,
+    "sources": [
+      "PANEL",
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "ROT",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "128",
+        "score": "20005.5",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "678",
+        "score": "19998.9",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "137",
+        "score": "19997.1",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "236",
+        "score": "17427.2",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM"
+        ]
+      },
+      {
+        "panel": "579",
+        "score": "13603.3",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2560,
+      "sangam": 0,
+      "halfSangam": 23,
+      "fiftyRate": 0.08657534246575342,
+      "lines": 2948,
+      "triggers": 324
+    }
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "468",
+    "alternates": [
+      "189",
+      "369",
+      "134"
+    ],
+    "openAnk": 8,
+    "jodi": "87",
+    "jodiAlts": [
+      "82",
+      "88",
+      "84"
+    ],
+    "closePanel": "145",
+    "closeAnk": 0,
+    "sources": [
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "ROT",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "468",
+        "score": "13625.8",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "189",
+        "score": "13620.7",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "369",
+        "score": "13619.1",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "134",
+        "score": "11879.2",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM"
+        ]
+      },
+      {
+        "panel": "567",
+        "score": "10003.8",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 3357,
+      "sangam": 12,
+      "halfSangam": 60,
+      "fiftyRate": 0.08547794117647059,
+      "lines": 3896,
+      "triggers": 212
+    }
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "258",
+    "alternates": [
+      "357",
+      "177",
+      "456"
+    ],
+    "openAnk": 5,
+    "jodi": "50",
+    "jodiAlts": [
+      "55",
+      "51",
+      "56"
+    ],
+    "closePanel": "359",
+    "closeAnk": 7,
+    "sources": [
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "258",
+        "score": "17034.4",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "357",
+        "score": "15239.8",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "177",
+        "score": "14455.0",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "456",
+        "score": "14439.9",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "122",
+        "score": "14437.9",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 4059,
+      "sangam": 0,
+      "halfSangam": 83,
+      "fiftyRate": 0.06183932346723044,
+      "lines": 4314,
+      "triggers": 250
+    }
+  },
+  {
+    "market": "MILAN DAY",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "777",
+    "alternates": [
+      "227",
+      "128",
+      "579"
+    ],
+    "openAnk": 1,
+    "jodi": "11",
+    "jodiAlts": [
+      "13",
+      "16",
+      "17"
+    ],
+    "closePanel": "117",
+    "closeAnk": 9,
+    "sources": [
+      "ANK",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": false,
+    "topScores": [
+      {
+        "panel": "777",
+        "score": "13854.5",
+        "srcs": [
+          "ANK",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "227",
+        "score": "12084.4",
+        "srcs": [
+          "ANK",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM"
+        ]
+      },
+      {
+        "panel": "128",
+        "score": "11959.0",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "579",
+        "score": "11958.1",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "245",
+        "score": "11957.0",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2452,
+      "sangam": 13,
+      "halfSangam": 36,
+      "fiftyRate": 0.0902738960313024,
+      "lines": 2892,
+      "triggers": 206
+    }
+  },
+  {
+    "market": "KALYAN",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "456",
+    "alternates": [
+      "249",
+      "348",
+      "113"
+    ],
+    "openAnk": 5,
+    "jodi": "52",
+    "jodiAlts": [
+      "50",
+      "56",
+      "58"
+    ],
+    "closePanel": "567",
+    "closeAnk": 8,
+    "sources": [
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "CP",
+      "JODI",
+      "RECENT",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "456",
+        "score": "23549.8",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "249",
+        "score": "20208.1",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "348",
+        "score": "20208.0",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "113",
+        "score": "20206.9",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "447",
+        "score": "20203.3",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 4083,
+      "sangam": 10,
+      "halfSangam": 66,
+      "fiftyRate": 0.09269102990033222,
+      "lines": 4953,
+      "triggers": 368
+    }
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "137",
+    "alternates": [
+      "128",
+      "678",
+      "236"
+    ],
+    "openAnk": 1,
+    "jodi": "11",
+    "jodiAlts": [
+      "17",
+      "19",
+      "10"
+    ],
+    "closePanel": "246",
+    "closeAnk": 2,
+    "sources": [
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "CP",
+      "JODI",
+      "RECENT",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "137",
+        "score": "17432.3",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "128",
+        "score": "17431.2",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "678",
+        "score": "17430.2",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "236",
+        "score": "15192.2",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM"
+        ]
+      },
+      {
+        "panel": "489",
+        "score": "13489.7",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2755,
+      "sangam": 2,
+      "halfSangam": 55,
+      "fiftyRate": 0.09894077997111218,
+      "lines": 3204,
+      "triggers": 265
+    }
+  },
+  {
+    "market": "MILAN NIGHT",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "239",
+    "alternates": [
+      "347",
+      "248",
+      "789"
+    ],
+    "openAnk": 4,
+    "jodi": "43",
+    "jodiAlts": [
+      "42",
+      "44",
+      "46"
+    ],
+    "closePanel": "138",
+    "closeAnk": 2,
+    "sources": [
+      "PANEL",
+      "ANK",
+      "FAMILY",
+      "DOW",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "239",
+        "score": "13550.4",
+        "srcs": [
+          "PANEL",
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "347",
+        "score": "13540.7",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "248",
+        "score": "13535.7",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "789",
+        "score": "12158.4",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM",
+          "LINE"
+        ]
+      },
+      {
+        "panel": "167",
+        "score": "10003.0",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2310,
+      "sangam": 12,
+      "halfSangam": 40,
+      "fiftyRate": 0.08663366336633663,
+      "lines": 2688,
+      "triggers": 207
+    }
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "357",
+    "alternates": [
+      "258",
+      "456",
+      "249"
+    ],
+    "openAnk": 5,
+    "jodi": "52",
+    "jodiAlts": [
+      "53",
+      "58",
+      "50"
+    ],
+    "closePanel": "124",
+    "closeAnk": 7,
+    "sources": [
+      "ANK",
+      "DOW",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "DODGE_FAM"
+    ],
+    "strongAnk": false,
+    "topScores": [
+      {
+        "panel": "357",
+        "score": "14717.9",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "258",
+        "score": "12801.8",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "456",
+        "score": "12797.7",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "249",
+        "score": "12797.4",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "168",
+        "score": "12796.9",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2600,
+      "sangam": 0,
+      "halfSangam": 54,
+      "fiftyRate": 0.07284595300261097,
+      "lines": 3024,
+      "triggers": 219
+    }
+  },
+  {
+    "market": "MAIN BAZAR",
+    "lastDate": "19/10/2026",
+    "predictFor": "20/10/2026",
+    "panel": "223",
+    "alternates": [
+      "377",
+      "278",
+      "557"
+    ],
+    "openAnk": 7,
+    "jodi": "70",
+    "jodiAlts": [
+      "71",
+      "75",
+      "77"
+    ],
+    "closePanel": "168",
+    "closeAnk": 5,
+    "sources": [
+      "ANK",
+      "DOW",
+      "CP",
+      "JODI",
+      "LINE_ANK",
+      "LINE_FAM",
+      "DODGE_FAM"
+    ],
+    "strongAnk": true,
+    "topScores": [
+      {
+        "panel": "223",
+        "score": "14429.1",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "377",
+        "score": "14429.1",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CP",
+          "JODI",
+          "LINE_ANK",
+          "LINE_FAM",
+          "DODGE_FAM"
+        ]
+      },
+      {
+        "panel": "278",
+        "score": "12585.4",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "CUT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK",
+          "LINE_FAM"
+        ]
+      },
+      {
+        "panel": "557",
+        "score": "12292.1",
+        "srcs": [
+          "ANK",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "LINE_ANK"
+        ]
+      },
+      {
+        "panel": "368",
+        "score": "12285.5",
+        "srcs": [
+          "ANK",
+          "FAMILY",
+          "DOW",
+          "ROT",
+          "CP",
+          "JODI",
+          "RECENT",
+          "LINE_ANK"
+        ]
+      }
+    ],
+    "stats": {
+      "samples": 2648,
+      "sangam": 6,
+      "halfSangam": 31,
+      "fiftyRate": 0.09002557544757034,
+      "lines": 3091,
+      "triggers": 214
+    }
+  }
+]

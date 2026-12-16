@@ -1,0 +1,1056 @@
+[
+  {
+    "market": "KALYAN",
+    "lastDate": "16/10/2026",
+    "predictFor": "17/10/2026",
+    "panel": "149",
+    "alternates": [
+      "136",
+      "694",
+      "699"
+    ],
+    "scores": [
+      {
+        "panel": "149",
+        "score": "4414.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "136",
+        "score": "3511.1",
+        "sources": [
+          "ANK_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "694",
+        "score": "662.2",
+        "sources": [
+          "DODGE_CUT"
+        ]
+      },
+      {
+        "panel": "699",
+        "score": "562.5",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "469",
+        "score": "552.1",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 4,
+    "jodi": "40",
+    "jodiAlts": [
+      "42",
+      "49",
+      "44"
+    ],
+    "closePanel": "567",
+    "closeAnk": 8,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "DOW_PATTERN",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "LINE_JUMPING_BWD_1"
+    ],
+    "q1Answer": {
+      "same": 13,
+      "diff": 145,
+      "total": 158,
+      "sameRate": 0.08227848101265822,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 371
+  },
+  {
+    "market": "MAIN BAZAR",
+    "lastDate": "16/10/2026",
+    "predictFor": "17/10/2026",
+    "panel": "159",
+    "alternates": [
+      "145",
+      "569",
+      "456"
+    ],
+    "scores": [
+      {
+        "panel": "159",
+        "score": "3658.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "145",
+        "score": "472.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "569",
+        "score": "462.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "456",
+        "score": "455.2",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "140",
+        "score": "439.0",
+        "sources": [
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 5,
+    "jodi": "58",
+    "jodiAlts": [
+      "54",
+      "59",
+      "52"
+    ],
+    "closePanel": "126",
+    "closeAnk": 9,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28D",
+      "LINE_JUMPING_SORTED"
+    ],
+    "q1Answer": {
+      "same": 14,
+      "diff": 142,
+      "total": 156,
+      "sameRate": 0.08974358974358974,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 208
+  },
+  {
+    "market": "MILAN DAY",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "579",
+    "alternates": [
+      "468",
+      "457",
+      "259"
+    ],
+    "scores": [
+      {
+        "panel": "579",
+        "score": "3304.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "468",
+        "score": "3140.0",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "457",
+        "score": "416.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "259",
+        "score": "414.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "245",
+        "score": "412.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "CP_CONSTRAINT",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 1,
+    "jodi": "12",
+    "jodiAlts": [
+      "17",
+      "11",
+      "10"
+    ],
+    "closePanel": "129",
+    "closeAnk": 2,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "RECENT_28D",
+      "LINE_JUMPING_SORTED"
+    ],
+    "q1Answer": {
+      "same": 15,
+      "diff": 142,
+      "total": 157,
+      "sameRate": 0.09554140127388536,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 271
+  },
+  {
+    "market": "MILAN NIGHT",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "269",
+    "alternates": [
+      "158",
+      "147",
+      "714"
+    ],
+    "scores": [
+      {
+        "panel": "269",
+        "score": "3267.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "158",
+        "score": "2413.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "147",
+        "score": "993.4",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CUT_DIRECT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_CUT",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "714",
+        "score": "490.1",
+        "sources": [
+          "DODGE_CUT"
+        ]
+      },
+      {
+        "panel": "179",
+        "score": "433.9",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 7,
+    "jodi": "72",
+    "jodiAlts": [
+      "78",
+      "70",
+      "75"
+    ],
+    "closePanel": "478",
+    "closeAnk": 9,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28D",
+      "LINE_JUMPING_SORTED"
+    ],
+    "q1Answer": {
+      "same": 13,
+      "diff": 143,
+      "total": 156,
+      "sameRate": 0.08333333333333333,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 271
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "677",
+    "alternates": [
+      "788",
+      "566",
+      "122"
+    ],
+    "scores": [
+      {
+        "panel": "677",
+        "score": "4704.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "788",
+        "score": "3610.7",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "566",
+        "score": "3467.1",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_FWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "122",
+        "score": "2411.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_DIRECT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_CUT",
+          "DODGE_FAMILY",
+          "DODGE_CUT"
+        ]
+      },
+      {
+        "panel": "127",
+        "score": "604.4",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 0,
+    "jodi": "05",
+    "jodiAlts": [
+      "08",
+      "09",
+      "00"
+    ],
+    "closePanel": "145",
+    "closeAnk": 0,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28D",
+      "LINE_JUMPING_SORTED"
+    ],
+    "q1Answer": {
+      "same": 11,
+      "diff": 145,
+      "total": 156,
+      "sameRate": 0.07051282051282051,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 428
+  },
+  {
+    "market": "PUNA BAZAR",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "156",
+    "alternates": [
+      "378",
+      "267",
+      "127"
+    ],
+    "scores": [
+      {
+        "panel": "156",
+        "score": "3322.1",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "378",
+        "score": "3112.0",
+        "sources": [
+          "ANK_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "267",
+        "score": "2853.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "127",
+        "score": "616.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CUT_DIRECT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_CUT"
+        ]
+      },
+      {
+        "panel": "115",
+        "score": "424.6",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 2,
+    "jodi": "23",
+    "jodiAlts": [
+      "28",
+      "22",
+      "27"
+    ],
+    "closePanel": "578",
+    "closeAnk": 0,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28D",
+      "LINE_JUMPING_BWD_1"
+    ],
+    "q1Answer": {
+      "same": 14,
+      "diff": 140,
+      "total": 154,
+      "sameRate": 0.09090909090909091,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 307
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "258",
+    "alternates": [
+      "147",
+      "269",
+      "578"
+    ],
+    "scores": [
+      {
+        "panel": "258",
+        "score": "4761.2",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "147",
+        "score": "4509.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_SLIDING_PANEL",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "269",
+        "score": "1057.1",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_DIRECT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_CUT"
+        ]
+      },
+      {
+        "panel": "578",
+        "score": "592.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "235",
+        "score": "591.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 5,
+    "jodi": "54",
+    "jodiAlts": [
+      "51",
+      "56",
+      "52"
+    ],
+    "closePanel": "256",
+    "closeAnk": 3,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "LINE_JUMPING_FWD_1"
+    ],
+    "q1Answer": {
+      "same": 18,
+      "diff": 138,
+      "total": 156,
+      "sameRate": 0.11538461538461539,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 471
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "lastDate": "16/10/2026",
+    "predictFor": "17/10/2026",
+    "panel": "368",
+    "alternates": [
+      "257",
+      "146",
+      "813"
+    ],
+    "scores": [
+      {
+        "panel": "368",
+        "score": "3109.4",
+        "sources": [
+          "ANK_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "257",
+        "score": "3064.7",
+        "sources": [
+          "ANK_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_SLIDING_PANEL",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "146",
+        "score": "2414.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "813",
+        "score": "466.4",
+        "sources": [
+          "DODGE_CUT"
+        ]
+      },
+      {
+        "panel": "138",
+        "score": "391.0",
+        "sources": [
+          "ANK_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 7,
+    "jodi": "77",
+    "jodiAlts": [
+      "74",
+      "79",
+      "72"
+    ],
+    "closePanel": "135",
+    "closeAnk": 9,
+    "sources": [
+      "ANK_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "LINE_JUMPING_FWD_1"
+    ],
+    "q1Answer": {
+      "same": 15,
+      "diff": 140,
+      "total": 155,
+      "sameRate": 0.0967741935483871,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 331
+  },
+  {
+    "market": "SRIDEVI",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "246",
+    "alternates": [
+      "468",
+      "357",
+      "791"
+    ],
+    "scores": [
+      {
+        "panel": "246",
+        "score": "3617.3",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "468",
+        "score": "3221.6",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "357",
+        "score": "2455.8",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "791",
+        "score": "542.6",
+        "sources": [
+          "DODGE_CUT"
+        ]
+      },
+      {
+        "panel": "124",
+        "score": "469.6",
+        "sources": [
+          "PANEL_TRANS",
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "DOW_PATTERN",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 2,
+    "jodi": "26",
+    "jodiAlts": [
+      "24",
+      "29",
+      "23"
+    ],
+    "closePanel": "137",
+    "closeAnk": 1,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "LINE_JUMPING_BWD_1"
+    ],
+    "q1Answer": {
+      "same": 17,
+      "diff": 141,
+      "total": 158,
+      "sameRate": 0.10759493670886076,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 324
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "lastDate": "18/10/2026",
+    "predictFor": "19/10/2026",
+    "panel": "256",
+    "alternates": [
+      "367",
+      "145",
+      "157"
+    ],
+    "scores": [
+      {
+        "panel": "256",
+        "score": "2567.7",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_FWD_1",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "367",
+        "score": "2331.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "ROT_SAME",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "145",
+        "score": "2268.5",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_BWD_1"
+        ]
+      },
+      {
+        "panel": "157",
+        "score": "332.7",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "567",
+        "score": "322.2",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 3,
+    "jodi": "31",
+    "jodiAlts": [
+      "32",
+      "37",
+      "38"
+    ],
+    "closePanel": "246",
+    "closeAnk": 2,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "ROT_FWD_1",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28D",
+      "LINE_JUMPING_SORTED"
+    ],
+    "q1Answer": {
+      "same": 17,
+      "diff": 139,
+      "total": 156,
+      "sameRate": 0.10897435897435898,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 278
+  },
+  {
+    "market": "TIME BAZAR",
+    "lastDate": "17/10/2026",
+    "predictFor": "18/10/2026",
+    "panel": "126",
+    "alternates": [
+      "237",
+      "167",
+      "671"
+    ],
+    "scores": [
+      {
+        "panel": "126",
+        "score": "3804.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "RECENT_28D",
+          "LINE_JUMPING_SORTED"
+        ]
+      },
+      {
+        "panel": "237",
+        "score": "3068.5",
+        "sources": [
+          "ANK_TRANS",
+          "ROT_BWD_1",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_FWD_1"
+        ]
+      },
+      {
+        "panel": "167",
+        "score": "1261.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CUT_DIRECT",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "LINE_JUMPING_CUT",
+          "DODGE_FAMILY"
+        ]
+      },
+      {
+        "panel": "671",
+        "score": "570.7",
+        "sources": [
+          "DODGE_CUT"
+        ]
+      },
+      {
+        "panel": "266",
+        "score": "477.9",
+        "sources": [
+          "ANK_TRANS",
+          "FAMILY_TRANS",
+          "CP_CONSTRAINT",
+          "JODI_TRANS",
+          "DODGE_FAMILY"
+        ]
+      }
+    ],
+    "openAnk": 9,
+    "jodi": "97",
+    "jodiAlts": [
+      "99",
+      "94",
+      "91"
+    ],
+    "closePanel": "138",
+    "closeAnk": 2,
+    "sources": [
+      "ANK_TRANS",
+      "FAMILY_TRANS",
+      "CUT_TRANS",
+      "CP_CONSTRAINT",
+      "JODI_TRANS",
+      "RECENT_28D",
+      "LINE_JUMPING_SORTED"
+    ],
+    "q1Answer": {
+      "same": 10,
+      "diff": 148,
+      "total": 158,
+      "sameRate": 0.06329113924050633,
+      "rule": "DIFF"
+    },
+    "lineSignalsCount": 274
+  }
+]

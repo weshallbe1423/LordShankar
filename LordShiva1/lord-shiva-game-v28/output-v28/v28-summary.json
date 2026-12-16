@@ -1,0 +1,3696 @@
+[
+  {
+    "market": "SRIDEVI",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "136",
+          "score": 1.38,
+          "sigs": [
+            "PANEL",
+            "RECENT",
+            "FORWARD_LOG",
+            "MULTI_DAY"
+          ]
+        },
+        {
+          "value": "163",
+          "score": 0.9659999999999999,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "136",
+          "score": 1.31,
+          "sigs": [
+            "PANEL",
+            "RECENT",
+            "FORWARD_LOG",
+            "MULTI_DAY"
+          ]
+        },
+        {
+          "value": "579",
+          "score": 0.98,
+          "sigs": [
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 0,
+          "score": 6.43,
+          "sigs": [
+            "PANEL",
+            "CP",
+            "RECENT",
+            "FREQ_ANK",
+            "FORWARD_LOG",
+            "MULTI_DAY"
+          ]
+        },
+        {
+          "value": 9,
+          "score": 4.99,
+          "sigs": [
+            "CUT",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "LINE_ANK",
+            "LINE_FAM"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 0,
+          "score": 6.26,
+          "sigs": [
+            "PANEL",
+            "CP",
+            "RECENT",
+            "FREQ_ANK",
+            "FORWARD_LOG",
+            "MULTI_DAY"
+          ]
+        },
+        {
+          "value": 9,
+          "score": 5.62,
+          "sigs": [
+            "CUT",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "LINE_ANK",
+            "LINE_FAM"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "98",
+          "score": 7.3,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_FAM"
+          ]
+        },
+        {
+          "value": "81",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 3.26,
+          "sigs": [
+            "ANK",
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "13",
+          "score": 2.55,
+          "sigs": [
+            "PANEL",
+            "FAMILY",
+            "RECENT",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "MULTI_DAY"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 3.15,
+          "sigs": [
+            "ANK",
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "13",
+          "score": 2.47,
+          "sigs": [
+            "PANEL",
+            "FAMILY",
+            "RECENT",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "MULTI_DAY"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 53.5,
+        "level": "MED"
+      },
+      "closePanel": {
+        "score": 65.2,
+        "level": "HIGH"
+      },
+      "openAnk": {
+        "score": 30.7,
+        "level": "LOW"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 28.3,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 28.1,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 114,
+      "openPanelFamily": 157,
+      "closePanelExact": 50,
+      "closePanelFamily": 213,
+      "openAnkMatch": 714,
+      "closeAnkMatch": 624,
+      "jodiMatch": 81,
+      "jodiCutToFamily": 395,
+      "openCPMatch": 341,
+      "closeCPMatch": 334,
+      "half50Match": 8,
+      "full100Match": 0,
+      "fieldCoverage50": 34,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 64885,
+        "wins": 2655,
+        "net": 306815,
+        "roi": 472.9
+      },
+      "jodi": {
+        "trades": 64885,
+        "wins": 1429,
+        "net": 63725,
+        "roi": 98.2
+      },
+      "ank": {
+        "trades": 64885,
+        "wins": 14517,
+        "net": 65768,
+        "roi": 101.4
+      },
+      "family": {
+        "trades": 64885,
+        "wins": 5498,
+        "net": -37395,
+        "roi": -57.6
+      },
+      "cp": {
+        "trades": 64885,
+        "wins": 8697,
+        "net": -38794,
+        "roi": -59.8
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "jodi_ank_mismatch"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.005420333304968266
+    },
+    "chartLen": 3037
+  },
+  {
+    "market": "TIME BAZAR",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "018",
+          "score": 1.66,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "563",
+          "score": 1.162,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "236",
+          "score": 0.98,
+          "sigs": [
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": "130",
+          "score": 0.98,
+          "sigs": [
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 1,
+          "score": 5.51,
+          "sigs": [
+            "ANK",
+            "ROT",
+            "JODI",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": 4,
+          "score": 4.63,
+          "sigs": [
+            "CUT",
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 1,
+          "score": 5.6,
+          "sigs": [
+            "ANK",
+            "ROT",
+            "JODI",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": 4,
+          "score": 3.98,
+          "sigs": [
+            "CUT",
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "46",
+          "score": 6.84,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "11",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "01",
+          "score": 3.37,
+          "sigs": [
+            "CUT",
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "12",
+          "score": 2.26,
+          "sigs": [
+            "ANK",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_FAM",
+            "MULTI_DAY"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "01",
+          "score": 2.79,
+          "sigs": [
+            "CUT",
+            "CP",
+            "FREQ_JODI",
+            "BERIJ",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "12",
+          "score": 2.15,
+          "sigs": [
+            "ANK",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_FAM",
+            "MULTI_DAY"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 26.2,
+        "level": "LOW"
+      },
+      "closePanel": {
+        "score": 25.4,
+        "level": "LOW"
+      },
+      "openAnk": {
+        "score": 38,
+        "level": "MED"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 33.9,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 24.3,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 115,
+      "openPanelFamily": 161,
+      "closePanelExact": 39,
+      "closePanelFamily": 300,
+      "openAnkMatch": 653,
+      "closeAnkMatch": 607,
+      "jodiMatch": 53,
+      "jodiCutToFamily": 416,
+      "openCPMatch": 383,
+      "closeCPMatch": 304,
+      "half50Match": 11,
+      "full100Match": 1,
+      "fieldCoverage50": 53,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 67740,
+        "wins": 2770,
+        "net": 320060,
+        "roi": 472.5
+      },
+      "jodi": {
+        "trades": 67740,
+        "wins": 1482,
+        "net": 65640,
+        "roi": 96.9
+      },
+      "ank": {
+        "trades": 67740,
+        "wins": 15170,
+        "net": 68790,
+        "roi": 101.6
+      },
+      "family": {
+        "trades": 67740,
+        "wins": 5659,
+        "net": -39445,
+        "roi": -58.2
+      },
+      "cp": {
+        "trades": 67740,
+        "wins": 9080,
+        "net": -40500,
+        "roi": -59.8
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "openPanel:invalid",
+        "jodi_ank_mismatch"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.05326125901428726
+    },
+    "chartLen": 2855
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "033",
+          "score": 2.12,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "588",
+          "score": 1.484,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "124",
+          "score": 2.02,
+          "sigs": [
+            "FREQ_PANEL",
+            "FREQ_FAM",
+            "BERIJ",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "128",
+          "score": 1.18,
+          "sigs": [
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 7,
+          "score": 6.13,
+          "sigs": [
+            "CUT",
+            "FREQ_PANEL",
+            "FREQ_FAM",
+            "BERIJ",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 1,
+          "score": 5.8,
+          "sigs": [
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "BACKWARD"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 7,
+          "score": 5.72,
+          "sigs": [
+            "CUT",
+            "FREQ_PANEL",
+            "FREQ_FAM",
+            "BERIJ",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 1,
+          "score": 5.7,
+          "sigs": [
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "BACKWARD"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "70",
+          "score": 6.89,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "17",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 4.51,
+          "sigs": [
+            "ANK",
+            "JODI",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BERIJ",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "03",
+          "score": 1.87,
+          "sigs": [
+            "CUT",
+            "LINE_PANEL"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 4.51,
+          "sigs": [
+            "ANK",
+            "JODI",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BERIJ",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "03",
+          "score": 0.96,
+          "sigs": [
+            "CUT",
+            "LINE_PANEL"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 29.9,
+        "level": "LOW"
+      },
+      "closePanel": {
+        "score": 60,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 29.6,
+        "level": "LOW"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 37.1,
+        "level": "MED"
+      },
+      "closeCP": {
+        "score": 37.1,
+        "level": "MED"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 109,
+      "openPanelFamily": 311,
+      "closePanelExact": 74,
+      "closePanelFamily": 299,
+      "openAnkMatch": 788,
+      "closeAnkMatch": 710,
+      "jodiMatch": 80,
+      "jodiCutToFamily": 524,
+      "openCPMatch": 522,
+      "closeCPMatch": 465,
+      "half50Match": 15,
+      "full100Match": 0,
+      "fieldCoverage50": 76,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 71054,
+        "wins": 2879,
+        "net": 332006,
+        "roi": 467.3
+      },
+      "jodi": {
+        "trades": 71054,
+        "wins": 1562,
+        "net": 69526,
+        "roi": 97.8
+      },
+      "ank": {
+        "trades": 71054,
+        "wins": 15958,
+        "net": 72568,
+        "roi": 102.1
+      },
+      "family": {
+        "trades": 71054,
+        "wins": 5970,
+        "net": -41204,
+        "roi": -58
+      },
+      "cp": {
+        "trades": 71054,
+        "wins": 9602,
+        "net": -42248,
+        "roi": -59.5
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "openPanel:invalid"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.052404476042865474
+    },
+    "chartLen": 3314
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "024",
+          "score": 1.38,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "579",
+          "score": 0.9659999999999999,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "127",
+          "score": 1.3,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI"
+          ]
+        },
+        {
+          "value": "158",
+          "score": 0.66,
+          "sigs": [
+            "PANEL",
+            "FORWARD_LOG"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 6,
+          "score": 5.43,
+          "sigs": [
+            "FAMILY",
+            "DOW",
+            "LINE_FAM",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": 4,
+          "score": 4.31,
+          "sigs": [
+            "PANEL",
+            "JODI",
+            "FORWARD_LOG",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 4,
+          "score": 4.22,
+          "sigs": [
+            "PANEL",
+            "JODI",
+            "FORWARD_LOG",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": 6,
+          "score": 3.74,
+          "sigs": [
+            "FAMILY",
+            "DOW",
+            "LINE_FAM",
+            "LINE_PANEL"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "17",
+          "score": 7.49,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_FAM",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "44",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 3.73,
+          "sigs": [
+            "ANK",
+            "FAMILY",
+            "RECENT",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "02",
+          "score": 1.79,
+          "sigs": [
+            "LINE_FAM",
+            "LINE_PANEL"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 3.67,
+          "sigs": [
+            "ANK",
+            "FAMILY",
+            "RECENT",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "02",
+          "score": 0.75,
+          "sigs": [
+            "LINE_FAM",
+            "LINE_PANEL"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 23.9,
+        "level": "LOW"
+      },
+      "closePanel": {
+        "score": 36.7,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 33.5,
+        "level": "LOW"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 32.4,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 32.3,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 158,
+      "openPanelFamily": 429,
+      "closePanelExact": 61,
+      "closePanelFamily": 425,
+      "openAnkMatch": 836,
+      "closeAnkMatch": 846,
+      "jodiMatch": 59,
+      "jodiCutToFamily": 554,
+      "openCPMatch": 558,
+      "closeCPMatch": 486,
+      "half50Match": 16,
+      "full100Match": 2,
+      "fieldCoverage50": 67,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 75053,
+        "wins": 3037,
+        "net": 350127,
+        "roi": 466.5
+      },
+      "jodi": {
+        "trades": 75053,
+        "wins": 1621,
+        "net": 70837,
+        "roi": 94.4
+      },
+      "ank": {
+        "trades": 75053,
+        "wins": 16794,
+        "net": 76093,
+        "roi": 101.4
+      },
+      "family": {
+        "trades": 75053,
+        "wins": 6399,
+        "net": -43058,
+        "roi": -57.4
+      },
+      "cp": {
+        "trades": 75053,
+        "wins": 10160,
+        "net": -44573,
+        "roi": -59.4
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "openPanel:invalid",
+        "jodi_ank_mismatch"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.052082011890492594
+    },
+    "chartLen": 3999
+  },
+  {
+    "market": "MILAN DAY",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "137",
+          "score": 1.11,
+          "sigs": [
+            "CP",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": "173",
+          "score": 0.777,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "137",
+          "score": 1.29,
+          "sigs": [
+            "CP",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": "157",
+          "score": 0.66,
+          "sigs": [
+            "RECENT",
+            "MULTI_DAY"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 3,
+          "score": 5.54,
+          "sigs": [
+            "ANK",
+            "CUT",
+            "RECENT",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 1,
+          "score": 4.4,
+          "sigs": [
+            "CP",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 3,
+          "score": 5.14,
+          "sigs": [
+            "ANK",
+            "CUT",
+            "RECENT",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 1,
+          "score": 4.4,
+          "sigs": [
+            "CP",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "30",
+          "score": 7.25,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "CHAIN2",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "27",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 2.39,
+          "sigs": [
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BERIJ"
+          ]
+        },
+        {
+          "value": "13",
+          "score": 1.42,
+          "sigs": [
+            "DOW",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 2.32,
+          "sigs": [
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BERIJ"
+          ]
+        },
+        {
+          "value": "13",
+          "score": 1.76,
+          "sigs": [
+            "DOW",
+            "CP",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 45,
+        "level": "MED"
+      },
+      "closePanel": {
+        "score": 36.3,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 38,
+        "level": "MED"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 30.6,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 30.3,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 106,
+      "openPanelFamily": 223,
+      "closePanelExact": 30,
+      "closePanelFamily": 215,
+      "openAnkMatch": 561,
+      "closeAnkMatch": 454,
+      "jodiMatch": 65,
+      "jodiCutToFamily": 348,
+      "openCPMatch": 339,
+      "closeCPMatch": 251,
+      "half50Match": 18,
+      "full100Match": 1,
+      "fieldCoverage50": 42,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 77445,
+        "wins": 3143,
+        "net": 362575,
+        "roi": 468.2
+      },
+      "jodi": {
+        "trades": 77445,
+        "wins": 1686,
+        "net": 74295,
+        "roi": 95.9
+      },
+      "ank": {
+        "trades": 77445,
+        "wins": 17355,
+        "net": 78750,
+        "roi": 101.7
+      },
+      "family": {
+        "trades": 77445,
+        "wins": 6622,
+        "net": -44335,
+        "roi": -57.2
+      },
+      "cp": {
+        "trades": 77445,
+        "wins": 10499,
+        "net": -45948,
+        "roi": -59.3
+      }
+    },
+    "integrity": {
+      "ok": true,
+      "issues": []
+    },
+    "nbPred": {
+      "hit": 0.006030872759366659
+    },
+    "chartLen": 2392
+  },
+  {
+    "market": "KALYAN",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "136",
+          "score": 6.7,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "163",
+          "score": 1.19,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "126",
+          "score": 1.15,
+          "sigs": [
+            "ANK",
+            "JODI",
+            "FREQ_ANK"
+          ]
+        },
+        {
+          "value": "368",
+          "score": 0.99,
+          "sigs": [
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 9,
+          "score": 5.92,
+          "sigs": [
+            "ANK",
+            "CHAIN2",
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_FAM"
+          ]
+        },
+        {
+          "value": 6,
+          "score": 4.07,
+          "sigs": [
+            "CUT",
+            "RECENT",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 9,
+          "score": 5.95,
+          "sigs": [
+            "ANK",
+            "CHAIN2",
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_FAM"
+          ]
+        },
+        {
+          "value": 6,
+          "score": 3.6,
+          "sigs": [
+            "CUT",
+            "RECENT",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "62",
+          "score": 8.06,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "CHAIN2",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "97",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "13",
+          "score": 2.26,
+          "sigs": [
+            "FAMILY",
+            "CHAIN2",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "12",
+          "score": 1.88,
+          "sigs": [
+            "ANK",
+            "JODI",
+            "FREQ_ANK",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 2.32,
+          "sigs": [
+            "ANK",
+            "CP",
+            "JODI",
+            "FREQ_ANK",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "13",
+          "score": 1.65,
+          "sigs": [
+            "FAMILY",
+            "CHAIN2",
+            "LINE_PANEL"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 70.6,
+        "level": "HIGH"
+      },
+      "closePanel": {
+        "score": 35.2,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 29.1,
+        "level": "LOW"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 21.1,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 30.3,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 144,
+      "openPanelFamily": 284,
+      "closePanelExact": 44,
+      "closePanelFamily": 339,
+      "openAnkMatch": 886,
+      "closeAnkMatch": 788,
+      "jodiMatch": 81,
+      "jodiCutToFamily": 593,
+      "openCPMatch": 486,
+      "closeCPMatch": 436,
+      "half50Match": 16,
+      "full100Match": 0,
+      "fieldCoverage50": 41,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 81475,
+        "wins": 3287,
+        "net": 378705,
+        "roi": 464.8
+      },
+      "jodi": {
+        "trades": 81475,
+        "wins": 1767,
+        "net": 77555,
+        "roi": 95.2
+      },
+      "ank": {
+        "trades": 81475,
+        "wins": 18241,
+        "net": 82694,
+        "roi": 101.5
+      },
+      "family": {
+        "trades": 81475,
+        "wins": 6906,
+        "net": -46945,
+        "roi": -57.6
+      },
+      "cp": {
+        "trades": 81475,
+        "wins": 10985,
+        "net": -48520,
+        "roi": -59.6
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "jodi_ank_mismatch"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.052157196451689335
+    },
+    "chartLen": 4030
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "059",
+          "score": 1.62,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "127",
+          "score": 6.4399999999999995,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "127",
+          "score": 1.57,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "113",
+          "score": 0.66,
+          "sigs": [
+            "PANEL",
+            "FORWARD_LOG"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 0,
+          "score": 7.98,
+          "sigs": [
+            "ANK",
+            "DOW",
+            "CUT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 4,
+          "score": 3.07,
+          "sigs": [
+            "JODI",
+            "LINE_PANEL"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 0,
+          "score": 7.31,
+          "sigs": [
+            "ANK",
+            "DOW",
+            "CUT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 1,
+          "score": 2.21,
+          "sigs": [
+            "ROT",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "01",
+          "score": 6.78,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "44",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 3.7,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "BERIJ",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "05",
+          "score": 1.49,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 3.58,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "BERIJ",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "01",
+          "score": 0.92,
+          "sigs": [
+            "CUT",
+            "JODI"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 25.7,
+        "level": "LOW"
+      },
+      "closePanel": {
+        "score": 48.3,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 36.3,
+        "level": "MED"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 32.3,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 32.1,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 132,
+      "openPanelFamily": 185,
+      "closePanelExact": 42,
+      "closePanelFamily": 129,
+      "openAnkMatch": 575,
+      "closeAnkMatch": 539,
+      "jodiMatch": 71,
+      "jodiCutToFamily": 406,
+      "openCPMatch": 372,
+      "closeCPMatch": 278,
+      "half50Match": 14,
+      "full100Match": 1,
+      "fieldCoverage50": 50,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 84186,
+        "wins": 3419,
+        "net": 394474,
+        "roi": 468.6
+      },
+      "jodi": {
+        "trades": 84186,
+        "wins": 1838,
+        "net": 81234,
+        "roi": 96.5
+      },
+      "ank": {
+        "trades": 84186,
+        "wins": 18816,
+        "net": 85158,
+        "roi": 101.2
+      },
+      "family": {
+        "trades": 84186,
+        "wins": 7091,
+        "net": -48731,
+        "roi": -57.9
+      },
+      "cp": {
+        "trades": 84186,
+        "wins": 11357,
+        "net": -50115,
+        "roi": -59.5
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "openPanel:invalid"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.0517953285733472
+    },
+    "chartLen": 2711
+  },
+  {
+    "market": "MILAN NIGHT",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "358",
+          "score": 21.76,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "385",
+          "score": 1.232,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "129",
+          "score": 1.5,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FREQ_ANK",
+            "FORWARD_LOG"
+          ]
+        },
+        {
+          "value": "568",
+          "score": 0.98,
+          "sigs": [
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 6,
+          "score": 5.19,
+          "sigs": [
+            "FAMILY",
+            "RECENT",
+            "BERIJ",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": 2,
+          "score": 4.51,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FREQ_ANK",
+            "FORWARD_LOG"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 2,
+          "score": 4.29,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FREQ_ANK",
+            "FORWARD_LOG"
+          ]
+        },
+        {
+          "value": 9,
+          "score": 4.21,
+          "sigs": [
+            "CUT",
+            "FREQ_PANEL",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "93",
+          "score": 7.15,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK",
+            "LINE_PANEL"
+          ]
+        },
+        {
+          "value": "84",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 5.24,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "FORWARD_LOG",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "35",
+          "score": 1.54,
+          "sigs": [
+            "LINE_PANEL"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 4.92,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "FORWARD_LOG",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "56",
+          "score": 0.98,
+          "sigs": [
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "closePanel": {
+        "score": 46.8,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 33.1,
+        "level": "LOW"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 44.8,
+        "level": "MED"
+      },
+      "closeCP": {
+        "score": 44.1,
+        "level": "MED"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 105,
+      "openPanelFamily": 177,
+      "closePanelExact": 20,
+      "closePanelFamily": 269,
+      "openAnkMatch": 493,
+      "closeAnkMatch": 462,
+      "jodiMatch": 41,
+      "jodiCutToFamily": 313,
+      "openCPMatch": 346,
+      "closeCPMatch": 246,
+      "half50Match": 10,
+      "full100Match": 2,
+      "fieldCoverage50": 39,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 86436,
+        "wins": 3524,
+        "net": 406924,
+        "roi": 470.8
+      },
+      "jodi": {
+        "trades": 86436,
+        "wins": 1879,
+        "net": 82674,
+        "roi": 95.6
+      },
+      "ank": {
+        "trades": 86436,
+        "wins": 19309,
+        "net": 87345,
+        "roi": 101.1
+      },
+      "family": {
+        "trades": 86436,
+        "wins": 7268,
+        "net": -50096,
+        "roi": -58
+      },
+      "cp": {
+        "trades": 86436,
+        "wins": 11703,
+        "net": -51327,
+        "roi": -59.4
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "jodi_ank_mismatch"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.05183570259327476
+    },
+    "chartLen": 2250
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "lastDate": "14/12/2026",
+    "nextDate": "15/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "069",
+          "score": 1.27,
+          "sigs": [
+            "DOW",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": "514",
+          "score": 0.8889999999999999,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "069",
+          "score": 1.45,
+          "sigs": [
+            "DOW",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        },
+        {
+          "value": "124",
+          "score": 0.87,
+          "sigs": [
+            "ANK",
+            "FREQ_FAM"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 0,
+          "score": 6.63,
+          "sigs": [
+            "PANEL",
+            "ROT",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "BACKWARD",
+            "FORWARD_LOG"
+          ]
+        },
+        {
+          "value": 5,
+          "score": 3.13,
+          "sigs": [
+            "DOW",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 0,
+          "score": 6.63,
+          "sigs": [
+            "PANEL",
+            "ROT",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "BACKWARD",
+            "FORWARD_LOG"
+          ]
+        },
+        {
+          "value": 7,
+          "score": 2.97,
+          "sigs": [
+            "ANK",
+            "RECENT",
+            "FREQ_FAM"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "68",
+          "score": 6.76,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "36",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 2.39,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "06",
+          "score": 1.74,
+          "sigs": [
+            "DOW",
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 2.28,
+          "sigs": [
+            "ANK",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "13",
+          "score": 1.72,
+          "sigs": [
+            "FAMILY",
+            "ROT",
+            "CP",
+            "MULTI_DAY"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 45.5,
+        "level": "MED"
+      },
+      "closePanel": {
+        "score": 37.4,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 30.5,
+        "level": "LOW"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 30.6,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 30.2,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 133,
+      "openPanelFamily": 293,
+      "closePanelExact": 27,
+      "closePanelFamily": 509,
+      "openAnkMatch": 521,
+      "closeAnkMatch": 491,
+      "jodiMatch": 49,
+      "jodiCutToFamily": 392,
+      "openCPMatch": 361,
+      "closeCPMatch": 259,
+      "half50Match": 17,
+      "full100Match": 1,
+      "fieldCoverage50": 60,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 88970,
+        "wins": 3657,
+        "net": 423010,
+        "roi": 475.5
+      },
+      "jodi": {
+        "trades": 88970,
+        "wins": 1928,
+        "net": 84550,
+        "roi": 95
+      },
+      "ank": {
+        "trades": 88970,
+        "wins": 19830,
+        "net": 89500,
+        "roi": 100.6
+      },
+      "family": {
+        "trades": 88970,
+        "wins": 7561,
+        "net": -51165,
+        "roi": -57.5
+      },
+      "cp": {
+        "trades": 88970,
+        "wins": 12064,
+        "net": -52778,
+        "roi": -59.3
+      }
+    },
+    "integrity": {
+      "ok": false,
+      "issues": [
+        "openPanel:invalid",
+        "jodi_ank_mismatch"
+      ]
+    },
+    "nbPred": {
+      "hit": 0.005751838398316433
+    },
+    "chartLen": 2534
+  },
+  {
+    "market": "MAIN BAZAR",
+    "lastDate": "11/12/2026",
+    "nextDate": "12/12/2026",
+    "nextSet": {
+      "openPanel": [
+        {
+          "value": "129",
+          "score": 6.36,
+          "sigs": [
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "192",
+          "score": 0.952,
+          "sigs": [
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closePanel": [
+        {
+          "value": "129",
+          "score": 1.39,
+          "sigs": [
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "016",
+          "score": 0.97,
+          "sigs": [
+            "FREQ_PANEL",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "openAnk": [
+        {
+          "value": 2,
+          "score": 7.83,
+          "sigs": [
+            "ANK",
+            "ROT",
+            "CUT",
+            "JODI",
+            "FREQ_ANK",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 8,
+          "score": 2.85,
+          "sigs": [
+            "FAMILY",
+            "RECENT",
+            "BERIJ"
+          ]
+        }
+      ],
+      "closeAnk": [
+        {
+          "value": 2,
+          "score": 7.38,
+          "sigs": [
+            "ANK",
+            "ROT",
+            "CUT",
+            "JODI",
+            "FREQ_ANK",
+            "MULTI_DAY",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": 8,
+          "score": 3.17,
+          "sigs": [
+            "FAMILY",
+            "RECENT",
+            "BERIJ"
+          ]
+        }
+      ],
+      "jodi": [
+        {
+          "value": "21",
+          "score": 6.79,
+          "sigs": [
+            "PANEL",
+            "ANK",
+            "FAMILY",
+            "DOW",
+            "ROT",
+            "CUT",
+            "CP",
+            "RECENT",
+            "FREQ_PANEL",
+            "FREQ_ANK",
+            "FREQ_JODI",
+            "FREQ_FAM",
+            "BACKWARD",
+            "FORWARD_LOG",
+            "BERIJ",
+            "MULTI_DAY",
+            "IMAGINE",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "26",
+          "score": 0.28,
+          "sigs": [
+            "JODI"
+          ]
+        }
+      ],
+      "openCP": [
+        {
+          "value": "12",
+          "score": 2.84,
+          "sigs": [
+            "ROT",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_FAM",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "01",
+          "score": 1.39,
+          "sigs": [
+            "FREQ_PANEL",
+            "FREQ_JODI",
+            "IMAGINE"
+          ]
+        }
+      ],
+      "closeCP": [
+        {
+          "value": "12",
+          "score": 3.15,
+          "sigs": [
+            "ROT",
+            "CP",
+            "JODI",
+            "FREQ_ANK",
+            "FREQ_FAM",
+            "BERIJ",
+            "LINE_ANK"
+          ]
+        },
+        {
+          "value": "49",
+          "score": 1.59,
+          "sigs": [
+            "ANK",
+            "CUT"
+          ]
+        }
+      ]
+    },
+    "nextConf": {
+      "openPanel": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "closePanel": {
+        "score": 46.5,
+        "level": "MED"
+      },
+      "openAnk": {
+        "score": 37.9,
+        "level": "MED"
+      },
+      "closeAnk": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "jodi": {
+        "score": 100,
+        "level": "HIGH"
+      },
+      "openCP": {
+        "score": 24.4,
+        "level": "LOW"
+      },
+      "closeCP": {
+        "score": 28.1,
+        "level": "LOW"
+      }
+    },
+    "auditTotals": {
+      "openPanelExact": 121,
+      "openPanelFamily": 302,
+      "closePanelExact": 22,
+      "closePanelFamily": 551,
+      "openAnkMatch": 603,
+      "closeAnkMatch": 524,
+      "jodiMatch": 64,
+      "jodiCutToFamily": 350,
+      "openCPMatch": 325,
+      "closeCPMatch": 242,
+      "half50Match": 21,
+      "full100Match": 2,
+      "fieldCoverage50": 56,
+      "fieldCoverage100": 0
+    },
+    "cons": {
+      "w": 2016,
+      "l": 119161,
+      "st": -51,
+      "r": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "risk": "HIGH",
+    "fifty": 1,
+    "profit": {
+      "panel": {
+        "trades": 91551,
+        "wins": 3778,
+        "net": 437369,
+        "roi": 477.7
+      },
+      "jodi": {
+        "trades": 91551,
+        "wins": 1992,
+        "net": 87729,
+        "roi": 95.8
+      },
+      "ank": {
+        "trades": 91551,
+        "wins": 20433,
+        "net": 92346,
+        "roi": 100.9
+      },
+      "family": {
+        "trades": 91551,
+        "wins": 7863,
+        "net": -52236,
+        "roi": -57.1
+      },
+      "cp": {
+        "trades": 91551,
+        "wins": 12389,
+        "net": -54384,
+        "roi": -59.4
+      }
+    },
+    "integrity": {
+      "ok": true,
+      "issues": []
+    },
+    "nbPred": {
+      "hit": 0.006064186993405662
+    },
+    "chartLen": 2581
+  }
+]

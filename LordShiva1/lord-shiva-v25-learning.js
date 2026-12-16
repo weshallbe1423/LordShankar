@@ -1,0 +1,211 @@
+﻿/**
+ * lord-shiva-v25-learning.js
+ * Reads config.json + historical-html/ (READ-ONLY). Writes output-v25/ only.
+ * Walk-forward, strict < t. Dual candidates + 6 hit flags + signal learning.
+ */
+const fs=require('fs'),path=require('path'),cheerio=require('cheerio');
+const ROOT=__dirname,OUT=path.join(ROOT,'output-v25');if(!fs.existsSync(OUT))fs.mkdirSync(OUT,{recursive:true});
+const CFG=JSON.parse(fs.readFileSync(path.join(ROOT,'config.json'),'utf8').replace(/^\uFEFF/,''));
+const P2F={};for(const[f,l]of Object.entries(CFG.panelFamilies))for(const p of l)P2F[p]=f;
+const J2F={};for(const[f,l]of Object.entries(CFG.jodiFamilies))for(const j of l)J2F[j]=f;
+const A2P={};for(const[a,l]of Object.entries(CFG.ankTable))A2P[parseInt(a,10)]=l.slice();
+const ALL=Object.keys(P2F).sort();
+const MKTS=['SRIDEVI','TIME BAZAR','MUMBAI MORNING','RAJDHANI DAY','MILAN DAY','KALYAN','SRIDEVI NIGHT','MILAN NIGHT','RAJDHANI NIGHT','MAIN BAZAR'];
+const DW=CFG.defaultWeights,MCW=CFG.marketWeights,JTC=CFG.jumpTestConfig;
+const SIGS=['PANEL','ANK','FAMILY','CHAIN2','CHAIN3','DOW','ROT','CUT','CP','JODI','RECENT','AFTER_SANGAM','AFTER_HALF','FREQ_PANEL','FREQ_ANK','FREQ_JODI','FREQ_FAM','POS_CHANGE','BACKWARD','FORWARD_LOG','BERIJ','FARAK','MULTI_DAY','IMAGINE','CROSS_MARKET','LINE_PANEL','LINE_ANK','LINE_FAM'];
+const BASE_W={PANEL:(DW.position||1)*100,ANK:(DW.ank||.6)*80,FAMILY:(DW.family||.3)*80,CHAIN2:(DW.markov||.9)*150,CHAIN3:(DW.ngram||.8)*200,DOW:(DW.dowPosition||1.4)*50,ROT:(DW.rotation||.7)*50,CUT:(DW.cutBias||1.5)*30,CP:(DW.markov||.9)*40,JODI:(DW.panelToJodi||1.1)*40,RECENT:(DW.rollingDecay||1)*30,AFTER_SANGAM:(DW.sangam||.5)*100,AFTER_HALF:(DW.halfSangam||.4)*40,FORWARD_LOG:(DW.markov||.9)*40,FREQ_PANEL:20,FREQ_ANK:10,FREQ_JODI:10,FREQ_FAM:10,POS_CHANGE:15,BERIJ:(DW.bayesian||1.5)*5,FARAK:(DW.bayesian||1.5)*5,BACKWARD:25,MULTI_DAY:(DW.multiDay||1.3)*20,IMAGINE:(DW.imagine||1.2)*20,LINE_PANEL:(DW.lines||2.5)*15,LINE_ANK:(DW.lines||2.5)*6,LINE_FAM:(DW.lines||2.5)*5,CROSS_MARKET:30};
+function getW(m){const W={...BASE_W};const mw=MCW[m];if(mw){if(mw.position)W.PANEL*=mw.position;if(mw.markov){W.CHAIN2*=mw.markov;W.CP*=mw.markov;W.FORWARD_LOG*=mw.markov;W.BERIJ*=mw.markov;W.FARAK*=mw.markov}if(mw.ngram)W.CHAIN3*=mw.ngram;if(mw.lines){W.LINE_PANEL*=mw.lines/2.5;W.LINE_ANK*=mw.lines/2.5;W.LINE_FAM*=mw.lines/2.5}if(mw.sangam)W.AFTER_SANGAM*=mw.sangam;if(mw.multiDay)W.MULTI_DAY*=mw.multiDay}return W}
+const C={sp(p){if(!p||!/^\d{3}$/.test(String(p)))return null;return String(p).split('').map(d=>+d).sort((a,b)=>a-b).join('')},ok(p){const s=this.sp(p);return s!==null&&P2F[s]!==undefined},ank(p){const s=this.sp(p);if(!s)return null;return(+s[0]+ +s[1]+ +s[2])%10},fam(p){const s=this.sp(p);return s?(P2F[s]||null):null},jfam(j){return(!j||j.length!==2)?null:(J2F[j]||null)},berij(j){return(!j||j.length!==2)?null:(+j[0]+ +j[1])%10},farak(j){if(!j||j.length!==2)return null;const o=+j[0],c=+j[1];return c<o?(c+10)-o:c-o},cp(p){const s=this.sp(p);if(!s)return[];return[...new Set([s.slice(0,2),s.slice(1),s[0]+s[2]])]},cut(p){const s=this.sp(p);if(!s)return null;return[...s].map(d=>(+d+5)%10).join('')},rot(a,b){const sa=String(a),sb=String(b);if(sa===sb)return'SAME';if([...sa].map(d=>(+d+1)%10).join('')===sb)return'FWD_1';if([...sa].map(d=>(+d+9)%10).join('')===sb)return'BWD_1';if([...sa].map(d=>(+d+5)%10).join('')===sb)return'CUT';return'DIFF'},dow(ds){const[d,m,y]=ds.split('/').map(x=>+x);return new Date(y,m-1,d).getDay()},add(ds,n){const[d,m,y]=ds.split('/').map(x=>+x);const dt=new Date(y,m-1,d+n);return String(dt.getDate()).padStart(2,'0')+'/'+String(dt.getMonth()+1).padStart(2,'0')+'/'+dt.getFullYear()},ms(ds){const[d,m,y]=ds.split('/').map(x=>+x);return new Date(y,m-1,d).getTime()},tr(){return{IDENTITY:v=>v,CUT:v=>[...v].map(d=>(+d+5)%10).join(''),FWD_1:v=>[...v].map(d=>(+d+1)%10).join(''),BWD_1:v=>[...v].map(d=>(+d+9)%10).join(''),ROT_L:v=>v.slice(1)+v[0],ROT_R:v=>v.slice(-1)+v.slice(0,-1),SWAP_12:v=>v[1]+v[0]+v[2],SWAP_23:v=>v[0]+v[2]+v[1],SWAP_13:v=>v[2]+v[1]+v[0],FWD_2:v=>[...v].map(d=>(+d+2)%10).join(''),BWD_2:v=>[...v].map(d=>(+d+8)%10).join('')}}};
+class Cons{constructor(){this.w=0;this.l=0;this.st=0;this.r=[]}rec(h){this.r.push(h?1:0);if(this.r.length>100)this.r.shift();if(h){this.w++;this.st=this.st<0?1:this.st+1}else{this.l++;this.st=this.st>0?-1:this.st-1}}get state(){const t=this.w+this.l,r=this.r.length?this.r.reduce((a,b)=>a+b,0)/this.r.length:0;return{wins:this.w,losses:this.l,rate:t?(this.w/t*100).toFixed(1):0,recent:(r*100).toFixed(1),streak:this.st,risk:this.st<=-3?'HIGH':(this.st>=2?'LOW':'MED')}}}
+class Profit{constructor(){this.t=0;this.w=0;this.n=0}bet(h){this.t++;if(h){this.w++;this.n+=9}else this.n-=1}get state(){return{trades:this.t,wins:this.w,net:this.n,ev:this.t?(this.n/this.t).toFixed(2):0,roi:this.t?(this.n/this.t*100).toFixed(1):0}}}
+class LE{constructor(){this.lines=[];this.pc={}}pk(l){return l.type+'|g'+l.gap+'|'+l.source+'|'+l.targetValue}al(l){this.lines.push(l);const k=this.pk(l);this.pc[k]=(this.pc[k]||0)+1}build(h){const f=h.map(r=>{const p=C.sp(r.openPanel);if(!p)return null;const c=r.closePanel&&C.ok(r.closePanel)?C.sp(r.closePanel):null;return{p,c,ank:C.ank(p),fam:C.fam(p),jodi:r.jodi,date:r.date}}).filter(x=>x);const T=C.tr();
+for(const gap of[1,2,3,5,7,14,21])for(let i=0;i+gap<f.length;i++){const a=f[i],b=f[i+gap];if(a.p===b.p)this.al({type:'SLIDING_PANEL',gap,source:a.p,targetValue:b.p,field:'openPanel'});if(a.ank===b.ank)this.al({type:'SLIDING_ANK',gap,source:a.ank,targetValue:b.ank,field:'openAnk'});if(a.fam&&a.fam===b.fam)this.al({type:'SLIDING_FAMILY',gap,source:a.fam,targetValue:b.fam,field:'family'});if(a.jodi&&a.jodi===b.jodi&&a.jodi!=='--')this.al({type:'SLIDING_JODI',gap,source:a.jodi,targetValue:b.jodi,field:'jodi'});for(const[tn,tf]of Object.entries(T)){if(tn==='IDENTITY')continue;const tr=tf(a.p);if(tr===b.p)this.al({type:'JUMP_'+tn,gap,source:a.p,targetValue:b.p,transform:tn,field:'openPanel'})}}
+for(let i=0;i+1<f.length;i++){const a=f[i],b=f[i+1];if([...a.p].filter((d,k)=>d!==b.p[k]).length===1)this.al({type:'ONE_DROP',gap:1,source:a.p,targetValue:b.p,field:'openPanel'})}
+for(const gd of[3,5,7,14,21])for(let i=0;i<f.length;i++){const tgt=C.add(f[i].date,gd);for(let j=i+1;j<f.length;j++){if(f[j].date===tgt){if(f[i].p===f[j].p)this.al({type:'CALENDAR_GAP',gap:gd,source:f[i].p,targetValue:f[j].p,field:'openPanel'});break}if(C.ms(f[j].date)>C.ms(tgt))break}}}
+predict(h){if(h.length<2)return[];const last=h[h.length-1],lp=C.sp(last.openPanel);if(!lp)return[];const la=C.ank(lp),lf=C.fam(lp),T=C.tr(),out=[];
+for(const l of this.lines){let trig=false;if(l.type==='SLIDING_PANEL'&&l.source===lp)trig=true;else if(l.type==='SLIDING_ANK'&&l.source===la)trig=true;else if(l.type==='SLIDING_FAMILY'&&l.source===lf)trig=true;else if(l.type==='SLIDING_JODI'&&l.source===last.jodi)trig=true;else if(l.type==='CALENDAR_GAP'&&l.source===lp)trig=true;else if(l.type==='ONE_DROP'&&l.source===lp)trig=true;else if(l.type.startsWith('JUMP_')&&l.transform){const tf=T[l.transform];if(tf&&l.targetValue===tf(lp))trig=true}
+if(trig){const cnt=this.pc[this.pk(l)]||1;out.push({...l,confidence:Math.min(cnt/10,1)})}}return out}}
+class Brain{constructor(){this.s=this.blank();this.st=this.bs();this.cons=new Cons();this.profit=new Profit();this.learn={};for(const s of SIGS)this.learn[s]={hits:0,total:0};this.lastTops={}}
+blank(){return{panelTrans:{},ankTrans:{},famTrans:{},jodiTrans:{},cpTrans:{},cutTrans:{},rotTrans:{},jodiFamTrans:{},berijTrans:{},farakTrans:{},chain2:{},chain3:{},dowP:[[],[],[],[],[],[],[]],freq:{panel:{},ank:{},jodi:{},fam:{}},sangamCount:0,halfSangamCount:0,afterSangam:{panels:{}},afterHalfSangam:{panels:{}},posChanges:[{},{},{}],forwardLog:{},backwardLog:{},popularPanel:{},recent:[]}}
+bs(){return{panel:null,ank:null,jodi:null,fam:null,cp:null,date:null,sangam:false,half:false,closeAnk:null,closePanel:null}}
+u(m,k,v){if(k==null||v==null)return;if(!m[k])m[k]={};m[k][v]=(m[k][v]||0)+1}
+add(r){const s=this.s,p=C.sp(r.openPanel);if(!p)return;const c=r.closePanel&&C.ok(r.closePanel)?C.sp(r.closePanel):null;const ank=C.ank(p),fam=C.fam(p),cp=C.cp(p),cut=C.cut(p),jodi=r.jodi,dow=C.dow(r.date);const sg=c&&p===c,hf=c&&fam===C.fam(c)&&p!==c;if(sg)s.sangamCount++;if(hf)s.halfSangamCount++;
+if(this.st.panel){this.u(s.panelTrans,this.st.panel,p);this.u(s.ankTrans,String(this.st.ank),String(ank));if(this.st.fam&&fam)this.u(s.famTrans,this.st.fam,fam);if(this.st.jodi&&jodi&&jodi!=='--')this.u(s.jodiTrans,this.st.jodi,jodi);if(cut)this.u(s.cutTrans,cut,p);if(this.st.cp)for(const lc of this.st.cp)for(const nc of cp)this.u(s.cpTrans,lc,nc);this.u(s.rotTrans,C.rot(this.st.panel,p),p);
+if(this.st.jodi&&jodi&&jodi!=='--'){const ljf=C.jfam(this.st.jodi),njf=C.jfam(jodi);if(ljf&&njf)this.u(s.jodiFamTrans,ljf,njf);const lb=C.berij(this.st.jodi),nb=C.berij(jodi);if(lb!=null&&nb!=null)this.u(s.berijTrans,String(lb),String(nb));const lf=C.farak(this.st.jodi),nf=C.farak(jodi);if(lf!=null&&nf!=null)this.u(s.farakTrans,String(lf),String(nf))}
+if(this.st.sangam)this.u(s.afterSangam.panels,p,1);if(this.st.half)this.u(s.afterHalfSangam.panels,p,1);
+if(!s.forwardLog[this.st.panel])s.forwardLog[this.st.panel]=[];s.forwardLog[this.st.panel].push(p);if(!s.backwardLog[p])s.backwardLog[p]=[];s.backwardLog[p].push(this.st.panel);
+const diffs=[];for(let i=0;i<3;i++)if(this.st.panel[i]!==p[i])diffs.push(i);for(const pos of diffs)s.posChanges[pos][p[pos]]=(s.posChanges[pos][p[pos]]||0)+1}
+if(dow>=0)s.dowP[dow].push(p);
+if(s.recent.length>=2){const l=s.recent.slice(-2).map(x=>x.openPanel);this.u(s.chain2,l.join('|'),p)}
+if(s.recent.length>=3){const l=s.recent.slice(-3).map(x=>x.openPanel);this.u(s.chain3,l.join('|'),p)}
+s.freq.panel[p]=(s.freq.panel[p]||0)+1;if(ank!=null)s.freq.ank[ank]=(s.freq.ank[ank]||0)+1;if(jodi&&jodi!=='--')s.freq.jodi[jodi]=(s.freq.jodi[jodi]||0)+1;if(fam)s.freq.fam[fam]=(s.freq.fam[fam]||0)+1;
+s.popularPanel[p]=(s.popularPanel[p]||0)+1;if(Object.keys(s.popularPanel).length>50){const c30=s.recent.slice(-30);const np={};for(const r of c30)if(r.openPanel)np[r.openPanel]=(np[r.openPanel]||0)+1;s.popularPanel=np}
+s.recent.push({date:r.date,openPanel:p,jodi,closePanel:c});if(s.recent.length>500)s.recent.shift();
+this.st={panel:p,ank,jodi,fam,cp,date:r.date,sangam:sg,half:hf,closeAnk:c?C.ank(c):null,closePanel:c}}
+rec(h){this.cons.rec(h);this.profit.bet(h)}
+strongAnk(a){if(a===null)return false;const s=this.s;let cnt=0;if(s.ankTrans[String(this.st.ank)]&&s.ankTrans[String(this.st.ank)][String(a)]>=2)cnt++;const pT=s.panelTrans[this.st.panel]||{};for(const[pp,c]of Object.entries(pT))if(C.ank(pp)===a&&c>=2)cnt++;const fT=s.famTrans[this.st.fam]||{};for(const[nf,c]of Object.entries(fT))if(c>=2)for(const pp of(CFG.panelFamilies[nf]||[]))if(C.ank(pp)===a)cnt++;return cnt>=3}
+fiftyRate(){const rec=this.s.recent.slice(-30);if(rec.length<10)return 0;let cnt=0,str=0;for(const r of rec){if(r.closePanel){cnt++;if(r.openPanel&&r.closePanel)str++}}return cnt>0?str/cnt:0}
+jumpTest(){const rec=this.s.recent.slice(-JTC.lookback);if(rec.length<JTC.lookback)return{cutBoost:1,posBoost:1};let cs=0,ps=0;for(let i=1;i<rec.length;i++){const pv=C.sp(rec[i-1].openPanel),cu=C.sp(rec[i].openPanel);if(!pv||!cu)continue;if(C.cut(pv)===cu)cs++;let d=0;for(let k=0;k<3;k++)if(pv[k]!==cu[k])d++;if(d<=1)ps++}return{cutBoost:cs/(rec.length-1)>JTC.cutShiftThreshold?JTC.inverseMultiplier:1,posBoost:ps/(rec.length-1)>JTC.positionalOffsetThreshold?JTC.inverseMultiplier:1}}
+// Collect per-signal top pick for learning (does not influence selection)
+collectTops(td){const s=this.s,sp=this.st.panel,sa=this.st.ank,sf=this.st.fam,sj=this.st.jodi,scp=this.st.cp;const tops={};const t1=m=>{const e=Object.entries(m).sort((a,b)=>b[1]-a[1]);return e.length?e[0][0]:null};
+tops.PANEL=t1(s.panelTrans[sp]||{});const aT=s.ankTrans[String(sa)]||{},at=t1(aT);if(at!==null){const ps=A2P[+at]||[];if(ps.length)tops.ANK=ps[0]}
+const fT=s.famTrans[sf]||{},ft=t1(fT);if(ft!==null){const ps=CFG.panelFamilies[ft]||[];if(ps.length)tops.FAMILY=ps[0]}
+if(s.recent.length>=2){const l=s.recent.slice(-2).map(x=>x.openPanel);tops.CHAIN2=t1(s.chain2[l.join('|')]||{})}if(s.recent.length>=3){const l=s.recent.slice(-3).map(x=>x.openPanel);tops.CHAIN3=t1(s.chain3[l.join('|')]||{})}
+const dw=C.dow(td);if(dw>=0&&s.dowP[dw].length>0){const f={};for(const p of s.dowP[dw])f[p]=(f[p]||0)+1;tops.DOW=t1(f)}
+if(sp){const tr={FWD_1:[...sp].map(d=>(+d+1)%10).join(''),BWD_1:[...sp].map(d=>(+d+9)%10).join(''),CUT:[...sp].map(d=>(+d+5)%10).join('')},agg={};for(const tp of Object.keys(tr)){const nx=s.rotTrans[tp]||{};for(const[n,c]of Object.entries(nx))agg[n]=(agg[n]||0)+c}tops.ROT=t1(agg)}
+if(sp){const cut=C.cut(sp);tops.CUT=t1(s.cutTrans[cut]||{})}
+if(scp){const agg={};for(const lc of scp){const cT=s.cpTrans[lc]||{};for(const[nc,c]of Object.entries(cT))agg[nc]=(agg[nc]||0)+c}const e=Object.entries(agg).sort((a,b)=>b[1]-a[1]);for(const[nc]of e){const cd=ALL.filter(p=>C.cp(p).includes(nc));if(cd.length){tops.CP=cd[0];break}}}
+if(sj&&sj!=='--'){const e=Object.entries(s.jodiTrans[sj]||{}).sort((a,b)=>b[1]-a[1]);if(e.length){const nj=e[0][0],ps=A2P[+nj[0]]||[];if(ps.length)tops.JODI=ps[0]}}
+const r28=s.recent.slice(-28),rF={};for(const r of r28)if(r.openPanel)rF[r.openPanel]=(rF[r.openPanel]||0)+1;tops.RECENT=t1(rF);
+if(this.st.sangam)tops.AFTER_SANGAM=t1(s.afterSangam.panels||{});if(this.st.half)tops.AFTER_HALF=t1(s.afterHalfSangam.panels||{});
+tops.FREQ_PANEL=t1(s.freq.panel);const faT=Object.values(s.freq.ank).reduce((a,b)=>a+b,0);if(faT>0){let b1=null,bc=0;for(const[ak,c]of Object.entries(s.freq.ank))if(c>bc){bc=c;b1=ak}if(b1!==null){const ps=A2P[+b1]||[];if(ps.length)tops.FREQ_ANK=ps[0]}}
+const fjT=Object.values(s.freq.jodi).reduce((a,b)=>a+b,0);if(fjT>0){let b1=null,bc=0;for(const[nj,c]of Object.entries(s.freq.jodi))if(c>bc){bc=c;b1=nj}if(b1!==null){const ps=A2P[+b1[0]]||[];if(ps.length)tops.FREQ_JODI=ps[0]}}
+const ffT=Object.values(s.freq.fam).reduce((a,b)=>a+b,0);if(ffT>0){let b1=null,bc=0;for(const[nf,c]of Object.entries(s.freq.fam))if(c>bc){bc=c;b1=nf}if(b1!==null){const ps=CFG.panelFamilies[b1]||[];if(ps.length)tops.FREQ_FAM=ps[0]}}
+if(sp){const pcp=sp.split('').map((d,i)=>{const m=s.posChanges[i]||{},top=Object.entries(m).sort((a,b)=>b[1]-a[1])[0];return top?top[0]:d}).join('');if(C.ok(pcp))tops.POS_CHANGE=pcp}
+if(s.backwardLog[sp]){const bl=s.backwardLog[sp],bm={};for(const p of bl)bm[p]=(bm[p]||0)+1;tops.BACKWARD=t1(bm)}
+if(s.forwardLog[sp]){const fl=s.forwardLog[sp],fm={};for(const p of fl)fm[p]=(fm[p]||0)+1;tops.FORWARD_LOG=t1(fm)}
+if(sj&&sj!=='--'){const lb=C.berij(sj);if(lb!=null&&s.berijTrans[String(lb)]){const bT=s.berijTrans[String(lb)],t=Object.values(bT).reduce((a,b)=>a+b,0);if(t>0){let b1=null,bc=0;for(const[nb,c]of Object.entries(bT))if(c>bc){bc=c;b1=nb}if(b1!==null){const ps=A2P[+b1]||[];if(ps.length)tops.BERIJ=ps[0]}}}}
+if(sj&&sj!=='--'){const lf=C.farak(sj);if(lf!=null&&s.farakTrans[String(lf)]){const fT2=s.farakTrans[String(lf)],t=Object.values(fT2).reduce((a,b)=>a+b,0);if(t>0){let b1=null,bc=0;for(const[nf,c]of Object.entries(fT2))if(c>bc){bc=c;b1=nf}if(b1!==null){for(const p of ALL){const tj=String(C.ank(p)).padStart(2,'0');if(C.farak(tj)===+b1){tops.FARAK=p;break}}}}}}
+if(s.recent.length>=5){const md=s.recent.slice(-5).map(x=>x.openPanel),mdF={};for(const p of md)if(p)mdF[p]=(mdF[p]||0)+1;tops.MULTI_DAY=t1(mdF)}
+if(s.recent.length>=15){const seen=new Set(s.recent.slice(-15).map(x=>x.openPanel)),popT=Object.values(s.freq.panel).reduce((a,b)=>a+b,0);if(popT>0){let b1=null,bc=0;for(const[p,c]of Object.entries(s.freq.panel))if(!seen.has(p)&&c>bc){bc=c;b1=p}if(b1)tops.IMAGINE=b1}}
+return tops}
+updateLearning(actualOpen){const aP=C.sp(actualOpen);if(!aP)return;for(const sig of SIGS){const top=this.lastTops[sig];if(!top)continue;const sp2=C.sp(top);if(!sp2)continue;const l=this.learn[sig];l.total++;if(sp2===aP)l.hits++}}
+multipliers(){const RANDOM=1/220,out={};for(const sig of SIGS){const l=this.learn[sig];if(l.total<30){out[sig]=1;continue}const lift=(l.hits/l.total)/RANDOM,prior=10,bl=(prior*1.0+l.total*lift)/(prior+l.total);out[sig]=Math.max(.3,Math.min(2.5,.5+.5*bl))}return out}
+predictDual(td,ls,W,crossBoost){if(!this.st.panel)return null;const s=this.s,sig=[];const push=(p,sc,src)=>{const sv=C.sp(p);if(!sv||!C.ok(sv))return;sig.push({panel:sv,score:sc,src})};
+const sp=this.st.panel,sa=this.st.ank,sf=this.st.fam,sj=this.st.jodi,scp=this.st.cp,jt=this.jumpTest();const mult=this.multipliers();
+const pushM=(p,sc,src)=>push(p,sc*(mult[src]||1),src);
+const pT=s.panelTrans[sp]||{},pTt=Object.values(pT).reduce((a,b)=>a+b,0);if(pTt>0)for(const[n,c]of Object.entries(pT))pushM(n,(c/pTt)*W.PANEL,'PANEL');
+const aT=s.ankTrans[String(sa)]||{},aTt=Object.values(aT).reduce((a,b)=>a+b,0);if(aTt>0)for(const[n,c]of Object.entries(aT)){const ak=+n,st=this.strongAnk(ak)?W.ANK*.5:0;for(const p of(A2P[ak]||[]))pushM(p,(c/aTt)*W.ANK+st,'ANK')}
+const fT=s.famTrans[sf]||{},fTt=Object.values(fT).reduce((a,b)=>a+b,0);if(fTt>0)for(const[n,c]of Object.entries(fT))for(const p of(CFG.panelFamilies[n]||[]))pushM(p,(c/fTt)*W.FAMILY,'FAMILY');
+if(s.recent.length>=2){const l=s.recent.slice(-2).map(x=>x.openPanel),c2=s.chain2[l.join('|')]||{},t=Object.values(c2).reduce((a,b)=>a+b,0);if(t>0)for(const[n,c]of Object.entries(c2))pushM(n,(c/t)*W.CHAIN2,'CHAIN2')}
+if(s.recent.length>=3){const l=s.recent.slice(-3).map(x=>x.openPanel),c3=s.chain3[l.join('|')]||{},t=Object.values(c3).reduce((a,b)=>a+b,0);if(t>0)for(const[n,c]of Object.entries(c3))pushM(n,(c/t)*W.CHAIN3,'CHAIN3')}
+const dw=C.dow(td);if(dw>=0&&s.dowP[dw].length>0){const f={};for(const p of s.dowP[dw])f[p]=(f[p]||0)+1;const t=Object.values(f).reduce((a,b)=>a+b,0);for(const[p,c]of Object.entries(f))pushM(p,(c/t)*W.DOW,'DOW')}
+if(sp){const tr={FWD_1:[...sp].map(d=>(+d+1)%10).join(''),BWD_1:[...sp].map(d=>(+d+9)%10).join(''),CUT:[...sp].map(d=>(+d+5)%10).join('')};for(const tp of Object.keys(tr)){const nx=s.rotTrans[tp]||{},t=Object.values(nx).reduce((a,b)=>a+b,0);if(t>0)for(const[n,c]of Object.entries(nx))pushM(n,(c/t)*W.ROT,'ROT')}}
+if(sp){const cut=C.cut(sp),cn=s.cutTrans[cut]||{},t=Object.values(cn).reduce((a,b)=>a+b,0);if(t>0)for(const[p,c]of Object.entries(cn))pushM(p,(c/t)*W.CUT*jt.cutBoost,'CUT')}
+if(scp)for(const lc of scp){const cT=s.cpTrans[lc]||{},t=Object.values(cT).reduce((a,b)=>a+b,0);if(t>0)for(const[nc,c]of Object.entries(cT))for(const p of ALL)if(C.cp(p).includes(nc))pushM(p,(c/t)*W.CP,'CP')}
+if(sj&&sj!=='--'){const jT=s.jodiTrans[sj]||{},t=Object.values(jT).reduce((a,b)=>a+b,0);if(t>0)for(const[nj,c]of Object.entries(jT))for(const p of(A2P[+nj[0]]||[]))pushM(p,(c/t)*W.JODI,'JODI')}
+const r28=s.recent.slice(-28),rF={},dk=DW.rollingDecay||1;r28.forEach((r,i)=>{if(r.openPanel)rF[r.openPanel]=(rF[r.openPanel]||0)+Math.pow(dk,r28.length-i)});const rT=Object.values(rF).reduce((a,b)=>a+b,0);if(rT>0)for(const[p,c]of Object.entries(rF))pushM(p,(c/rT)*W.RECENT,'RECENT');
+if(this.st.sangam){const aST=s.afterSangam.panels||{},t=Object.values(aST).reduce((a,b)=>a+b,0);if(t>0)for(const[p,c]of Object.entries(aST))pushM(p,(c/t)*W.AFTER_SANGAM,'AFTER_SANGAM')}
+if(this.st.half){const aHT=s.afterHalfSangam.panels||{},t=Object.values(aHT).reduce((a,b)=>a+b,0);if(t>0)for(const[p,c]of Object.entries(aHT))pushM(p,(c/t)*W.AFTER_HALF,'AFTER_HALF')}
+const fpT=Object.values(s.freq.panel).reduce((a,b)=>a+b,0);if(fpT>0)for(const[p,c]of Object.entries(s.freq.panel))pushM(p,(c/fpT)*W.FREQ_PANEL,'FREQ_PANEL');
+const faT=Object.values(s.freq.ank).reduce((a,b)=>a+b,0);if(faT>0)for(const[ak,c]of Object.entries(s.freq.ank))for(const p of(A2P[+ak]||[]))pushM(p,(c/faT)*W.FREQ_ANK,'FREQ_ANK');
+const fjT=Object.values(s.freq.jodi).reduce((a,b)=>a+b,0);if(fjT>0)for(const[nj,c]of Object.entries(s.freq.jodi))for(const p of(A2P[+nj[0]]||[]))pushM(p,(c/fjT)*W.FREQ_JODI,'FREQ_JODI');
+const ffT=Object.values(s.freq.fam).reduce((a,b)=>a+b,0);if(ffT>0)for(const[nf,c]of Object.entries(s.freq.fam))for(const p of(CFG.panelFamilies[nf]||[]))pushM(p,(c/ffT)*W.FREQ_FAM,'FREQ_FAM');
+if(sp){const pcp=sp.split('').map((d,i)=>{const m=s.posChanges[i]||{},top=Object.entries(m).sort((a,b)=>b[1]-a[1])[0];return top?top[0]:d}).join('');if(C.ok(pcp))pushM(pcp,W.POS_CHANGE*jt.posBoost,'POS_CHANGE')}
+if(s.backwardLog[sp]){const bl=s.backwardLog[sp],bm={};for(const p of bl)bm[p]=(bm[p]||0)+1;const bt=bl.length;for(const[p,c]of Object.entries(bm))pushM(p,(c/bt)*W.BACKWARD,'BACKWARD')}
+if(s.forwardLog[sp]){const fl=s.forwardLog[sp],fm={};for(const p of fl)fm[p]=(fm[p]||0)+1;const ft=fl.length;for(const[p,c]of Object.entries(fm))pushM(p,(c/ft)*W.FORWARD_LOG,'FORWARD_LOG')}
+if(sj&&sj!=='--'){const lb=C.berij(sj);if(lb!=null&&s.berijTrans[String(lb)]){const bT=s.berijTrans[String(lb)],t=Object.values(bT).reduce((a,b)=>a+b,0);if(t>0)for(const[nb,c]of Object.entries(bT))for(const p of(A2P[+nb]||[]))pushM(p,(c/t)*W.BERIJ,'BERIJ')}}
+if(sj&&sj!=='--'){const lf=C.farak(sj);if(lf!=null&&s.farakTrans[String(lf)]){const fT2=s.farakTrans[String(lf)],t=Object.values(fT2).reduce((a,b)=>a+b,0);if(t>0)for(const[nf,c]of Object.entries(fT2))for(const p of ALL){const tj=String(C.ank(p)).padStart(2,'0');if(C.farak(tj)===+nf)pushM(p,(c/t)*W.FARAK,'FARAK')}}}
+if(s.recent.length>=5){const md=s.recent.slice(-5).map(x=>x.openPanel),mdF={};for(const p of md)if(p)mdF[p]=(mdF[p]||0)+1;const t=Object.values(mdF).reduce((a,b)=>a+b,0);if(t>0)for(const[p,c]of Object.entries(mdF))pushM(p,(c/t)*W.MULTI_DAY,'MULTI_DAY')}
+if(s.recent.length>=15){const seen=new Set(s.recent.slice(-15).map(x=>x.openPanel)),popT=Object.values(s.freq.panel).reduce((a,b)=>a+b,0);if(popT>0){let b1=null,bc=0;for(const[p,c]of Object.entries(s.freq.panel))if(!seen.has(p)&&c>bc){bc=c;b1=p}if(b1)pushM(b1,W.IMAGINE,'IMAGINE')}}
+if(ls)for(const li of ls){if(li.gap!==1)continue;if(li.field==='openPanel'&&li.targetValue)pushM(li.targetValue,W.LINE_PANEL*li.confidence,'LINE_PANEL');if(li.field==='openAnk'&&li.targetValue!==undefined)for(const p of(A2P[li.targetValue]||[]))pushM(p,W.LINE_ANK*li.confidence,'LINE_ANK');if(li.field==='family'&&li.targetValue)for(const p of(CFG.panelFamilies[li.targetValue]||[]))pushM(p,W.LINE_FAM*li.confidence,'LINE_FAM')}
+if(crossBoost)for(const[p,w]of Object.entries(crossBoost))pushM(p,w,'CROSS_MARKET');
+const bp=new Map();for(const ss of sig){if(!bp.has(ss.panel))bp.set(ss.panel,{panel:ss.panel,score:0,srcs:new Set()});const e=bp.get(ss.panel);e.score+=ss.score;e.srcs.add(ss.src)}
+let arr=[...bp.values()].sort((a,b)=>{if(Math.abs(b.score-a.score)>5)return b.score-a.score;return b.srcs.size-a.srcs.size});
+const filt=arr.filter(x=>x.panel!==sp);if(filt.length>0)arr=filt;
+if(arr.length>0){const top=arr[0],tp=s.popularPanel[top.panel]||0;if(tp>=3){top.score*=.7}arr.sort((a,b)=>b.score-a.score)}
+// Open panel: 2 candidates
+const openPanels=arr.slice(0,2).map(a=>a.panel);
+// Close panel: cpTrans-based, 2 candidates
+const closePanels=this.pCloseDual(s.recent,s.cpTrans,openPanels[0]);
+// Open Ank: from ankTrans, 2 distinct
+const openAnks=[];const aSorted=Object.entries(s.ankTrans[String(sa)]||{}).sort((a,b)=>b[1]-a[1]);for(const[ak]of aSorted){const a=+ak;if(!openAnks.includes(a))openAnks.push(a);if(openAnks.length>=2)break}
+if(openAnks.length<2&&arr.length){for(const p of openPanels.map(x=>C.ank(x))){if(!openAnks.includes(p))openAnks.push(p);if(openAnks.length>=2)break}}
+// Close Ank: from close panels
+const closeAnks=[];for(const cp of closePanels){const a=C.ank(cp);if(a!==null&&!closeAnks.includes(a))closeAnks.push(a);if(closeAnks.length>=2)break}
+// Jodi: top 2 from predictJodi
+const jodis=this.pJodiDual(openAnks[0],sj);
+// Open CP: cpOptions of primary open panel
+const openCPs=openPanels[0]?C.cp(openPanels[0]).slice(0,2):[];
+// Close CP: cpOptions of primary close panel
+const closeCPs=closePanels[0]?C.cp(closePanels[0]).slice(0,2):[];
+this.lastTops=this.collectTops(td);
+return{openPanels:openPanels.slice(0,2),closePanels:closePanels.slice(0,2),openAnks:openAnks.slice(0,2),closeAnks:closeAnks.slice(0,2),jodis:jodis.slice(0,2),openCPs,closeCPs,intern:{sources:arr[0]?[...arr[0].srcs]:[],integrity:this.integrity(openPanels[0]),fifty:this.fiftyRate(),cons:this.cons.state,profit:this.profit.state,mult:mult}}}
+pCloseDual(rec,cpT,openPrimary){const lc=rec.length?rec[rec.length-1].closePanel:null;const out=[];if(lc&&C.ok(lc)){const pairs=C.cp(lc),sc={};for(const lp of pairs){const tr=cpT[lp]||{};for(const[nc,ct]of Object.entries(tr))sc[nc]=(sc[nc]||0)+ct}const sorted=Object.entries(sc).sort((a,b)=>b[1]-a[1]);const pf=openPrimary?C.fam(openPrimary):null;for(const[tp]of sorted){const cd=ALL.filter(p=>C.cp(p).includes(tp));if(!cd.length)continue;const fm=pf?cd.find(p=>C.fam(p)===pf):null;if(fm&&!out.includes(fm))out.push(fm);for(const c of cd)if(!out.includes(c))out.push(c);if(out.length>=2)break}}
+if(out.length<2){const pa=openPrimary?C.ank(openPrimary):null;if(pa!==null&&A2P[pa])for(const p of A2P[pa]){if(!out.includes(p))out.push(p);if(out.length>=2)break}}
+while(out.length<2)out.push(out[0]||'---');return out.slice(0,2)}
+pJodiDual(pa,lj){if(!lj||lj==='--'||pa===null)return[];const s=this.s,cd=[],jT=s.jodiTrans[lj]||{};for(const[nj,c]of Object.entries(jT)){if(+nj[0]!==pa)continue;cd.push({jodi:nj,w:c})}
+const ljf=C.jfam(lj);if(ljf){const jf=s.jodiFamTrans[ljf]||{};for(const[nf,ct]of Object.entries(jf))for(const jodi of(CFG.jodiFamilies[nf]||[])){if(+jodi[0]!==pa)continue;cd.push({jodi,w:ct*.5})}}
+cd.sort((a,b)=>b.w-a.w);const seen=new Set(),out=[];for(const c of cd)if(!seen.has(c.jodi)&&C.jfam(c.jodi)){seen.add(c.jodi);out.push(c.jodi);if(out.length>=2)break}
+if(out.length<2){for(const[nj]of Object.entries(jT)){if(+nj[0]===pa&&!out.includes(nj)&&C.jfam(nj)){out.push(nj);if(out.length>=2)break}}}
+return out.slice(0,2)}
+integrity(p){const i=[];if(!p||!C.ok(p))i.push('invalid_panel');if(!p||!C.fam(p))i.push('no_family');return{ok:i.length===0,issues:i}}}
+function nD(s){s=String(s).trim().replace(/\s+/g,'');const m=s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})$/);if(!m)return null;let[,d,mo,y]=m;if(y.length===2)y=(+y>50?'19':'20')+y;return d.padStart(2,'0')+'/'+mo.padStart(2,'0')+'/'+y}
+function pR(t){let s=String(t).trim().replace(/\s+/g,' ').replace(/\s*[Tt][Oo]\s*/g,' to ');const p=s.split(' to ');if(p.length!==2)return null;const a=nD(p[0]),b=nD(p[1]);return a&&b?{start:a,end:b}:null}
+function nP(t){const c=String(t).replace(/\s/g,'').trim();return/^\d{3}$/.test(c)?c:null}function nJ(t){const c=String(t).replace(/\s/g,'').trim();return/^\d{2}$/.test(c)?c:null}
+function parseAll(fp){const $=cheerio.load(fs.readFileSync(fp,'utf8'));const h1=$('h1').first().text().trim(),mk=h1?h1.replace(/\s*PANEL\s*CHART\s*/i,'').trim().toUpperCase():'UNKNOWN';const ts=$('table').toArray(),recs=[];
+for(const tEl of ts){const rows=$(tEl).find('tr').toArray();let hI=-1;for(let i=0;i<Math.min(8,rows.length);i++){const c=$(rows[i]).find('td,th').map((_,x)=>$(x).text().trim()).get();if(c[0]&&c[0].toLowerCase()==='date'){hI=i;break}}if(hI===-1)continue;
+for(let i=hI+1;i<rows.length;i++){const c=$(rows[i]).find('td').map((_,x)=>$(x).text().trim()).get();if(c.length<4)continue;const w=pR(c[0]);if(!w)continue;const days=Math.floor((c.length-1)/3);for(let d=0;d<days;d++){const oP=nP(c[1+d*3]),j=nJ(c[2+d*3]),cP=nP(c[3+d*3]);if(!oP&&!cP)continue;recs.push({date:C.add(w.start,d),marketName:mk,openPanel:oP||'---',jodi:j||'--',closePanel:cP||'---'})}}}return recs}
+function loadAll(){const f=CFG.settings.htmlInputFolder;if(!fs.existsSync(f)){console.error('[ERROR] '+f+' not found');return{}}const files=fs.readdirSync(f).filter(x=>x.endsWith('.html')||x.endsWith('.htm')),all=[];for(const fi of files)all.push(...parseAll(path.join(f,fi)));const seen=new Set(),bm={};for(const r of all){const k=r.marketName+'|'+r.date;if(seen.has(k))continue;seen.add(k);if(!bm[r.marketName])bm[r.marketName]=[];bm[r.marketName].push(r)}for(const m of Object.keys(bm))bm[m].sort((a,b)=>C.ms(a.date)-C.ms(b.date));return bm}
+function crossM(bm){const r={};for(let i=0;i<MKTS.length;i++)for(let j=i+1;j<MKTS.length;j++){const m1=MKTS[i],m2=MKTS[j];if(!bm[m1]||!bm[m2])continue;const eMap={};for(const x of bm[m1])eMap[x.date]=x;let mt=0,t=0;for(const x of bm[m2]){const e=eMap[x.date];if(!e)continue;t++;if(C.ank(e.openPanel)===C.ank(x.openPanel))mt++}if(t>100)r[m1+'→'+m2]={ankRate:mt/t,samples:t}}return r}
+function backtestMarket(market,history,bm,cm){if(!history||history.length<60)return{market,rows:[],note:'insufficient'};const br=new Brain();for(let i=0;i<60;i++)br.add(history[i]);const W=getW(market),rows=[],rebuild=new Set();for(let i=60;i<history.length;i++)if(i%20===0||i>=history.length-20)rebuild.add(i);
+for(let i=60;i<history.length;i++){const tg=history[i];let ls=[];if(rebuild.has(i)){const le=new LE();le.build(history.slice(0,i));ls=le.predict(history.slice(0,i))}
+const crossBoost={},mi=MKTS.indexOf(market);for(let j=0;j<mi;j++){const pm=MKTS[j];if(!bm[pm]||!bm[pm].length)continue;const todayRec=bm[pm].find(x=>x.date===tg.date);if(!todayRec)continue;const pA=C.ank(todayRec.openPanel),corr=cm[pm+'→'+market];if(corr&&corr.ankRate>0.12)for(const p of(A2P[pA]||[]))crossBoost[p]=(crossBoost[p]||0)+corr.ankRate*20}
+const pred=br.predictDual(tg.date,ls,W,crossBoost);if(!pred){br.add(tg);continue}
+const aP=C.sp(tg.openPanel),aA=C.ank(aP),aF=C.fam(aP),aJ=tg.jodi;const aC=C.sp(tg.closePanel),aCA=aC?C.ank(aC):null;
+const exO=pred.openPanels.map(x=>C.sp(x)).includes(aP);const exC=pred.closePanels.map(x=>C.sp(x)).includes(aC);const famH=pred.openPanels.some(x=>C.fam(x)===aF);const oaH=pred.openAnks.includes(aA);const caH=pred.closeAnks.includes(aCA);const jH=pred.jodis.includes(aJ);
+rows.push({date:tg.date,actual:tg.openPanel+' / '+tg.jodi+' / '+tg.closePanel,openPanels:pred.openPanels,closePanels:pred.closePanels,openAnks:pred.openAnks,closeAnks:pred.closeAnks,jodis:pred.jodis,openCPs:pred.openCPs,closeCPs:pred.closeCPs,exO,exC,famH,oaH,caH,jH});
+br.updateLearning(tg.openPanel);br.rec(exO||exC);br.add(tg)}
+return{market,rows,note:null,cons:br.cons.state,profit:br.profit.state,learn:br.learn}}
+(async()=>{const t0=Date.now();
+console.log('=====================================================');
+console.log('LORD SHIVA v25 — DUAL CANDIDATES + BRAIN LEARNING');
+console.log('=====================================================');
+console.log('[1/3] Loading HTML (read-only, all tables)...');
+const bm=loadAll();console.log('  Markets: '+Object.keys(bm).length);
+console.log('[2/3] Cross-market map...');
+const cm=crossM(bm);
+console.log('[3/3] Full walk-forward backtest per market...');
+const results=[];
+for(const m of MKTS){if(!bm[m]){results.push({market:m,rows:[],note:'no data'});continue}
+const t1=Date.now();const r=backtestMarket(m,bm[m],bm,cm);results.push(r);
+console.log('  '+m.padEnd(18)+' '+String(r.rows.length).padStart(5)+' steps ('+((Date.now()-t1)/1000).toFixed(1)+'s)')}
+const md=[];
+md.push('# Lord Shiva v25 — Walk-Forward Chart (Dual Candidates + Hit Flags)');md.push('');
+md.push('**Bias-free:** for each date `t`, only data `< t` used. Actual result from `t` shown for comparison.');md.push('');
+md.push('**Legend:** ✓=hit · ✗=miss · "2 candidates" means primary + alternate');md.push('');
+for(const r of results){
+md.push('## '+r.market);md.push('');
+if(!r.rows.length){md.push('_'+(r.note||'no data')+'_');md.push('');continue}
+md.push('| Date | Actual (O / J / C) | Open Panel (2) | Close Panel (2) | Open Ank (2) | Close Ank (2) | Jodi (2) | Open CP (2) | Close CP (2) | OpenHit | CloseHit | FamHit | OAnkHit | CAnkHit | JodiHit |');
+md.push('|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|');
+for(const row of r.rows){
+const op=row.openPanels.map((p,i)=>p+(i===0&&C.sp(p)===C.sp(row.actual.split(' / ')[0])?'✓':'')).join(', ');
+const cp=row.closePanels.map(p=>p).join(', ');
+const oa=row.openAnks.join(', ');const ca=row.closeAnks.join(', ');
+const jo=row.jodis.join(', ');const ocp=row.openCPs.join(', ');const ccp=row.closeCPs.join(', ');
+const f=(b)=>b?'✓':'✗';
+md.push('| '+row.date+' | '+row.actual+' | '+op+' | '+cp+' | '+oa+' | '+ca+' | '+jo+' | '+ocp+' | '+ccp+' | '+f(row.exO)+' | '+f(row.exC)+' | '+f(row.famH)+' | '+f(row.oaH)+' | '+f(row.caH)+' | '+f(row.jH)+' |')}
+md.push('');
+const total=r.rows.length;
+const hits={exO:0,exC:0,famH:0,oaH:0,caH:0,jH:0};
+for(const row of r.rows){if(row.exO)hits.exO++;if(row.exC)hits.exC++;if(row.famH)hits.famH++;if(row.oaH)hits.oaH++;if(row.caH)hits.caH++;if(row.jH)hits.jH++}
+md.push('**'+r.market+' Summary ('+total+' days):**');md.push('');
+md.push('- Open Panel hit: **'+hits.exO+' / '+total+'** ('+(hits.exO/total*100).toFixed(2)+'%) [random 0.91%]');
+md.push('- Close Panel hit: **'+hits.exC+' / '+total+'** ('+(hits.exC/total*100).toFixed(2)+'%) [random 0.91%]');
+md.push('- Family hit: **'+hits.famH+' / '+total+'** ('+(hits.famH/total*100).toFixed(2)+'%) [random 2.86%]');
+md.push('- Open Ank hit: **'+hits.oaH+' / '+total+'** ('+(hits.oaH/total*100).toFixed(2)+'%) [random 20%]');
+md.push('- Close Ank hit: **'+hits.caH+' / '+total+'** ('+(hits.caH/total*100).toFixed(2)+'%) [random 20%]');
+md.push('- Jodi hit: **'+hits.jH+' / '+total+'** ('+(hits.jH/total*100).toFixed(2)+'%) [random 2%]');
+md.push('');
+}
+fs.writeFileSync(path.join(OUT,'chart-v25.md'),md.join('\n'));
+const summary={};
+for(const r of results){if(!r.rows.length)continue;const t=r.rows.length;summary[r.market]={days:t,exO:r.rows.filter(x=>x.exO).length,exC:r.rows.filter(x=>x.exC).length,famH:r.rows.filter(x=>x.famH).length,oaH:r.rows.filter(x=>x.oaH).length,caH:r.rows.filter(x=>x.caH).length,jH:r.rows.filter(x=>x.jH).length,cons:r.cons,profit:r.profit,learn:r.learn}}
+fs.writeFileSync(path.join(OUT,'summary-v25.json'),JSON.stringify(summary,null,2));
+console.log('\n=====================================================');
+console.log('Overall (all markets):');
+const allRows=results.flatMap(r=>r.rows||[]);
+const T=allRows.length;
+console.log('  Steps       : '+T);
+console.log('  Open Panel  : '+allRows.filter(x=>x.exO).length+' / '+T+' ('+(allRows.filter(x=>x.exO).length/T*100).toFixed(2)+'%)');
+console.log('  Close Panel : '+allRows.filter(x=>x.exC).length+' / '+T+' ('+(allRows.filter(x=>x.exC).length/T*100).toFixed(2)+'%)');
+console.log('  Family      : '+allRows.filter(x=>x.famH).length+' / '+T+' ('+(allRows.filter(x=>x.famH).length/T*100).toFixed(2)+'%)');
+console.log('  Open Ank    : '+allRows.filter(x=>x.oaH).length+' / '+T+' ('+(allRows.filter(x=>x.oaH).length/T*100).toFixed(2)+'%)');
+console.log('  Close Ank   : '+allRows.filter(x=>x.caH).length+' / '+T+' ('+(allRows.filter(x=>x.caH).length/T*100).toFixed(2)+'%)');
+console.log('  Jodi        : '+allRows.filter(x=>x.jH).length+' / '+T+' ('+(allRows.filter(x=>x.jH).length/T*100).toFixed(2)+'%)');
+console.log('=====================================================');
+console.log('Saved: output-v25/chart-v25.md');
+console.log('Saved: output-v25/summary-v25.json');
+console.log('Time: '+((Date.now()-t0)/1000).toFixed(1)+'s');
+})().catch(e=>{console.error('ERROR:',e.message);console.error(e.stack);process.exit(1)});

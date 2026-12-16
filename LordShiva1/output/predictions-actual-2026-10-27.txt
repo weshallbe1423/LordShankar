@@ -1,0 +1,385 @@
+====================================================================================================
+1-MONTH PREDICTIONS + ACTUAL RESULTS
+Generated: 27/10/2026, 18:09:03
+Window: 24/09/2026 -> 24/10/2026
+Total predictions: 241
+====================================================================================================
+
+DATE: 24/10/2026 (Sat)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 135 | Alt: 137,168,579 | P.Ank: 9 | ACT: 029 | A.Ank: 1 | A.Jodi: 12 | MISS
+MUMBAI MORNING  | Pred: 237 | Alt: 223,228,579 | P.Ank: 2 | ACT: 468 | A.Ank: 8 | A.Jodi: 89 | MISS
+SRIDEVI NIGHT   | Pred: 145 | Alt: 157,446,367 | P.Ank: 0 | ACT: 177 | A.Ank: 5 | A.Jodi: 57 | MISS
+Day summary: 0/3 exact hits
+
+DATE: 23/10/2026 (Fri)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 135 | Alt: 137,168,579 | P.Ank: 9 | ACT: 037 | A.Ank: 0 | A.Jodi: 06 | MISS
+TIME BAZAR      | Pred: 239 | Alt: 789,599,126 | P.Ank: 4 | ACT: 055 | A.Ank: 0 | A.Jodi: 07 | MISS
+MUMBAI MORNING  | Pred: 128 | Alt: 129,679,147 | P.Ank: 1 | ACT: 148 | A.Ank: 3 | A.Jodi: 33 | MISS
+MILAN DAY       | Pred: 347 | Alt: 235,334,129 | P.Ank: 4 | ACT: 145 | A.Ank: 0 | A.Jodi: 09 | MISS
+KALYAN          | Pred: 139 | Alt: 278,234,129 | P.Ank: 3 | ACT: 359 | A.Ank: 7 | A.Jodi: 73 | MISS
+SRIDEVI NIGHT   | Pred: 578 | Alt: 235,169,137 | P.Ank: 0 | ACT: 125 | A.Ank: 8 | A.Jodi: 80 | MISS
+MILAN NIGHT     | Pred: 125 | Alt: 135,112,179 | P.Ank: 8 | ACT: 035 | A.Ank: 8 | A.Jodi: 88 | MISS
+RAJDHANI NIGHT  | Pred: 146 | Alt: 145,149,234 | P.Ank: 1 | ACT: 369 | A.Ank: 8 | A.Jodi: 81 | MISS
+MAIN BAZAR      | Pred: 599 | Alt: 256,134,138 | P.Ank: 3 | ACT: 024 | A.Ank: 6 | A.Jodi: 61 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 22/10/2026 (Thu)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 338 | Alt: 259,349,448 | P.Ank: 4 | ACT: 678 | A.Ank: 1 | A.Jodi: 12 | MISS
+TIME BAZAR      | Pred: 579 | Alt: 489,139,679 | P.Ank: 1 | ACT: 337 | A.Ank: 3 | A.Jodi: 30 | MISS
+MUMBAI MORNING  | Pred: 147 | Alt: 128,129,246 | P.Ank: 2 | ACT: 013 | A.Ank: 4 | A.Jodi: 41 | MISS
+MILAN DAY       | Pred: 269 | Alt: 135,188,288 | P.Ank: 7 | ACT: 457 | A.Ank: 6 | A.Jodi: 68 | MISS
+KALYAN          | Pred: 179 | Alt: 256,468,136 | P.Ank: 7 | ACT: 245 | A.Ank: 1 | A.Jodi: 12 | MISS
+SRIDEVI NIGHT   | Pred: 236 | Alt: 256,367,889 | P.Ank: 1 | ACT: 567 | A.Ank: 8 | A.Jodi: 83 | MISS
+MILAN NIGHT     | Pred: 135 | Alt: 125,112,146 | P.Ank: 9 | ACT: 057 | A.Ank: 2 | A.Jodi: 23 | MISS
+RAJDHANI NIGHT  | Pred: 146 | Alt: 145,149,234 | P.Ank: 1 | ACT: 056 | A.Ank: 1 | A.Jodi: 16 | MISS
+MAIN BAZAR      | Pred: 135 | Alt: 137,778,489 | P.Ank: 9 | ACT: 168 | A.Ank: 5 | A.Jodi: 53 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 21/10/2026 (Wed)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 289 | Alt: 469,789,128 | P.Ank: 9 | ACT: 125 | A.Ank: 8 | A.Jodi: 89 | MISS
+TIME BAZAR      | Pred: 348 | Alt: 347,124,459 | P.Ank: 5 | ACT: 139 | A.Ank: 3 | A.Jodi: 36 | MISS
+MUMBAI MORNING  | Pred: 246 | Alt: 245,137,128 | P.Ank: 2 | ACT: 248 | A.Ank: 4 | A.Jodi: 43 | MISS
+MILAN DAY       | Pred: 133 | Alt: 778,567,178 | P.Ank: 7 | ACT: 669 | A.Ank: 1 | A.Jodi: 12 | MISS
+KALYAN          | Pred: 144 | Alt: 579,577,378 | P.Ank: 9 | ACT: 135 | A.Ank: 9 | A.Jodi: 95 | MISS
+SRIDEVI NIGHT   | Pred: 126 | Alt: 345,446,146 | P.Ank: 9 | ACT: 229 | A.Ank: 3 | A.Jodi: 33 | MISS
+MILAN NIGHT     | Pred: 239 | Alt: 289,378,459 | P.Ank: 4 | ACT: 347 | A.Ank: 4 | A.Jodi: 48 | MISS
+RAJDHANI NIGHT  | Pred: 477 | Alt: 356,478,128 | P.Ank: 8 | ACT: 168 | A.Ank: 5 | A.Jodi: 50 | MISS
+MAIN BAZAR      | Pred: 258 | Alt: 169,289,134 | P.Ank: 5 | ACT: 245 | A.Ank: 1 | A.Jodi: 17 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 20/10/2026 (Tue)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 148 | Alt: 369,467,349 | P.Ank: 3 | ACT: 238 | A.Ank: 3 | A.Jodi: 39 | MISS
+TIME BAZAR      | Pred: 348 | Alt: 347,459,124 | P.Ank: 5 | ACT: 016 | A.Ank: 7 | A.Jodi: 78 | MISS
+MUMBAI MORNING  | Pred: 246 | Alt: 128,137,245 | P.Ank: 2 | ACT: 017 | A.Ank: 8 | A.Jodi: 88 | MISS
+MILAN DAY       | Pred: 338 | Alt: 156,667,336 | P.Ank: 4 | ACT: 477 | A.Ank: 8 | A.Jodi: 86 | MISS
+KALYAN          | Pred: 689 | Alt: 379,447,148 | P.Ank: 3 | ACT: 399 | A.Ank: 1 | A.Jodi: 16 | MISS
+SRIDEVI NIGHT   | Pred: 668 | Alt: 148,789,334 | P.Ank: 0 | ACT: 699 | A.Ank: 4 | A.Jodi: 42 | MISS
+MILAN NIGHT     | Pred: 239 | Alt: 289,378,589 | P.Ank: 4 | ACT: 078 | A.Ank: 5 | A.Jodi: 56 | MISS
+RAJDHANI NIGHT  | Pred: 134 | Alt: 578,778,237 | P.Ank: 8 | ACT: 346 | A.Ank: 3 | A.Jodi: 31 | MISS
+MAIN BAZAR      | Pred: 134 | Alt: 457,114,268 | P.Ank: 8 | ACT: 179 | A.Ank: 7 | A.Jodi: 75 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 19/10/2026 (Mon)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 569 | Alt: 147,145,124 | P.Ank: 0 | ACT: 378 | A.Ank: 8 | A.Jodi: 85 | MISS
+TIME BAZAR      | Pred: 268 | Alt: 149,259,455 | P.Ank: 6 | ACT: 233 | A.Ank: 8 | A.Jodi: 89 | MISS
+MUMBAI MORNING  | Pred: 245 | Alt: 148,259,127 | P.Ank: 1 | ACT: 134 | A.Ank: 8 | A.Jodi: 89 | MISS
+MILAN DAY       | Pred: 125 | Alt: 347,289,478 | P.Ank: 8 | ACT: 227 | A.Ank: 1 | A.Jodi: 17 | MISS
+KALYAN          | Pred: 229 | Alt: 779,236,146 | P.Ank: 3 | ACT: 159 | A.Ank: 5 | A.Jodi: 58 | MISS
+SRIDEVI NIGHT   | Pred: 137 | Alt: 788,155,599 | P.Ank: 1 | ACT: 236 | A.Ank: 1 | A.Jodi: 10 | MISS
+MILAN NIGHT     | Pred: 467 | Alt: 179,468,125 | P.Ank: 7 | ACT: 789 | A.Ank: 4 | A.Jodi: 40 | MISS
+RAJDHANI NIGHT  | Pred: 134 | Alt: 578,778,237 | P.Ank: 8 | ACT: 069 | A.Ank: 5 | A.Jodi: 55 | MISS
+MAIN BAZAR      | Pred: 679 | Alt: 129,788,239 | P.Ank: 2 | ACT: 278 | A.Ank: 7 | A.Jodi: 70 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 18/10/2026 (Sun)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 158 | Alt: 268,367,457 | P.Ank: 4 | ACT: 357 | A.Ank: 5 | A.Jodi: 54 | MISS
+MUMBAI MORNING  | Pred: 116 | Alt: 579,236,123 | P.Ank: 8 | ACT: 677 | A.Ank: 0 | A.Jodi: 00 | MISS
+SRIDEVI NIGHT   | Pred: 237 | Alt: 278,289,377 | P.Ank: 2 | ACT: 256 | A.Ank: 3 | A.Jodi: 30 | MISS
+Day summary: 0/3 exact hits
+
+DATE: 17/10/2026 (Sat)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 158 | Alt: 268,367,457 | P.Ank: 4 | ACT: 009 | A.Ank: 9 | A.Jodi: 97 | MISS
+TIME BAZAR      | Pred: 147 | Alt: 347,459,457 | P.Ank: 2 | ACT: 126 | A.Ank: 9 | A.Jodi: 95 | MISS
+MUMBAI MORNING  | Pred: 147 | Alt: 124,137,499 | P.Ank: 2 | ACT: 119 | A.Ank: 1 | A.Jodi: 18 | MISS
+MILAN DAY       | Pred: 138 | Alt: 269,567,125 | P.Ank: 2 | ACT: 579 | A.Ank: 1 | A.Jodi: 11 | MISS
+KALYAN          | Pred: 779 | Alt: 236,229,146 | P.Ank: 3 | ACT: 025 | A.Ank: 7 | A.Jodi: 77 | MISS
+SRIDEVI NIGHT   | Pred: 237 | Alt: 278,377,289 | P.Ank: 2 | ACT: 034 | A.Ank: 7 | A.Jodi: 79 | MISS
+MILAN NIGHT     | Pred: 146 | Alt: 678,399,489 | P.Ank: 1 | ACT: 269 | A.Ank: 7 | A.Jodi: 79 | MISS
+Day summary: 0/7 exact hits
+
+DATE: 16/10/2026 (Fri)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 158 | Alt: 268,367,457 | P.Ank: 4 | ACT: 036 | A.Ank: 9 | A.Jodi: 95 | MISS
+TIME BAZAR      | Pred: 239 | Alt: 135,128,347 | P.Ank: 4 | ACT: 377 | A.Ank: 7 | A.Jodi: 78 | MISS
+MUMBAI MORNING  | Pred: 147 | Alt: 124,137,499 | P.Ank: 2 | ACT: 044 | A.Ank: 8 | A.Jodi: 87 | MISS
+MILAN DAY       | Pred: 138 | Alt: 125,567,269 | P.Ank: 2 | ACT: 047 | A.Ank: 1 | A.Jodi: 15 | MISS
+KALYAN          | Pred: 368 | Alt: 678,689,239 | P.Ank: 7 | ACT: 227 | A.Ank: 1 | A.Jodi: 18 | MISS
+SRIDEVI NIGHT   | Pred: 578 | Alt: 569,379,479 | P.Ank: 0 | ACT: 456 | A.Ank: 5 | A.Jodi: 53 | MISS
+MILAN NIGHT     | Pred: 156 | Alt: 223,337,677 | P.Ank: 2 | ACT: 235 | A.Ank: 0 | A.Jodi: 03 | MISS
+RAJDHANI NIGHT  | Pred: 459 | Alt: 245,136,119 | P.Ank: 8 | ACT: 257 | A.Ank: 4 | A.Jodi: 42 | MISS
+MAIN BAZAR      | Pred: 189 | Alt: 369,267,238 | P.Ank: 8 | ACT: 159 | A.Ank: 5 | A.Jodi: 52 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 15/10/2026 (Thu)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 158 | Alt: 367,268,457 | P.Ank: 4 | ACT: 047 | A.Ank: 1 | A.Jodi: 16 | MISS
+TIME BAZAR      | Pred: 136 | Alt: 189,489,279 | P.Ank: 0 | ACT: 136 | A.Ank: 0 | A.Jodi: 01 | EXACT
+MUMBAI MORNING  | Pred: 245 | Alt: 579,137,589 | P.Ank: 1 | ACT: 257 | A.Ank: 4 | A.Jodi: 44 | MISS
+MILAN DAY       | Pred: 125 | Alt: 269,138,567 | P.Ank: 8 | ACT: 057 | A.Ank: 2 | A.Jodi: 28 | MISS
+KALYAN          | Pred: 368 | Alt: 678,689,189 | P.Ank: 7 | ACT: 039 | A.Ank: 2 | A.Jodi: 26 | MISS
+SRIDEVI NIGHT   | Pred: 128 | Alt: 378,127,488 | P.Ank: 1 | ACT: 269 | A.Ank: 7 | A.Jodi: 77 | MISS
+MILAN NIGHT     | Pred: 358 | Alt: 479,299,157 | P.Ank: 6 | ACT: 247 | A.Ank: 3 | A.Jodi: 37 | MISS
+RAJDHANI NIGHT  | Pred: 459 | Alt: 245,119,489 | P.Ank: 8 | ACT: 013 | A.Ank: 4 | A.Jodi: 46 | MISS
+MAIN BAZAR      | Pred: 368 | Alt: 135,246,579 | P.Ank: 7 | ACT: 346 | A.Ank: 3 | A.Jodi: 38 | MISS
+Day summary: 1/9 exact hits
+
+DATE: 14/10/2026 (Wed)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 178 | Alt: 378,349,169 | P.Ank: 6 | ACT: 169 | A.Ank: 6 | A.Jodi: 65 | ALT
+TIME BAZAR      | Pred: 299 | Alt: 388,348,227 | P.Ank: 0 | ACT: 246 | A.Ank: 2 | A.Jodi: 24 | MISS
+MUMBAI MORNING  | Pred: 579 | Alt: 124,678,236 | P.Ank: 1 | ACT: 556 | A.Ank: 6 | A.Jodi: 60 | MISS
+MILAN DAY       | Pred: 347 | Alt: 167,266,158 | P.Ank: 4 | ACT: 278 | A.Ank: 7 | A.Jodi: 73 | MISS
+KALYAN          | Pred: 289 | Alt: 137,123,159 | P.Ank: 9 | ACT: 234 | A.Ank: 9 | A.Jodi: 91 | MISS
+SRIDEVI NIGHT   | Pred: 128 | Alt: 378,488,127 | P.Ank: 1 | ACT: 056 | A.Ank: 1 | A.Jodi: 18 | MISS
+MILAN NIGHT     | Pred: 468 | Alt: 127,267,345 | P.Ank: 8 | ACT: 238 | A.Ank: 3 | A.Jodi: 30 | MISS
+RAJDHANI NIGHT  | Pred: 138 | Alt: 679,237,224 | P.Ank: 2 | ACT: 122 | A.Ank: 5 | A.Jodi: 58 | MISS
+MAIN BAZAR      | Pred: 368 | Alt: 246,579,259 | P.Ank: 7 | ACT: 003 | A.Ank: 3 | A.Jodi: 30 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 13/10/2026 (Tue)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 178 | Alt: 378,349,357 | P.Ank: 6 | ACT: 024 | A.Ank: 6 | A.Jodi: 61 | MISS
+TIME BAZAR      | Pred: 678 | Alt: 579,189,145 | P.Ank: 1 | ACT: 335 | A.Ank: 1 | A.Jodi: 19 | MISS
+MUMBAI MORNING  | Pred: 678 | Alt: 137,227,569 | P.Ank: 1 | ACT: 226 | A.Ank: 0 | A.Jodi: 04 | MISS
+MILAN DAY       | Pred: 347 | Alt: 167,158,266 | P.Ank: 4 | ACT: 027 | A.Ank: 9 | A.Jodi: 93 | MISS
+KALYAN          | Pred: 379 | Alt: 447,689,249 | P.Ank: 9 | ACT: 148 | A.Ank: 3 | A.Jodi: 34 | MISS
+SRIDEVI NIGHT   | Pred: 279 | Alt: 389,337,139 | P.Ank: 8 | ACT: 579 | A.Ank: 1 | A.Jodi: 18 | MISS
+MILAN NIGHT     | Pred: 468 | Alt: 345,127,267 | P.Ank: 8 | ACT: 017 | A.Ank: 8 | A.Jodi: 89 | MISS
+RAJDHANI NIGHT  | Pred: 138 | Alt: 679,224,237 | P.Ank: 2 | ACT: 029 | A.Ank: 1 | A.Jodi: 11 | MISS
+MAIN BAZAR      | Pred: 129 | Alt: 679,788,688 | P.Ank: 2 | ACT: 239 | A.Ank: 4 | A.Jodi: 40 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 12/10/2026 (Mon)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 347 | Alt: 248,679,338 | P.Ank: 4 | ACT: 145 | A.Ank: 0 | A.Jodi: 04 | MISS
+TIME BAZAR      | Pred: 146 | Alt: 334,556,124 | P.Ank: 1 | ACT: 299 | A.Ank: 0 | A.Jodi: 03 | MISS
+MUMBAI MORNING  | Pred: 155 | Alt: 137,679,336 | P.Ank: 1 | ACT: 239 | A.Ank: 4 | A.Jodi: 46 | MISS
+MILAN DAY       | Pred: 246 | Alt: 125,228,348 | P.Ank: 2 | ACT: 117 | A.Ank: 9 | A.Jodi: 93 | MISS
+KALYAN          | Pred: 589 | Alt: 478,289,349 | P.Ank: 2 | ACT: 159 | A.Ank: 5 | A.Jodi: 55 | MISS
+SRIDEVI NIGHT   | Pred: 137 | Alt: 235,367,226 | P.Ank: 1 | ACT: 188 | A.Ank: 7 | A.Jodi: 79 | MISS
+MILAN NIGHT     | Pred: 225 | Alt: 336,136,118 | P.Ank: 9 | ACT: 159 | A.Ank: 5 | A.Jodi: 57 | MISS
+RAJDHANI NIGHT  | Pred: 138 | Alt: 224,679,237 | P.Ank: 2 | ACT: 016 | A.Ank: 7 | A.Jodi: 79 | MISS
+MAIN BAZAR      | Pred: 889 | Alt: 137,339,266 | P.Ank: 5 | ACT: 159 | A.Ank: 5 | A.Jodi: 58 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 11/10/2026 (Sun)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 248 | Alt: 347,679,338 | P.Ank: 4 | ACT: 029 | A.Ank: 1 | A.Jodi: 12 | MISS
+MUMBAI MORNING  | Pred: 155 | Alt: 137,679,124 | P.Ank: 1 | ACT: 033 | A.Ank: 6 | A.Jodi: 66 | MISS
+SRIDEVI NIGHT   | Pred: 137 | Alt: 238,235,367 | P.Ank: 1 | ACT: 017 | A.Ank: 8 | A.Jodi: 86 | MISS
+Day summary: 0/3 exact hits
+
+DATE: 10/10/2026 (Sat)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 136 | Alt: 259,478,577 | P.Ank: 0 | ACT: 778 | A.Ank: 2 | A.Jodi: 25 | MISS
+TIME BAZAR      | Pred: 689 | Alt: 368,449,458 | P.Ank: 3 | ACT: 177 | A.Ank: 5 | A.Jodi: 57 | MISS
+MUMBAI MORNING  | Pred: 129 | Alt: 456,124,269 | P.Ank: 2 | ACT: 356 | A.Ank: 4 | A.Jodi: 40 | MISS
+MILAN DAY       | Pred: 129 | Alt: 246,458,156 | P.Ank: 2 | ACT: 228 | A.Ank: 2 | A.Jodi: 28 | MISS
+KALYAN          | Pred: 478 | Alt: 147,366,357 | P.Ank: 9 | ACT: 359 | A.Ank: 7 | A.Jodi: 78 | MISS
+SRIDEVI NIGHT   | Pred: 679 | Alt: 147,223,489 | P.Ank: 2 | ACT: 245 | A.Ank: 1 | A.Jodi: 12 | MISS
+MILAN NIGHT     | Pred: 125 | Alt: 135,179,112 | P.Ank: 8 | ACT: 447 | A.Ank: 5 | A.Jodi: 53 | MISS
+Day summary: 0/7 exact hits
+
+DATE: 09/10/2026 (Fri)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 246 | Alt: 345,467,158 | P.Ank: 2 | ACT: 114 | A.Ank: 6 | A.Jodi: 63 | MISS
+TIME BAZAR      | Pred: 347 | Alt: 445,446,138 | P.Ank: 4 | ACT: 179 | A.Ank: 7 | A.Jodi: 71 | MISS
+MUMBAI MORNING  | Pred: 129 | Alt: 456,124,269 | P.Ank: 2 | ACT: 025 | A.Ank: 7 | A.Jodi: 79 | MISS
+MILAN DAY       | Pred: 129 | Alt: 246,458,156 | P.Ank: 2 | ACT: 069 | A.Ank: 5 | A.Jodi: 52 | MISS
+KALYAN          | Pred: 478 | Alt: 147,366,568 | P.Ank: 9 | ACT: 049 | A.Ank: 3 | A.Jodi: 39 | MISS
+SRIDEVI NIGHT   | Pred: 568 | Alt: 128,236,336 | P.Ank: 9 | ACT: 159 | A.Ank: 5 | A.Jodi: 55 | MISS
+MILAN NIGHT     | Pred: 125 | Alt: 135,112,179 | P.Ank: 8 | ACT: 058 | A.Ank: 3 | A.Jodi: 34 | MISS
+RAJDHANI NIGHT  | Pred: 268 | Alt: 346,147,246 | P.Ank: 6 | ACT: 558 | A.Ank: 8 | A.Jodi: 84 | MISS
+MAIN BAZAR      | Pred: 679 | Alt: 237,349,225 | P.Ank: 2 | ACT: 368 | A.Ank: 7 | A.Jodi: 76 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 08/10/2026 (Thu)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 268 | Alt: 367,389,269 | P.Ank: 6 | ACT: 147 | A.Ank: 2 | A.Jodi: 22 | MISS
+TIME BAZAR      | Pred: 347 | Alt: 446,445,138 | P.Ank: 4 | ACT: 067 | A.Ank: 3 | A.Jodi: 33 | MISS
+MUMBAI MORNING  | Pred: 129 | Alt: 124,147,456 | P.Ank: 2 | ACT: 047 | A.Ank: 1 | A.Jodi: 18 | MISS
+MILAN DAY       | Pred: 129 | Alt: 246,458,156 | P.Ank: 2 | ACT: 011 | A.Ank: 2 | A.Jodi: 29 | MISS
+KALYAN          | Pred: 148 | Alt: 799,168,679 | P.Ank: 3 | ACT: 258 | A.Ank: 5 | A.Jodi: 56 | MISS
+SRIDEVI NIGHT   | Pred: 667 | Alt: 379,366,234 | P.Ank: 9 | ACT: 339 | A.Ank: 5 | A.Jodi: 55 | MISS
+MILAN NIGHT     | Pred: 467 | Alt: 678,137,128 | P.Ank: 7 | ACT: 347 | A.Ank: 4 | A.Jodi: 41 | MISS
+RAJDHANI NIGHT  | Pred: 456 | Alt: 124,179,677 | P.Ank: 5 | ACT: 469 | A.Ank: 9 | A.Jodi: 99 | MISS
+MAIN BAZAR      | Pred: 129 | Alt: 237,239,347 | P.Ank: 2 | ACT: 479 | A.Ank: 0 | A.Jodi: 04 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 07/10/2026 (Wed)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 168 | Alt: 178,239,268 | P.Ank: 5 | ACT: 134 | A.Ank: 8 | A.Jodi: 82 | MISS
+TIME BAZAR      | Pred: 134 | Alt: 378,467,279 | P.Ank: 8 | ACT: 788 | A.Ank: 3 | A.Jodi: 34 | MISS
+MUMBAI MORNING  | Pred: 129 | Alt: 456,124,269 | P.Ank: 2 | ACT: 018 | A.Ank: 9 | A.Jodi: 92 | MISS
+MILAN DAY       | Pred: 278 | Alt: 248,167,266 | P.Ank: 7 | ACT: 458 | A.Ank: 7 | A.Jodi: 75 | MISS
+KALYAN          | Pred: 158 | Alt: 447,799,159 | P.Ank: 4 | ACT: 456 | A.Ank: 5 | A.Jodi: 54 | MISS
+SRIDEVI NIGHT   | Pred: 366 | Alt: 234,667,146 | P.Ank: 5 | ACT: 029 | A.Ank: 1 | A.Jodi: 17 | MISS
+MILAN NIGHT     | Pred: 467 | Alt: 368,128,137 | P.Ank: 7 | ACT: 049 | A.Ank: 3 | A.Jodi: 37 | MISS
+RAJDHANI NIGHT  | Pred: 456 | Alt: 179,124,567 | P.Ank: 5 | ACT: 013 | A.Ank: 4 | A.Jodi: 48 | MISS
+MAIN BAZAR      | Pred: 256 | Alt: 238,788,178 | P.Ank: 3 | ACT: 469 | A.Ank: 9 | A.Jodi: 95 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 06/10/2026 (Tue)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 168 | Alt: 178,268,239 | P.Ank: 5 | ACT: 058 | A.Ank: 3 | A.Jodi: 39 | MISS
+TIME BAZAR      | Pred: 189 | Alt: 678,139,245 | P.Ank: 8 | ACT: 336 | A.Ank: 2 | A.Jodi: 22 | MISS
+MUMBAI MORNING  | Pred: 128 | Alt: 579,148,366 | P.Ank: 1 | ACT: 126 | A.Ank: 9 | A.Jodi: 94 | MISS
+MILAN DAY       | Pred: 345 | Alt: 589,789,115 | P.Ank: 2 | ACT: 468 | A.Ank: 8 | A.Jodi: 89 | MISS
+KALYAN          | Pred: 125 | Alt: 367,579,568 | P.Ank: 8 | ACT: 167 | A.Ank: 4 | A.Jodi: 47 | MISS
+SRIDEVI NIGHT   | Pred: 146 | Alt: 667,379,366 | P.Ank: 1 | ACT: 028 | A.Ank: 0 | A.Jodi: 06 | MISS
+MILAN NIGHT     | Pred: 479 | Alt: 569,135,588 | P.Ank: 0 | ACT: 129 | A.Ank: 2 | A.Jodi: 25 | MISS
+RAJDHANI NIGHT  | Pred: 247 | Alt: 115,566,347 | P.Ank: 3 | ACT: 459 | A.Ank: 8 | A.Jodi: 85 | MISS
+MAIN BAZAR      | Pred: 238 | Alt: 256,788,137 | P.Ank: 3 | ACT: 077 | A.Ank: 4 | A.Jodi: 43 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 05/10/2026 (Mon)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 168 | Alt: 178,268,239 | P.Ank: 5 | ACT: 079 | A.Ank: 6 | A.Jodi: 61 | MISS
+TIME BAZAR      | Pred: 567 | Alt: 158,478,568 | P.Ank: 8 | ACT: 479 | A.Ank: 0 | A.Jodi: 02 | MISS
+MUMBAI MORNING  | Pred: 256 | Alt: 159,668,137 | P.Ank: 3 | ACT: 467 | A.Ank: 7 | A.Jodi: 72 | MISS
+MILAN DAY       | Pred: 578 | Alt: 345,167,789 | P.Ank: 0 | ACT: 257 | A.Ank: 4 | A.Jodi: 49 | MISS
+KALYAN          | Pred: 456 | Alt: 368,689,468 | P.Ank: 5 | ACT: 678 | A.Ank: 1 | A.Jodi: 16 | MISS
+SRIDEVI NIGHT   | Pred: 127 | Alt: 266,126,344 | P.Ank: 0 | ACT: 889 | A.Ank: 5 | A.Jodi: 59 | MISS
+MILAN NIGHT     | Pred: 468 | Alt: 345,446,267 | P.Ank: 8 | ACT: 127 | A.Ank: 0 | A.Jodi: 08 | MISS
+RAJDHANI NIGHT  | Pred: 247 | Alt: 566,115,347 | P.Ank: 3 | ACT: 014 | A.Ank: 5 | A.Jodi: 57 | MISS
+MAIN BAZAR      | Pred: 256 | Alt: 122,369,247 | P.Ank: 3 | ACT: 258 | A.Ank: 5 | A.Jodi: 53 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 04/10/2026 (Sun)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 259 | Alt: 348,128,236 | P.Ank: 6 | ACT: 239 | A.Ank: 4 | A.Jodi: 45 | MISS
+MUMBAI MORNING  | Pred: 489 | Alt: 149,147,129 | P.Ank: 1 | ACT: 448 | A.Ank: 6 | A.Jodi: 66 | MISS
+SRIDEVI NIGHT   | Pred: 358 | Alt: 127,248,269 | P.Ank: 6 | ACT: 257 | A.Ank: 4 | A.Jodi: 42 | MISS
+Day summary: 0/3 exact hits
+
+DATE: 03/10/2026 (Sat)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 669 | Alt: 689,578,467 | P.Ank: 1 | ACT: 579 | A.Ank: 1 | A.Jodi: 15 | MISS
+TIME BAZAR      | Pred: 567 | Alt: 478,158,568 | P.Ank: 8 | ACT: 036 | A.Ank: 9 | A.Jodi: 99 | MISS
+MUMBAI MORNING  | Pred: 268 | Alt: 346,122,145 | P.Ank: 6 | ACT: 456 | A.Ank: 5 | A.Jodi: 51 | MISS
+MILAN DAY       | Pred: 578 | Alt: 345,239,789 | P.Ank: 0 | ACT: 036 | A.Ank: 9 | A.Jodi: 90 | MISS
+KALYAN          | Pred: 135 | Alt: 234,134,137 | P.Ank: 9 | ACT: 234 | A.Ank: 9 | A.Jodi: 98 | ALT
+SRIDEVI NIGHT   | Pred: 245 | Alt: 789,578,266 | P.Ank: 1 | ACT: 578 | A.Ank: 0 | A.Jodi: 02 | ALT
+MILAN NIGHT     | Pred: 345 | Alt: 468,446,267 | P.Ank: 2 | ACT: 039 | A.Ank: 2 | A.Jodi: 24 | MISS
+Day summary: 0/7 exact hits
+
+DATE: 02/10/2026 (Fri)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 144 | Alt: 469,235,136 | P.Ank: 9 | ACT: 135 | A.Ank: 9 | A.Jodi: 97 | MISS
+TIME BAZAR      | Pred: 567 | Alt: 478,568,158 | P.Ank: 8 | ACT: 059 | A.Ank: 4 | A.Jodi: 49 | MISS
+MUMBAI MORNING  | Pred: 159 | Alt: 778,168,466 | P.Ank: 5 | ACT: 359 | A.Ank: 7 | A.Jodi: 77 | MISS
+MILAN DAY       | Pred: 137 | Alt: 159,144,129 | P.Ank: 1 | ACT: 234 | A.Ank: 9 | A.Jodi: 92 | MISS
+KALYAN          | Pred: 579 | Alt: 144,577,228 | P.Ank: 1 | ACT: 378 | A.Ank: 8 | A.Jodi: 84 | MISS
+SRIDEVI NIGHT   | Pred: 345 | Alt: 679,137,236 | P.Ank: 2 | ACT: 167 | A.Ank: 4 | A.Jodi: 42 | MISS
+MILAN NIGHT     | Pred: 679 | Alt: 135,129,588 | P.Ank: 2 | ACT: 159 | A.Ank: 5 | A.Jodi: 57 | MISS
+RAJDHANI NIGHT  | Pred: 479 | Alt: 168,267,357 | P.Ank: 0 | ACT: 369 | A.Ank: 8 | A.Jodi: 84 | MISS
+MAIN BAZAR      | Pred: 268 | Alt: 137,349,259 | P.Ank: 6 | ACT: 256 | A.Ank: 3 | A.Jodi: 37 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 01/10/2026 (Thu)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 144 | Alt: 469,235,136 | P.Ank: 9 | ACT: 039 | A.Ank: 2 | A.Jodi: 29 | MISS
+TIME BAZAR      | Pred: 368 | Alt: 236,129,489 | P.Ank: 7 | ACT: 699 | A.Ank: 4 | A.Jodi: 48 | MISS
+MUMBAI MORNING  | Pred: 678 | Alt: 155,588,157 | P.Ank: 1 | ACT: 366 | A.Ank: 5 | A.Jodi: 59 | MISS
+MILAN DAY       | Pred: 467 | Alt: 267,279,239 | P.Ank: 7 | ACT: 113 | A.Ank: 5 | A.Jodi: 52 | MISS
+KALYAN          | Pred: 267 | Alt: 477,379,679 | P.Ank: 5 | ACT: 399 | A.Ank: 1 | A.Jodi: 18 | MISS
+SRIDEVI NIGHT   | Pred: 124 | Alt: 569,145,679 | P.Ank: 7 | ACT: 357 | A.Ank: 5 | A.Jodi: 55 | MISS
+MILAN NIGHT     | Pred: 225 | Alt: 367,148,567 | P.Ank: 9 | ACT: 479 | A.Ank: 0 | A.Jodi: 08 | MISS
+RAJDHANI NIGHT  | Pred: 479 | Alt: 168,267,357 | P.Ank: 0 | ACT: 066 | A.Ank: 2 | A.Jodi: 29 | MISS
+MAIN BAZAR      | Pred: 456 | Alt: 134,145,135 | P.Ank: 5 | ACT: 189 | A.Ank: 8 | A.Jodi: 88 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 30/09/2026 (Wed)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 144 | Alt: 469,136,389 | P.Ank: 9 | ACT: 069 | A.Ank: 5 | A.Jodi: 57 | MISS
+TIME BAZAR      | Pred: 279 | Alt: 146,124,268 | P.Ank: 8 | ACT: 256 | A.Ank: 3 | A.Jodi: 30 | MISS
+MUMBAI MORNING  | Pred: 159 | Alt: 456,145,259 | P.Ank: 5 | ACT: 459 | A.Ank: 8 | A.Jodi: 84 | MISS
+MILAN DAY       | Pred: 389 | Alt: 237,228,778 | P.Ank: 0 | ACT: 789 | A.Ank: 4 | A.Jodi: 45 | MISS
+KALYAN          | Pred: 138 | Alt: 799,589,228 | P.Ank: 2 | ACT: 477 | A.Ank: 8 | A.Jodi: 88 | MISS
+SRIDEVI NIGHT   | Pred: 268 | Alt: 139,669,245 | P.Ank: 6 | ACT: 136 | A.Ank: 0 | A.Jodi: 06 | MISS
+MILAN NIGHT     | Pred: 679 | Alt: 128,178,667 | P.Ank: 2 | ACT: 246 | A.Ank: 2 | A.Jodi: 21 | MISS
+RAJDHANI NIGHT  | Pred: 479 | Alt: 168,267,357 | P.Ank: 0 | ACT: 026 | A.Ank: 8 | A.Jodi: 84 | MISS
+MAIN BAZAR      | Pred: 349 | Alt: 279,269,147 | P.Ank: 6 | ACT: 359 | A.Ank: 7 | A.Jodi: 72 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 29/09/2026 (Tue)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 114 | Alt: 136,168,378 | P.Ank: 6 | ACT: 489 | A.Ank: 1 | A.Jodi: 12 | MISS
+TIME BAZAR      | Pred: 279 | Alt: 146,124,268 | P.Ank: 8 | ACT: 025 | A.Ank: 7 | A.Jodi: 76 | MISS
+MUMBAI MORNING  | Pred: 115 | Alt: 678,134,155 | P.Ank: 7 | ACT: 227 | A.Ank: 1 | A.Jodi: 12 | MISS
+MILAN DAY       | Pred: 127 | Alt: 366,168,338 | P.Ank: 0 | ACT: 444 | A.Ank: 2 | A.Jodi: 22 | MISS
+KALYAN          | Pred: 147 | Alt: 246,237,345 | P.Ank: 2 | ACT: 147 | A.Ank: 2 | A.Jodi: 22 | EXACT
+SRIDEVI NIGHT   | Pred: 169 | Alt: 145,677,779 | P.Ank: 6 | ACT: 123 | A.Ank: 6 | A.Jodi: 64 | MISS
+MILAN NIGHT     | Pred: 278 | Alt: 167,179,269 | P.Ank: 7 | ACT: 899 | A.Ank: 6 | A.Jodi: 60 | MISS
+RAJDHANI NIGHT  | Pred: 357 | Alt: 226,123,279 | P.Ank: 5 | ACT: 137 | A.Ank: 1 | A.Jodi: 18 | MISS
+MAIN BAZAR      | Pred: 349 | Alt: 279,269,246 | P.Ank: 6 | ACT: 049 | A.Ank: 3 | A.Jodi: 32 | MISS
+Day summary: 1/9 exact hits
+
+DATE: 28/09/2026 (Mon)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 168 | Alt: 114,136,378 | P.Ank: 5 | ACT: 037 | A.Ank: 0 | A.Jodi: 08 | MISS
+TIME BAZAR      | Pred: 389 | Alt: 236,678,279 | P.Ank: 0 | ACT: 156 | A.Ank: 2 | A.Jodi: 26 | MISS
+MUMBAI MORNING  | Pred: 678 | Alt: 137,236,579 | P.Ank: 1 | ACT: 336 | A.Ank: 2 | A.Jodi: 24 | MISS
+MILAN DAY       | Pred: 366 | Alt: 127,168,338 | P.Ank: 5 | ACT: 056 | A.Ank: 1 | A.Jodi: 11 | MISS
+KALYAN          | Pred: 147 | Alt: 246,279,228 | P.Ank: 2 | ACT: 056 | A.Ank: 1 | A.Jodi: 17 | MISS
+SRIDEVI NIGHT   | Pred: 235 | Alt: 578,127,288 | P.Ank: 0 | ACT: 137 | A.Ank: 1 | A.Jodi: 11 | MISS
+MILAN NIGHT     | Pred: 246 | Alt: 148,258,357 | P.Ank: 2 | ACT: 228 | A.Ank: 2 | A.Jodi: 22 | MISS
+RAJDHANI NIGHT  | Pred: 588 | Alt: 346,689,779 | P.Ank: 1 | ACT: 669 | A.Ank: 1 | A.Jodi: 19 | MISS
+MAIN BAZAR      | Pred: 245 | Alt: 479,169,368 | P.Ank: 1 | ACT: 167 | A.Ank: 4 | A.Jodi: 41 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 27/09/2026 (Sun)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 126 | Alt: 678,156,146 | P.Ank: 9 | ACT: 569 | A.Ank: 0 | A.Jodi: 06 | MISS
+MUMBAI MORNING  | Pred: 579 | Alt: 236,126,135 | P.Ank: 1 | ACT: 567 | A.Ank: 8 | A.Jodi: 80 | MISS
+SRIDEVI NIGHT   | Pred: 469 | Alt: 357,156,149 | P.Ank: 9 | ACT: 567 | A.Ank: 8 | A.Jodi: 86 | MISS
+Day summary: 0/3 exact hits
+
+DATE: 26/09/2026 (Sat)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 789 | Alt: 489,157,267 | P.Ank: 4 | ACT: 359 | A.Ank: 7 | A.Jodi: 70 | MISS
+TIME BAZAR      | Pred: 137 | Alt: 356,399,146 | P.Ank: 1 | ACT: 566 | A.Ank: 7 | A.Jodi: 74 | MISS
+MUMBAI MORNING  | Pred: 489 | Alt: 147,146,138 | P.Ank: 1 | ACT: 178 | A.Ank: 6 | A.Jodi: 69 | MISS
+MILAN DAY       | Pred: 128 | Alt: 236,136,248 | P.Ank: 1 | ACT: 379 | A.Ank: 9 | A.Jodi: 94 | MISS
+KALYAN          | Pred: 147 | Alt: 246,468,148 | P.Ank: 2 | ACT: 029 | A.Ank: 1 | A.Jodi: 16 | MISS
+SRIDEVI NIGHT   | Pred: 668 | Alt: 136,189,299 | P.Ank: 0 | ACT: 447 | A.Ank: 5 | A.Jodi: 59 | MISS
+MILAN NIGHT     | Pred: 367 | Alt: 458,567,299 | P.Ank: 6 | ACT: 125 | A.Ank: 8 | A.Jodi: 85 | MISS
+Day summary: 0/7 exact hits
+
+DATE: 25/09/2026 (Fri)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 569 | Alt: 334,249,299 | P.Ank: 0 | ACT: 458 | A.Ank: 7 | A.Jodi: 71 | MISS
+TIME BAZAR      | Pred: 146 | Alt: 148,679,568 | P.Ank: 1 | ACT: 589 | A.Ank: 2 | A.Jodi: 29 | MISS
+MUMBAI MORNING  | Pred: 137 | Alt: 245,579,589 | P.Ank: 1 | ACT: 159 | A.Ank: 5 | A.Jodi: 56 | MISS
+MILAN DAY       | Pred: 128 | Alt: 236,136,248 | P.Ank: 1 | ACT: 047 | A.Ank: 1 | A.Jodi: 18 | MISS
+KALYAN          | Pred: 239 | Alt: 248,446,144 | P.Ank: 4 | ACT: 156 | A.Ank: 2 | A.Jodi: 27 | MISS
+SRIDEVI NIGHT   | Pred: 568 | Alt: 356,559,119 | P.Ank: 9 | ACT: 235 | A.Ank: 0 | A.Jodi: 08 | MISS
+MILAN NIGHT     | Pred: 125 | Alt: 688,159,133 | P.Ank: 8 | ACT: 124 | A.Ank: 7 | A.Jodi: 75 | MISS
+RAJDHANI NIGHT  | Pred: 588 | Alt: 689,346,779 | P.Ank: 1 | ACT: 015 | A.Ank: 6 | A.Jodi: 60 | MISS
+MAIN BAZAR      | Pred: 479 | Alt: 245,169,689 | P.Ank: 0 | ACT: 057 | A.Ank: 2 | A.Jodi: 24 | MISS
+Day summary: 0/9 exact hits
+
+DATE: 24/09/2026 (Thu)
+----------------------------------------------------------------------------------------------------
+SRIDEVI         | Pred: 236 | Alt: 678,178,289 | P.Ank: 1 | ACT: 168 | A.Ank: 5 | A.Jodi: 58 | MISS
+TIME BAZAR      | Pred: 137 | Alt: 269,124,288 | P.Ank: 1 | ACT: 178 | A.Ank: 6 | A.Jodi: 62 | MISS
+MUMBAI MORNING  | Pred: 169 | Alt: 689,124,149 | P.Ank: 6 | ACT: 556 | A.Ank: 6 | A.Jodi: 62 | MISS
+MILAN DAY       | Pred: 278 | Alt: 248,167,266 | P.Ank: 7 | ACT: 668 | A.Ank: 0 | A.Jodi: 01 | MISS
+KALYAN          | Pred: 469 | Alt: 126,178,399 | P.Ank: 9 | ACT: 235 | A.Ank: 0 | A.Jodi: 05 | MISS
+SRIDEVI NIGHT   | Pred: 127 | Alt: 344,125,779 | P.Ank: 0 | ACT: 577 | A.Ank: 9 | A.Jodi: 93 | MISS
+MILAN NIGHT     | Pred: 125 | Alt: 688,159,133 | P.Ank: 8 | ACT: 028 | A.Ank: 0 | A.Jodi: 04 | MISS
+RAJDHANI NIGHT  | Pred: 569 | Alt: 245,145,456 | P.Ank: 0 | ACT: 166 | A.Ank: 3 | A.Jodi: 30 | MISS
+MAIN BAZAR      | Pred: 158 | Alt: 137,339,266 | P.Ank: 4 | ACT: 156 | A.Ank: 2 | A.Jodi: 20 | MISS
+Day summary: 0/9 exact hits
+
+====================================================================================================
+SUMMARY BY MARKET
+====================================================================================================
+SRIDEVI           : 31 preds | Exact: 0 (0.00%) | Alt: 1 (3.23%)
+TIME BAZAR        : 26 preds | Exact: 1 (3.85%) | Alt: 0 (0.00%)
+MUMBAI MORNING    : 31 preds | Exact: 0 (0.00%) | Alt: 0 (0.00%)
+MILAN DAY         : 26 preds | Exact: 0 (0.00%) | Alt: 0 (0.00%)
+KALYAN            : 26 preds | Exact: 1 (3.85%) | Alt: 1 (3.85%)
+SRIDEVI NIGHT     : 31 preds | Exact: 0 (0.00%) | Alt: 1 (3.23%)
+MILAN NIGHT       : 26 preds | Exact: 0 (0.00%) | Alt: 0 (0.00%)
+RAJDHANI NIGHT    : 22 preds | Exact: 0 (0.00%) | Alt: 0 (0.00%)
+MAIN BAZAR        : 22 preds | Exact: 0 (0.00%) | Alt: 0 (0.00%)
+====================================================================================================

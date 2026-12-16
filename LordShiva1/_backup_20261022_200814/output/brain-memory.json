@@ -1,0 +1,148 @@
+{
+  "savedAt": "2026-10-18T21:07:37.958Z",
+  "markets": {
+    "KALYAN": {
+      "lineCount": 51,
+      "activeMapSize": 113,
+      "lastDate": "17/10/2026",
+      "sampleCount": 4089,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.14285714285714285,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "MAIN BAZAR": {
+      "lineCount": 48,
+      "activeMapSize": 101,
+      "lastDate": "16/10/2026",
+      "sampleCount": 2647,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.5714285714285714,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "MILAN DAY": {
+      "lineCount": 45,
+      "activeMapSize": 99,
+      "lastDate": "17/10/2026",
+      "sampleCount": 2451,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.42857142857142855,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "MILAN NIGHT": {
+      "lineCount": 45,
+      "activeMapSize": 110,
+      "lastDate": "17/10/2026",
+      "sampleCount": 2309,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.8571428571428571,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "MUMBAI MORNING": {
+      "lineCount": 48,
+      "activeMapSize": 104,
+      "lastDate": "18/10/2026",
+      "sampleCount": 3357,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.5714285714285714,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "PUNA BAZAR": {
+      "lineCount": 50,
+      "activeMapSize": 97,
+      "lastDate": "18/10/2026",
+      "sampleCount": 2559,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.7142857142857143,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "RAJDHANI DAY": {
+      "lineCount": 49,
+      "activeMapSize": 112,
+      "lastDate": "17/10/2026",
+      "sampleCount": 4058,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.14285714285714285,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "RAJDHANI NIGHT": {
+      "lineCount": 47,
+      "activeMapSize": 106,
+      "lastDate": "16/10/2026",
+      "sampleCount": 2599,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.8571428571428571,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "SRIDEVI": {
+      "lineCount": 49,
+      "activeMapSize": 96,
+      "lastDate": "18/10/2026",
+      "sampleCount": 3080,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.8571428571428571,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "SRIDEVI NIGHT": {
+      "lineCount": 48,
+      "activeMapSize": 101,
+      "lastDate": "18/10/2026",
+      "sampleCount": 2754,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.5714285714285714,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    },
+    "TIME BAZAR": {
+      "lineCount": 48,
+      "activeMapSize": 116,
+      "lastDate": "17/10/2026",
+      "sampleCount": 2914,
+      "dominantError": "POSITIONAL",
+      "errorVector": {
+        "cutShiftRate": 0,
+        "positionalRate": 0.42857142857142855,
+        "familyRate": 0,
+        "ankRate": 0
+      }
+    }
+  }
+}

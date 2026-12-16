@@ -1,0 +1,256 @@
+{
+  "ranAt": "2026-10-18T21:07:06.222Z",
+  "markets": {
+    "KALYAN": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 0,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 0,
+        "ank": 0,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 2,
+        "farakBerijMiss": 5,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 7
+      }
+    },
+    "MAIN BAZAR": {
+      "totalDraws": 7,
+      "hitFullPct": 14.285714285714285,
+      "hitAnkPct": 14.285714285714285,
+      "hitFiftyPct": 28.57142857142857,
+      "hitFamilyPct": 14.285714285714285,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 1,
+        "fifty": 2,
+        "ank": 1,
+        "family": 1,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 1,
+        "farakBerijMiss": 6,
+        "familyMiss": 6,
+        "softAverageMiss": 6,
+        "lineTargetMiss": 2
+      }
+    },
+    "MILAN DAY": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 0,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 0,
+        "ank": 0,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 2,
+        "farakBerijMiss": 5,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 7
+      }
+    },
+    "MILAN NIGHT": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 0,
+      "hitFamilyPct": 14.285714285714285,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 0,
+        "ank": 0,
+        "family": 1,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 1,
+        "farakBerijMiss": 7,
+        "familyMiss": 6,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 2
+      }
+    },
+    "MUMBAI MORNING": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 28.57142857142857,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 2,
+        "ank": 0,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 4,
+        "farakBerijMiss": 7,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 0
+      }
+    },
+    "PUNA BAZAR": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 28.57142857142857,
+      "hitFiftyPct": 28.57142857142857,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 2,
+        "ank": 2,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 1,
+        "farakBerijMiss": 4,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 1
+      }
+    },
+    "RAJDHANI DAY": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 0,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 0,
+        "ank": 0,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 4,
+        "farakBerijMiss": 5,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 5
+      }
+    },
+    "RAJDHANI NIGHT": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 0,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 0,
+        "ank": 0,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 2,
+        "farakBerijMiss": 7,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 0
+      }
+    },
+    "SRIDEVI": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 14.285714285714285,
+      "hitFiftyPct": 14.285714285714285,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 1,
+        "ank": 1,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 1,
+        "farakBerijMiss": 6,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 1
+      }
+    },
+    "SRIDEVI NIGHT": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 14.285714285714285,
+      "hitFiftyPct": 14.285714285714285,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 1,
+        "ank": 1,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 1,
+        "farakBerijMiss": 5,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 1
+      }
+    },
+    "TIME BAZAR": {
+      "totalDraws": 7,
+      "hitFullPct": 0,
+      "hitAnkPct": 0,
+      "hitFiftyPct": 14.285714285714285,
+      "hitFamilyPct": 0,
+      "hitCutPct": 0,
+      "hitCounts": {
+        "full": 0,
+        "fifty": 1,
+        "ank": 0,
+        "family": 0,
+        "cutShift": 0
+      },
+      "bottlenecks": {
+        "spDpTpMiss": 4,
+        "farakBerijMiss": 7,
+        "familyMiss": 7,
+        "softAverageMiss": 7,
+        "lineTargetMiss": 1
+      }
+    }
+  },
+  "overall": {
+    "totalDraws": 77,
+    "fullMatchHits": 1,
+    "fiftyStructureHits": 9,
+    "exactAnkHits": 5,
+    "logicInterconnection": "Broken due to soft-averaging",
+    "ruleIngestion": "Active",
+    "bottleneck": "Soft-averaging across POSITIONAL/CUT_SHIFT modules dilutes the exact line target score during ensemble aggregation."
+  }
+}

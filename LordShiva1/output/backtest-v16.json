@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "ank": 705,
+    "panel": 33,
+    "total": 6567
+  },
+  "weights": {
+    "panelTrans": 100,
+    "ankTrans": 50,
+    "famTrans": 30,
+    "chain2": 150,
+    "chain3": 200,
+    "dow": 60,
+    "rotation": 40,
+    "cut": 40,
+    "cp": 30,
+    "jodi": 40,
+    "recent": 30,
+    "afterSangam": 100,
+    "line": 150,
+    "strongAnk": 80
+  }
+}

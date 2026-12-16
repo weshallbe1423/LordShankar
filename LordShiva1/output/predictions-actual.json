@@ -1,0 +1,4348 @@
+{
+  "generatedAt": "2026-10-27T12:39:03.866Z",
+  "window": {
+    "start": "24/09/2026",
+    "end": "24/10/2026"
+  },
+  "totalPredictions": 241,
+  "predictions": [
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI",
+      "predictedPanel": "236",
+      "alternates": [
+        "678",
+        "178",
+        "289"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "168",
+      "actualAnk": 5,
+      "actualJodi": "58",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI",
+      "predictedPanel": "569",
+      "alternates": [
+        "334",
+        "249",
+        "299"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "458",
+      "actualAnk": 7,
+      "actualJodi": "71",
+      "actualClosePanel": "489",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI",
+      "predictedPanel": "789",
+      "alternates": [
+        "489",
+        "157",
+        "267"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "359",
+      "actualAnk": 7,
+      "actualJodi": "70",
+      "actualClosePanel": "479",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "27/09/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI",
+      "predictedPanel": "126",
+      "alternates": [
+        "678",
+        "156",
+        "146"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "569",
+      "actualAnk": 0,
+      "actualJodi": "06",
+      "actualClosePanel": "178",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI",
+      "predictedPanel": "168",
+      "alternates": [
+        "114",
+        "136",
+        "378"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "037",
+      "actualAnk": 0,
+      "actualJodi": "08",
+      "actualClosePanel": "468",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI",
+      "predictedPanel": "114",
+      "alternates": [
+        "136",
+        "168",
+        "378"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "489",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "778",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI",
+      "predictedPanel": "144",
+      "alternates": [
+        "469",
+        "136",
+        "389"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "069",
+      "actualAnk": 5,
+      "actualJodi": "57",
+      "actualClosePanel": "467",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI",
+      "predictedPanel": "144",
+      "alternates": [
+        "469",
+        "235",
+        "136"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "039",
+      "actualAnk": 2,
+      "actualJodi": "29",
+      "actualClosePanel": "289",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI",
+      "predictedPanel": "144",
+      "alternates": [
+        "469",
+        "235",
+        "136"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "135",
+      "actualAnk": 9,
+      "actualJodi": "97",
+      "actualClosePanel": "269",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI",
+      "predictedPanel": "669",
+      "alternates": [
+        "689",
+        "578",
+        "467"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "579",
+      "actualAnk": 1,
+      "actualJodi": "15",
+      "actualClosePanel": "366",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "04/10/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI",
+      "predictedPanel": "259",
+      "alternates": [
+        "348",
+        "128",
+        "236"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "239",
+      "actualAnk": 4,
+      "actualJodi": "45",
+      "actualClosePanel": "168",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI",
+      "predictedPanel": "168",
+      "alternates": [
+        "178",
+        "268",
+        "239"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "079",
+      "actualAnk": 6,
+      "actualJodi": "61",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI",
+      "predictedPanel": "168",
+      "alternates": [
+        "178",
+        "268",
+        "239"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "058",
+      "actualAnk": 3,
+      "actualJodi": "39",
+      "actualClosePanel": "135",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI",
+      "predictedPanel": "168",
+      "alternates": [
+        "178",
+        "239",
+        "268"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "134",
+      "actualAnk": 8,
+      "actualJodi": "82",
+      "actualClosePanel": "156",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI",
+      "predictedPanel": "268",
+      "alternates": [
+        "367",
+        "389",
+        "269"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "147",
+      "actualAnk": 2,
+      "actualJodi": "22",
+      "actualClosePanel": "589",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI",
+      "predictedPanel": "246",
+      "alternates": [
+        "345",
+        "467",
+        "158"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "114",
+      "actualAnk": 6,
+      "actualJodi": "63",
+      "actualClosePanel": "355",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI",
+      "predictedPanel": "136",
+      "alternates": [
+        "259",
+        "478",
+        "577"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "778",
+      "actualAnk": 2,
+      "actualJodi": "25",
+      "actualClosePanel": "889",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "11/10/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI",
+      "predictedPanel": "248",
+      "alternates": [
+        "347",
+        "679",
+        "338"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "029",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "246",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI",
+      "predictedPanel": "347",
+      "alternates": [
+        "248",
+        "679",
+        "338"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "145",
+      "actualAnk": 0,
+      "actualJodi": "04",
+      "actualClosePanel": "356",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI",
+      "predictedPanel": "178",
+      "alternates": [
+        "378",
+        "349",
+        "357"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "024",
+      "actualAnk": 6,
+      "actualJodi": "61",
+      "actualClosePanel": "128",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI",
+      "predictedPanel": "178",
+      "alternates": [
+        "378",
+        "349",
+        "169"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "169",
+      "actualAnk": 6,
+      "actualJodi": "65",
+      "actualClosePanel": "456",
+      "hitPanel": false,
+      "hitAlternate": true
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI",
+      "predictedPanel": "158",
+      "alternates": [
+        "367",
+        "268",
+        "457"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "047",
+      "actualAnk": 1,
+      "actualJodi": "16",
+      "actualClosePanel": "268",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI",
+      "predictedPanel": "158",
+      "alternates": [
+        "268",
+        "367",
+        "457"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "036",
+      "actualAnk": 9,
+      "actualJodi": "95",
+      "actualClosePanel": "267",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI",
+      "predictedPanel": "158",
+      "alternates": [
+        "268",
+        "367",
+        "457"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "009",
+      "actualAnk": 9,
+      "actualJodi": "97",
+      "actualClosePanel": "458",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "18/10/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI",
+      "predictedPanel": "158",
+      "alternates": [
+        "268",
+        "367",
+        "457"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "357",
+      "actualAnk": 5,
+      "actualJodi": "54",
+      "actualClosePanel": "167",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI",
+      "predictedPanel": "569",
+      "alternates": [
+        "147",
+        "145",
+        "124"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "378",
+      "actualAnk": 8,
+      "actualJodi": "85",
+      "actualClosePanel": "267",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI",
+      "predictedPanel": "148",
+      "alternates": [
+        "369",
+        "467",
+        "349"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "238",
+      "actualAnk": 3,
+      "actualJodi": "39",
+      "actualClosePanel": "333",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI",
+      "predictedPanel": "289",
+      "alternates": [
+        "469",
+        "789",
+        "128"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "125",
+      "actualAnk": 8,
+      "actualJodi": "89",
+      "actualClosePanel": "478",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI",
+      "predictedPanel": "338",
+      "alternates": [
+        "259",
+        "349",
+        "448"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "678",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "138",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI",
+      "predictedPanel": "135",
+      "alternates": [
+        "137",
+        "168",
+        "579"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "037",
+      "actualAnk": 0,
+      "actualJodi": "06",
+      "actualClosePanel": "899",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI",
+      "predictedPanel": "135",
+      "alternates": [
+        "137",
+        "168",
+        "579"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "029",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "345",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "TIME BAZAR",
+      "predictedPanel": "137",
+      "alternates": [
+        "269",
+        "124",
+        "288"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "178",
+      "actualAnk": 6,
+      "actualJodi": "62",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "TIME BAZAR",
+      "predictedPanel": "146",
+      "alternates": [
+        "148",
+        "679",
+        "568"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "589",
+      "actualAnk": 2,
+      "actualJodi": "29",
+      "actualClosePanel": "478",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "TIME BAZAR",
+      "predictedPanel": "137",
+      "alternates": [
+        "356",
+        "399",
+        "146"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "566",
+      "actualAnk": 7,
+      "actualJodi": "74",
+      "actualClosePanel": "257",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "TIME BAZAR",
+      "predictedPanel": "389",
+      "alternates": [
+        "236",
+        "678",
+        "279"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "156",
+      "actualAnk": 2,
+      "actualJodi": "26",
+      "actualClosePanel": "358",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "TIME BAZAR",
+      "predictedPanel": "279",
+      "alternates": [
+        "146",
+        "124",
+        "268"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "025",
+      "actualAnk": 7,
+      "actualJodi": "76",
+      "actualClosePanel": "169",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "TIME BAZAR",
+      "predictedPanel": "279",
+      "alternates": [
+        "146",
+        "124",
+        "268"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "256",
+      "actualAnk": 3,
+      "actualJodi": "30",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "TIME BAZAR",
+      "predictedPanel": "368",
+      "alternates": [
+        "236",
+        "129",
+        "489"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "699",
+      "actualAnk": 4,
+      "actualJodi": "48",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "TIME BAZAR",
+      "predictedPanel": "567",
+      "alternates": [
+        "478",
+        "568",
+        "158"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "059",
+      "actualAnk": 4,
+      "actualJodi": "49",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "TIME BAZAR",
+      "predictedPanel": "567",
+      "alternates": [
+        "478",
+        "158",
+        "568"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "036",
+      "actualAnk": 9,
+      "actualJodi": "99",
+      "actualClosePanel": "478",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "TIME BAZAR",
+      "predictedPanel": "567",
+      "alternates": [
+        "158",
+        "478",
+        "568"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "479",
+      "actualAnk": 0,
+      "actualJodi": "02",
+      "actualClosePanel": "138",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "TIME BAZAR",
+      "predictedPanel": "189",
+      "alternates": [
+        "678",
+        "139",
+        "245"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "336",
+      "actualAnk": 2,
+      "actualJodi": "22",
+      "actualClosePanel": "138",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "TIME BAZAR",
+      "predictedPanel": "134",
+      "alternates": [
+        "378",
+        "467",
+        "279"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "788",
+      "actualAnk": 3,
+      "actualJodi": "34",
+      "actualClosePanel": "158",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "TIME BAZAR",
+      "predictedPanel": "347",
+      "alternates": [
+        "446",
+        "445",
+        "138"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "067",
+      "actualAnk": 3,
+      "actualJodi": "33",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "TIME BAZAR",
+      "predictedPanel": "347",
+      "alternates": [
+        "445",
+        "446",
+        "138"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "179",
+      "actualAnk": 7,
+      "actualJodi": "71",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "TIME BAZAR",
+      "predictedPanel": "689",
+      "alternates": [
+        "368",
+        "449",
+        "458"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "177",
+      "actualAnk": 5,
+      "actualJodi": "57",
+      "actualClosePanel": "179",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "TIME BAZAR",
+      "predictedPanel": "146",
+      "alternates": [
+        "334",
+        "556",
+        "124"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "299",
+      "actualAnk": 0,
+      "actualJodi": "03",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "TIME BAZAR",
+      "predictedPanel": "678",
+      "alternates": [
+        "579",
+        "189",
+        "145"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "335",
+      "actualAnk": 1,
+      "actualJodi": "19",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "TIME BAZAR",
+      "predictedPanel": "299",
+      "alternates": [
+        "388",
+        "348",
+        "227"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "246",
+      "actualAnk": 2,
+      "actualJodi": "24",
+      "actualClosePanel": "167",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "TIME BAZAR",
+      "predictedPanel": "136",
+      "alternates": [
+        "189",
+        "489",
+        "279"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "136",
+      "actualAnk": 0,
+      "actualJodi": "01",
+      "actualClosePanel": "399",
+      "hitPanel": true,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "TIME BAZAR",
+      "predictedPanel": "239",
+      "alternates": [
+        "135",
+        "128",
+        "347"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "377",
+      "actualAnk": 7,
+      "actualJodi": "78",
+      "actualClosePanel": "567",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "TIME BAZAR",
+      "predictedPanel": "147",
+      "alternates": [
+        "347",
+        "459",
+        "457"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "126",
+      "actualAnk": 9,
+      "actualJodi": "95",
+      "actualClosePanel": "159",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "TIME BAZAR",
+      "predictedPanel": "268",
+      "alternates": [
+        "149",
+        "259",
+        "455"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "233",
+      "actualAnk": 8,
+      "actualJodi": "89",
+      "actualClosePanel": "379",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "TIME BAZAR",
+      "predictedPanel": "348",
+      "alternates": [
+        "347",
+        "459",
+        "124"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "016",
+      "actualAnk": 7,
+      "actualJodi": "78",
+      "actualClosePanel": "567",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "TIME BAZAR",
+      "predictedPanel": "348",
+      "alternates": [
+        "347",
+        "124",
+        "459"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "139",
+      "actualAnk": 3,
+      "actualJodi": "36",
+      "actualClosePanel": "349",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "TIME BAZAR",
+      "predictedPanel": "579",
+      "alternates": [
+        "489",
+        "139",
+        "679"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "337",
+      "actualAnk": 3,
+      "actualJodi": "30",
+      "actualClosePanel": "299",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "TIME BAZAR",
+      "predictedPanel": "239",
+      "alternates": [
+        "789",
+        "599",
+        "126"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "055",
+      "actualAnk": 0,
+      "actualJodi": "07",
+      "actualClosePanel": "188",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "169",
+      "alternates": [
+        "689",
+        "124",
+        "149"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "556",
+      "actualAnk": 6,
+      "actualJodi": "62",
+      "actualClosePanel": "679",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "137",
+      "alternates": [
+        "245",
+        "579",
+        "589"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "56",
+      "actualClosePanel": "169",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "489",
+      "alternates": [
+        "147",
+        "146",
+        "138"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "178",
+      "actualAnk": 6,
+      "actualJodi": "69",
+      "actualClosePanel": "289",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "27/09/2026",
+      "dow": "Sun",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "579",
+      "alternates": [
+        "236",
+        "126",
+        "135"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "567",
+      "actualAnk": 8,
+      "actualJodi": "80",
+      "actualClosePanel": "145",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "678",
+      "alternates": [
+        "137",
+        "236",
+        "579"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "336",
+      "actualAnk": 2,
+      "actualJodi": "24",
+      "actualClosePanel": "167",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "115",
+      "alternates": [
+        "678",
+        "134",
+        "155"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "227",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "345",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "159",
+      "alternates": [
+        "456",
+        "145",
+        "259"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "459",
+      "actualAnk": 8,
+      "actualJodi": "84",
+      "actualClosePanel": "112",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "678",
+      "alternates": [
+        "155",
+        "588",
+        "157"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "366",
+      "actualAnk": 5,
+      "actualJodi": "59",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "159",
+      "alternates": [
+        "778",
+        "168",
+        "466"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "359",
+      "actualAnk": 7,
+      "actualJodi": "77",
+      "actualClosePanel": "124",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "268",
+      "alternates": [
+        "346",
+        "122",
+        "145"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "456",
+      "actualAnk": 5,
+      "actualJodi": "51",
+      "actualClosePanel": "155",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "04/10/2026",
+      "dow": "Sun",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "489",
+      "alternates": [
+        "149",
+        "147",
+        "129"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "448",
+      "actualAnk": 6,
+      "actualJodi": "66",
+      "actualClosePanel": "123",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "256",
+      "alternates": [
+        "159",
+        "668",
+        "137"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "467",
+      "actualAnk": 7,
+      "actualJodi": "72",
+      "actualClosePanel": "228",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "128",
+      "alternates": [
+        "579",
+        "148",
+        "366"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "126",
+      "actualAnk": 9,
+      "actualJodi": "94",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "129",
+      "alternates": [
+        "456",
+        "124",
+        "269"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "018",
+      "actualAnk": 9,
+      "actualJodi": "92",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "129",
+      "alternates": [
+        "124",
+        "147",
+        "456"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "047",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "288",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "129",
+      "alternates": [
+        "456",
+        "124",
+        "269"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "025",
+      "actualAnk": 7,
+      "actualJodi": "79",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "129",
+      "alternates": [
+        "456",
+        "124",
+        "269"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "356",
+      "actualAnk": 4,
+      "actualJodi": "40",
+      "actualClosePanel": "127",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "11/10/2026",
+      "dow": "Sun",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "155",
+      "alternates": [
+        "137",
+        "679",
+        "124"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "033",
+      "actualAnk": 6,
+      "actualJodi": "66",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "155",
+      "alternates": [
+        "137",
+        "679",
+        "336"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "239",
+      "actualAnk": 4,
+      "actualJodi": "46",
+      "actualClosePanel": "259",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "678",
+      "alternates": [
+        "137",
+        "227",
+        "569"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "226",
+      "actualAnk": 0,
+      "actualJodi": "04",
+      "actualClosePanel": "149",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "579",
+      "alternates": [
+        "124",
+        "678",
+        "236"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "556",
+      "actualAnk": 6,
+      "actualJodi": "60",
+      "actualClosePanel": "145",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "245",
+      "alternates": [
+        "579",
+        "137",
+        "589"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "257",
+      "actualAnk": 4,
+      "actualJodi": "44",
+      "actualClosePanel": "158",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "147",
+      "alternates": [
+        "124",
+        "137",
+        "499"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "044",
+      "actualAnk": 8,
+      "actualJodi": "87",
+      "actualClosePanel": "467",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "147",
+      "alternates": [
+        "124",
+        "137",
+        "499"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "119",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "18/10/2026",
+      "dow": "Sun",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "116",
+      "alternates": [
+        "579",
+        "236",
+        "123"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "677",
+      "actualAnk": 0,
+      "actualJodi": "00",
+      "actualClosePanel": "145",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "245",
+      "alternates": [
+        "148",
+        "259",
+        "127"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "134",
+      "actualAnk": 8,
+      "actualJodi": "89",
+      "actualClosePanel": "135",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "246",
+      "alternates": [
+        "128",
+        "137",
+        "245"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "017",
+      "actualAnk": 8,
+      "actualJodi": "88",
+      "actualClosePanel": "279",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "246",
+      "alternates": [
+        "245",
+        "137",
+        "128"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "248",
+      "actualAnk": 4,
+      "actualJodi": "43",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "147",
+      "alternates": [
+        "128",
+        "129",
+        "246"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "013",
+      "actualAnk": 4,
+      "actualJodi": "41",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "128",
+      "alternates": [
+        "129",
+        "679",
+        "147"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "148",
+      "actualAnk": 3,
+      "actualJodi": "33",
+      "actualClosePanel": "256",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/10/2026",
+      "dow": "Sat",
+      "market": "MUMBAI MORNING",
+      "predictedPanel": "237",
+      "alternates": [
+        "223",
+        "228",
+        "579"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "468",
+      "actualAnk": 8,
+      "actualJodi": "89",
+      "actualClosePanel": "199",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "MILAN DAY",
+      "predictedPanel": "278",
+      "alternates": [
+        "248",
+        "167",
+        "266"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "668",
+      "actualAnk": 0,
+      "actualJodi": "01",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "MILAN DAY",
+      "predictedPanel": "128",
+      "alternates": [
+        "236",
+        "136",
+        "248"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "047",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "369",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "MILAN DAY",
+      "predictedPanel": "128",
+      "alternates": [
+        "236",
+        "136",
+        "248"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "379",
+      "actualAnk": 9,
+      "actualJodi": "94",
+      "actualClosePanel": "789",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "MILAN DAY",
+      "predictedPanel": "366",
+      "alternates": [
+        "127",
+        "168",
+        "338"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "056",
+      "actualAnk": 1,
+      "actualJodi": "11",
+      "actualClosePanel": "489",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "MILAN DAY",
+      "predictedPanel": "127",
+      "alternates": [
+        "366",
+        "168",
+        "338"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "444",
+      "actualAnk": 2,
+      "actualJodi": "22",
+      "actualClosePanel": "156",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "MILAN DAY",
+      "predictedPanel": "389",
+      "alternates": [
+        "237",
+        "228",
+        "778"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "789",
+      "actualAnk": 4,
+      "actualJodi": "45",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "MILAN DAY",
+      "predictedPanel": "467",
+      "alternates": [
+        "267",
+        "279",
+        "239"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "113",
+      "actualAnk": 5,
+      "actualJodi": "52",
+      "actualClosePanel": "129",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "MILAN DAY",
+      "predictedPanel": "137",
+      "alternates": [
+        "159",
+        "144",
+        "129"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "234",
+      "actualAnk": 9,
+      "actualJodi": "92",
+      "actualClosePanel": "688",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "MILAN DAY",
+      "predictedPanel": "578",
+      "alternates": [
+        "345",
+        "239",
+        "789"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "036",
+      "actualAnk": 9,
+      "actualJodi": "90",
+      "actualClosePanel": "668",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "MILAN DAY",
+      "predictedPanel": "578",
+      "alternates": [
+        "345",
+        "167",
+        "789"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "257",
+      "actualAnk": 4,
+      "actualJodi": "49",
+      "actualClosePanel": "117",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "MILAN DAY",
+      "predictedPanel": "345",
+      "alternates": [
+        "589",
+        "789",
+        "115"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "468",
+      "actualAnk": 8,
+      "actualJodi": "89",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "MILAN DAY",
+      "predictedPanel": "278",
+      "alternates": [
+        "248",
+        "167",
+        "266"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "458",
+      "actualAnk": 7,
+      "actualJodi": "75",
+      "actualClosePanel": "889",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "MILAN DAY",
+      "predictedPanel": "129",
+      "alternates": [
+        "246",
+        "458",
+        "156"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "011",
+      "actualAnk": 2,
+      "actualJodi": "29",
+      "actualClosePanel": "469",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "MILAN DAY",
+      "predictedPanel": "129",
+      "alternates": [
+        "246",
+        "458",
+        "156"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "069",
+      "actualAnk": 5,
+      "actualJodi": "52",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "MILAN DAY",
+      "predictedPanel": "129",
+      "alternates": [
+        "246",
+        "458",
+        "156"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "228",
+      "actualAnk": 2,
+      "actualJodi": "28",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "MILAN DAY",
+      "predictedPanel": "246",
+      "alternates": [
+        "125",
+        "228",
+        "348"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "117",
+      "actualAnk": 9,
+      "actualJodi": "93",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "MILAN DAY",
+      "predictedPanel": "347",
+      "alternates": [
+        "167",
+        "158",
+        "266"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "027",
+      "actualAnk": 9,
+      "actualJodi": "93",
+      "actualClosePanel": "238",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "MILAN DAY",
+      "predictedPanel": "347",
+      "alternates": [
+        "167",
+        "266",
+        "158"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "278",
+      "actualAnk": 7,
+      "actualJodi": "73",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "MILAN DAY",
+      "predictedPanel": "125",
+      "alternates": [
+        "269",
+        "138",
+        "567"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "057",
+      "actualAnk": 2,
+      "actualJodi": "28",
+      "actualClosePanel": "288",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "MILAN DAY",
+      "predictedPanel": "138",
+      "alternates": [
+        "125",
+        "567",
+        "269"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "047",
+      "actualAnk": 1,
+      "actualJodi": "15",
+      "actualClosePanel": "447",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "MILAN DAY",
+      "predictedPanel": "138",
+      "alternates": [
+        "269",
+        "567",
+        "125"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "579",
+      "actualAnk": 1,
+      "actualJodi": "11",
+      "actualClosePanel": "146",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "MILAN DAY",
+      "predictedPanel": "125",
+      "alternates": [
+        "347",
+        "289",
+        "478"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "227",
+      "actualAnk": 1,
+      "actualJodi": "17",
+      "actualClosePanel": "188",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "MILAN DAY",
+      "predictedPanel": "338",
+      "alternates": [
+        "156",
+        "667",
+        "336"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "477",
+      "actualAnk": 8,
+      "actualJodi": "86",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "MILAN DAY",
+      "predictedPanel": "133",
+      "alternates": [
+        "778",
+        "567",
+        "178"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "669",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "MILAN DAY",
+      "predictedPanel": "269",
+      "alternates": [
+        "135",
+        "188",
+        "288"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "457",
+      "actualAnk": 6,
+      "actualJodi": "68",
+      "actualClosePanel": "224",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "MILAN DAY",
+      "predictedPanel": "347",
+      "alternates": [
+        "235",
+        "334",
+        "129"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "145",
+      "actualAnk": 0,
+      "actualJodi": "09",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "KALYAN",
+      "predictedPanel": "469",
+      "alternates": [
+        "126",
+        "178",
+        "399"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "235",
+      "actualAnk": 0,
+      "actualJodi": "05",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "KALYAN",
+      "predictedPanel": "239",
+      "alternates": [
+        "248",
+        "446",
+        "144"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "156",
+      "actualAnk": 2,
+      "actualJodi": "27",
+      "actualClosePanel": "133",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "KALYAN",
+      "predictedPanel": "147",
+      "alternates": [
+        "246",
+        "468",
+        "148"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "029",
+      "actualAnk": 1,
+      "actualJodi": "16",
+      "actualClosePanel": "114",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "KALYAN",
+      "predictedPanel": "147",
+      "alternates": [
+        "246",
+        "279",
+        "228"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "056",
+      "actualAnk": 1,
+      "actualJodi": "17",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "KALYAN",
+      "predictedPanel": "147",
+      "alternates": [
+        "246",
+        "237",
+        "345"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "147",
+      "actualAnk": 2,
+      "actualJodi": "22",
+      "actualClosePanel": "679",
+      "hitPanel": true,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "KALYAN",
+      "predictedPanel": "138",
+      "alternates": [
+        "799",
+        "589",
+        "228"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "477",
+      "actualAnk": 8,
+      "actualJodi": "88",
+      "actualClosePanel": "369",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "KALYAN",
+      "predictedPanel": "267",
+      "alternates": [
+        "477",
+        "379",
+        "679"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "399",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "567",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "KALYAN",
+      "predictedPanel": "579",
+      "alternates": [
+        "144",
+        "577",
+        "228"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "378",
+      "actualAnk": 8,
+      "actualJodi": "84",
+      "actualClosePanel": "347",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "KALYAN",
+      "predictedPanel": "135",
+      "alternates": [
+        "234",
+        "134",
+        "137"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "234",
+      "actualAnk": 9,
+      "actualJodi": "98",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": true
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "KALYAN",
+      "predictedPanel": "456",
+      "alternates": [
+        "368",
+        "689",
+        "468"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "678",
+      "actualAnk": 1,
+      "actualJodi": "16",
+      "actualClosePanel": "457",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "KALYAN",
+      "predictedPanel": "125",
+      "alternates": [
+        "367",
+        "579",
+        "568"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "167",
+      "actualAnk": 4,
+      "actualJodi": "47",
+      "actualClosePanel": "115",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "KALYAN",
+      "predictedPanel": "158",
+      "alternates": [
+        "447",
+        "799",
+        "159"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "456",
+      "actualAnk": 5,
+      "actualJodi": "54",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "KALYAN",
+      "predictedPanel": "148",
+      "alternates": [
+        "799",
+        "168",
+        "679"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "258",
+      "actualAnk": 5,
+      "actualJodi": "56",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "KALYAN",
+      "predictedPanel": "478",
+      "alternates": [
+        "147",
+        "366",
+        "568"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "049",
+      "actualAnk": 3,
+      "actualJodi": "39",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "KALYAN",
+      "predictedPanel": "478",
+      "alternates": [
+        "147",
+        "366",
+        "357"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "359",
+      "actualAnk": 7,
+      "actualJodi": "78",
+      "actualClosePanel": "567",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "KALYAN",
+      "predictedPanel": "589",
+      "alternates": [
+        "478",
+        "289",
+        "349"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "55",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "KALYAN",
+      "predictedPanel": "379",
+      "alternates": [
+        "447",
+        "689",
+        "249"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "148",
+      "actualAnk": 3,
+      "actualJodi": "34",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "KALYAN",
+      "predictedPanel": "289",
+      "alternates": [
+        "137",
+        "123",
+        "159"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "234",
+      "actualAnk": 9,
+      "actualJodi": "91",
+      "actualClosePanel": "335",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "KALYAN",
+      "predictedPanel": "368",
+      "alternates": [
+        "678",
+        "689",
+        "189"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "039",
+      "actualAnk": 2,
+      "actualJodi": "26",
+      "actualClosePanel": "466",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "KALYAN",
+      "predictedPanel": "368",
+      "alternates": [
+        "678",
+        "689",
+        "239"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "227",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "468",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "KALYAN",
+      "predictedPanel": "779",
+      "alternates": [
+        "236",
+        "229",
+        "146"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "025",
+      "actualAnk": 7,
+      "actualJodi": "77",
+      "actualClosePanel": "359",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "KALYAN",
+      "predictedPanel": "229",
+      "alternates": [
+        "779",
+        "236",
+        "146"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "58",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "KALYAN",
+      "predictedPanel": "689",
+      "alternates": [
+        "379",
+        "447",
+        "148"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "399",
+      "actualAnk": 1,
+      "actualJodi": "16",
+      "actualClosePanel": "277",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "KALYAN",
+      "predictedPanel": "144",
+      "alternates": [
+        "579",
+        "577",
+        "378"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "135",
+      "actualAnk": 9,
+      "actualJodi": "95",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "KALYAN",
+      "predictedPanel": "179",
+      "alternates": [
+        "256",
+        "468",
+        "136"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "245",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "129",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "KALYAN",
+      "predictedPanel": "139",
+      "alternates": [
+        "278",
+        "234",
+        "129"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "359",
+      "actualAnk": 7,
+      "actualJodi": "73",
+      "actualClosePanel": "247",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "127",
+      "alternates": [
+        "344",
+        "125",
+        "779"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "577",
+      "actualAnk": 9,
+      "actualJodi": "93",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "568",
+      "alternates": [
+        "356",
+        "559",
+        "119"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "235",
+      "actualAnk": 0,
+      "actualJodi": "08",
+      "actualClosePanel": "369",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "668",
+      "alternates": [
+        "136",
+        "189",
+        "299"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "447",
+      "actualAnk": 5,
+      "actualJodi": "59",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "27/09/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "469",
+      "alternates": [
+        "357",
+        "156",
+        "149"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "567",
+      "actualAnk": 8,
+      "actualJodi": "86",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "235",
+      "alternates": [
+        "578",
+        "127",
+        "288"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "137",
+      "actualAnk": 1,
+      "actualJodi": "11",
+      "actualClosePanel": "146",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "169",
+      "alternates": [
+        "145",
+        "677",
+        "779"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "123",
+      "actualAnk": 6,
+      "actualJodi": "64",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "268",
+      "alternates": [
+        "139",
+        "669",
+        "245"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "136",
+      "actualAnk": 0,
+      "actualJodi": "06",
+      "actualClosePanel": "367",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "124",
+      "alternates": [
+        "569",
+        "145",
+        "679"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "357",
+      "actualAnk": 5,
+      "actualJodi": "55",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "345",
+      "alternates": [
+        "679",
+        "137",
+        "236"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "167",
+      "actualAnk": 4,
+      "actualJodi": "42",
+      "actualClosePanel": "246",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "245",
+      "alternates": [
+        "789",
+        "578",
+        "266"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "578",
+      "actualAnk": 0,
+      "actualJodi": "02",
+      "actualClosePanel": "246",
+      "hitPanel": false,
+      "hitAlternate": true
+    },
+    {
+      "date": "04/10/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "358",
+      "alternates": [
+        "127",
+        "248",
+        "269"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "257",
+      "actualAnk": 4,
+      "actualJodi": "42",
+      "actualClosePanel": "237",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "127",
+      "alternates": [
+        "266",
+        "126",
+        "344"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "889",
+      "actualAnk": 5,
+      "actualJodi": "59",
+      "actualClosePanel": "577",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "146",
+      "alternates": [
+        "667",
+        "379",
+        "366"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "028",
+      "actualAnk": 0,
+      "actualJodi": "06",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "366",
+      "alternates": [
+        "234",
+        "667",
+        "146"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "029",
+      "actualAnk": 1,
+      "actualJodi": "17",
+      "actualClosePanel": "188",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "667",
+      "alternates": [
+        "379",
+        "366",
+        "234"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "339",
+      "actualAnk": 5,
+      "actualJodi": "55",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "568",
+      "alternates": [
+        "128",
+        "236",
+        "336"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "55",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "679",
+      "alternates": [
+        "147",
+        "223",
+        "489"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "245",
+      "actualAnk": 1,
+      "actualJodi": "12",
+      "actualClosePanel": "129",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "11/10/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "137",
+      "alternates": [
+        "238",
+        "235",
+        "367"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "017",
+      "actualAnk": 8,
+      "actualJodi": "86",
+      "actualClosePanel": "169",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "137",
+      "alternates": [
+        "235",
+        "367",
+        "226"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "188",
+      "actualAnk": 7,
+      "actualJodi": "79",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "279",
+      "alternates": [
+        "389",
+        "337",
+        "139"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "579",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "288",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "128",
+      "alternates": [
+        "378",
+        "488",
+        "127"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "056",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "468",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "128",
+      "alternates": [
+        "378",
+        "127",
+        "488"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "269",
+      "actualAnk": 7,
+      "actualJodi": "77",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "578",
+      "alternates": [
+        "569",
+        "379",
+        "479"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "456",
+      "actualAnk": 5,
+      "actualJodi": "53",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "237",
+      "alternates": [
+        "278",
+        "377",
+        "289"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "034",
+      "actualAnk": 7,
+      "actualJodi": "79",
+      "actualClosePanel": "289",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "18/10/2026",
+      "dow": "Sun",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "237",
+      "alternates": [
+        "278",
+        "289",
+        "377"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "256",
+      "actualAnk": 3,
+      "actualJodi": "30",
+      "actualClosePanel": "136",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "137",
+      "alternates": [
+        "788",
+        "155",
+        "599"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "236",
+      "actualAnk": 1,
+      "actualJodi": "10",
+      "actualClosePanel": "127",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "668",
+      "alternates": [
+        "148",
+        "789",
+        "334"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "699",
+      "actualAnk": 4,
+      "actualJodi": "42",
+      "actualClosePanel": "147",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "126",
+      "alternates": [
+        "345",
+        "446",
+        "146"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "229",
+      "actualAnk": 3,
+      "actualJodi": "33",
+      "actualClosePanel": "256",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "236",
+      "alternates": [
+        "256",
+        "367",
+        "889"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "567",
+      "actualAnk": 8,
+      "actualJodi": "83",
+      "actualClosePanel": "346",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "578",
+      "alternates": [
+        "235",
+        "169",
+        "137"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "125",
+      "actualAnk": 8,
+      "actualJodi": "80",
+      "actualClosePanel": "479",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/10/2026",
+      "dow": "Sat",
+      "market": "SRIDEVI NIGHT",
+      "predictedPanel": "145",
+      "alternates": [
+        "157",
+        "446",
+        "367"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "177",
+      "actualAnk": 5,
+      "actualJodi": "57",
+      "actualClosePanel": "467",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "125",
+      "alternates": [
+        "688",
+        "159",
+        "133"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "028",
+      "actualAnk": 0,
+      "actualJodi": "04",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "125",
+      "alternates": [
+        "688",
+        "159",
+        "133"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "124",
+      "actualAnk": 7,
+      "actualJodi": "75",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "26/09/2026",
+      "dow": "Sat",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "367",
+      "alternates": [
+        "458",
+        "567",
+        "299"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "125",
+      "actualAnk": 8,
+      "actualJodi": "85",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "246",
+      "alternates": [
+        "148",
+        "258",
+        "357"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "228",
+      "actualAnk": 2,
+      "actualJodi": "22",
+      "actualClosePanel": "138",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "278",
+      "alternates": [
+        "167",
+        "179",
+        "269"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "899",
+      "actualAnk": 6,
+      "actualJodi": "60",
+      "actualClosePanel": "235",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "679",
+      "alternates": [
+        "128",
+        "178",
+        "667"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "246",
+      "actualAnk": 2,
+      "actualJodi": "21",
+      "actualClosePanel": "579",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "225",
+      "alternates": [
+        "367",
+        "148",
+        "567"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "479",
+      "actualAnk": 0,
+      "actualJodi": "08",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "679",
+      "alternates": [
+        "135",
+        "129",
+        "588"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "57",
+      "actualClosePanel": "566",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "03/10/2026",
+      "dow": "Sat",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "345",
+      "alternates": [
+        "468",
+        "446",
+        "267"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "039",
+      "actualAnk": 2,
+      "actualJodi": "24",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "468",
+      "alternates": [
+        "345",
+        "446",
+        "267"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "127",
+      "actualAnk": 0,
+      "actualJodi": "08",
+      "actualClosePanel": "288",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "479",
+      "alternates": [
+        "569",
+        "135",
+        "588"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "129",
+      "actualAnk": 2,
+      "actualJodi": "25",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "467",
+      "alternates": [
+        "368",
+        "128",
+        "137"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "049",
+      "actualAnk": 3,
+      "actualJodi": "37",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "467",
+      "alternates": [
+        "678",
+        "137",
+        "128"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "347",
+      "actualAnk": 4,
+      "actualJodi": "41",
+      "actualClosePanel": "399",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "125",
+      "alternates": [
+        "135",
+        "112",
+        "179"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "058",
+      "actualAnk": 3,
+      "actualJodi": "34",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "10/10/2026",
+      "dow": "Sat",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "125",
+      "alternates": [
+        "135",
+        "179",
+        "112"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "447",
+      "actualAnk": 5,
+      "actualJodi": "53",
+      "actualClosePanel": "689",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "225",
+      "alternates": [
+        "336",
+        "136",
+        "118"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "57",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "468",
+      "alternates": [
+        "345",
+        "127",
+        "267"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "017",
+      "actualAnk": 8,
+      "actualJodi": "89",
+      "actualClosePanel": "379",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "468",
+      "alternates": [
+        "127",
+        "267",
+        "345"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "238",
+      "actualAnk": 3,
+      "actualJodi": "30",
+      "actualClosePanel": "145",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "358",
+      "alternates": [
+        "479",
+        "299",
+        "157"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "247",
+      "actualAnk": 3,
+      "actualJodi": "37",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "156",
+      "alternates": [
+        "223",
+        "337",
+        "677"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "235",
+      "actualAnk": 0,
+      "actualJodi": "03",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "17/10/2026",
+      "dow": "Sat",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "146",
+      "alternates": [
+        "678",
+        "399",
+        "489"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "269",
+      "actualAnk": 7,
+      "actualJodi": "79",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "467",
+      "alternates": [
+        "179",
+        "468",
+        "125"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "789",
+      "actualAnk": 4,
+      "actualJodi": "40",
+      "actualClosePanel": "668",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "239",
+      "alternates": [
+        "289",
+        "378",
+        "589"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "078",
+      "actualAnk": 5,
+      "actualJodi": "56",
+      "actualClosePanel": "349",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "239",
+      "alternates": [
+        "289",
+        "378",
+        "459"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "347",
+      "actualAnk": 4,
+      "actualJodi": "48",
+      "actualClosePanel": "378",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "135",
+      "alternates": [
+        "125",
+        "112",
+        "146"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "057",
+      "actualAnk": 2,
+      "actualJodi": "23",
+      "actualClosePanel": "689",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "MILAN NIGHT",
+      "predictedPanel": "125",
+      "alternates": [
+        "135",
+        "112",
+        "179"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "035",
+      "actualAnk": 8,
+      "actualJodi": "88",
+      "actualClosePanel": "567",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "569",
+      "alternates": [
+        "245",
+        "145",
+        "456"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "166",
+      "actualAnk": 3,
+      "actualJodi": "30",
+      "actualClosePanel": "479",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "588",
+      "alternates": [
+        "689",
+        "346",
+        "779"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "015",
+      "actualAnk": 6,
+      "actualJodi": "60",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "588",
+      "alternates": [
+        "346",
+        "689",
+        "779"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "669",
+      "actualAnk": 1,
+      "actualJodi": "19",
+      "actualClosePanel": "135",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "357",
+      "alternates": [
+        "226",
+        "123",
+        "279"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "137",
+      "actualAnk": 1,
+      "actualJodi": "18",
+      "actualClosePanel": "279",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "479",
+      "alternates": [
+        "168",
+        "267",
+        "357"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "026",
+      "actualAnk": 8,
+      "actualJodi": "84",
+      "actualClosePanel": "257",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "479",
+      "alternates": [
+        "168",
+        "267",
+        "357"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "066",
+      "actualAnk": 2,
+      "actualJodi": "29",
+      "actualClosePanel": "126",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "479",
+      "alternates": [
+        "168",
+        "267",
+        "357"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "369",
+      "actualAnk": 8,
+      "actualJodi": "84",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "247",
+      "alternates": [
+        "566",
+        "115",
+        "347"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "014",
+      "actualAnk": 5,
+      "actualJodi": "57",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "247",
+      "alternates": [
+        "115",
+        "566",
+        "347"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "459",
+      "actualAnk": 8,
+      "actualJodi": "85",
+      "actualClosePanel": "168",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "456",
+      "alternates": [
+        "179",
+        "124",
+        "567"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "013",
+      "actualAnk": 4,
+      "actualJodi": "48",
+      "actualClosePanel": "567",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "456",
+      "alternates": [
+        "124",
+        "179",
+        "677"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "469",
+      "actualAnk": 9,
+      "actualJodi": "99",
+      "actualClosePanel": "126",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "268",
+      "alternates": [
+        "346",
+        "147",
+        "246"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "558",
+      "actualAnk": 8,
+      "actualJodi": "84",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "138",
+      "alternates": [
+        "224",
+        "679",
+        "237"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "016",
+      "actualAnk": 7,
+      "actualJodi": "79",
+      "actualClosePanel": "568",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "138",
+      "alternates": [
+        "679",
+        "224",
+        "237"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "029",
+      "actualAnk": 1,
+      "actualJodi": "11",
+      "actualClosePanel": "669",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "138",
+      "alternates": [
+        "679",
+        "237",
+        "224"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "122",
+      "actualAnk": 5,
+      "actualJodi": "58",
+      "actualClosePanel": "189",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "459",
+      "alternates": [
+        "245",
+        "119",
+        "489"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "013",
+      "actualAnk": 4,
+      "actualJodi": "46",
+      "actualClosePanel": "123",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "459",
+      "alternates": [
+        "245",
+        "136",
+        "119"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "257",
+      "actualAnk": 4,
+      "actualJodi": "42",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "134",
+      "alternates": [
+        "578",
+        "778",
+        "237"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "069",
+      "actualAnk": 5,
+      "actualJodi": "55",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "134",
+      "alternates": [
+        "578",
+        "778",
+        "237"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "346",
+      "actualAnk": 3,
+      "actualJodi": "31",
+      "actualClosePanel": "137",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "477",
+      "alternates": [
+        "356",
+        "478",
+        "128"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "168",
+      "actualAnk": 5,
+      "actualJodi": "50",
+      "actualClosePanel": "677",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "146",
+      "alternates": [
+        "145",
+        "149",
+        "234"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "056",
+      "actualAnk": 1,
+      "actualJodi": "16",
+      "actualClosePanel": "169",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "RAJDHANI NIGHT",
+      "predictedPanel": "146",
+      "alternates": [
+        "145",
+        "149",
+        "234"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "369",
+      "actualAnk": 8,
+      "actualJodi": "81",
+      "actualClosePanel": "245",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "24/09/2026",
+      "dow": "Thu",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "158",
+      "alternates": [
+        "137",
+        "339",
+        "266"
+      ],
+      "predictedAnk": 4,
+      "actualPanel": "156",
+      "actualAnk": 2,
+      "actualJodi": "20",
+      "actualClosePanel": "127",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "25/09/2026",
+      "dow": "Fri",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "479",
+      "alternates": [
+        "245",
+        "169",
+        "689"
+      ],
+      "predictedAnk": 0,
+      "actualPanel": "057",
+      "actualAnk": 2,
+      "actualJodi": "24",
+      "actualClosePanel": "158",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "28/09/2026",
+      "dow": "Mon",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "245",
+      "alternates": [
+        "479",
+        "169",
+        "368"
+      ],
+      "predictedAnk": 1,
+      "actualPanel": "167",
+      "actualAnk": 4,
+      "actualJodi": "41",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "29/09/2026",
+      "dow": "Tue",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "349",
+      "alternates": [
+        "279",
+        "269",
+        "246"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "049",
+      "actualAnk": 3,
+      "actualJodi": "32",
+      "actualClosePanel": "147",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "30/09/2026",
+      "dow": "Wed",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "349",
+      "alternates": [
+        "279",
+        "269",
+        "147"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "359",
+      "actualAnk": 7,
+      "actualJodi": "72",
+      "actualClosePanel": "589",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "01/10/2026",
+      "dow": "Thu",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "456",
+      "alternates": [
+        "134",
+        "145",
+        "135"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "189",
+      "actualAnk": 8,
+      "actualJodi": "88",
+      "actualClosePanel": "468",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "02/10/2026",
+      "dow": "Fri",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "268",
+      "alternates": [
+        "137",
+        "349",
+        "259"
+      ],
+      "predictedAnk": 6,
+      "actualPanel": "256",
+      "actualAnk": 3,
+      "actualJodi": "37",
+      "actualClosePanel": "278",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "05/10/2026",
+      "dow": "Mon",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "256",
+      "alternates": [
+        "122",
+        "369",
+        "247"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "258",
+      "actualAnk": 5,
+      "actualJodi": "53",
+      "actualClosePanel": "229",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "06/10/2026",
+      "dow": "Tue",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "238",
+      "alternates": [
+        "256",
+        "788",
+        "137"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "077",
+      "actualAnk": 4,
+      "actualJodi": "43",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "07/10/2026",
+      "dow": "Wed",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "256",
+      "alternates": [
+        "238",
+        "788",
+        "178"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "469",
+      "actualAnk": 9,
+      "actualJodi": "95",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "08/10/2026",
+      "dow": "Thu",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "129",
+      "alternates": [
+        "237",
+        "239",
+        "347"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "479",
+      "actualAnk": 0,
+      "actualJodi": "04",
+      "actualClosePanel": "239",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "09/10/2026",
+      "dow": "Fri",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "679",
+      "alternates": [
+        "237",
+        "349",
+        "225"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "368",
+      "actualAnk": 7,
+      "actualJodi": "76",
+      "actualClosePanel": "466",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "12/10/2026",
+      "dow": "Mon",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "889",
+      "alternates": [
+        "137",
+        "339",
+        "266"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "58",
+      "actualClosePanel": "477",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "13/10/2026",
+      "dow": "Tue",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "129",
+      "alternates": [
+        "679",
+        "788",
+        "688"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "239",
+      "actualAnk": 4,
+      "actualJodi": "40",
+      "actualClosePanel": "677",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "14/10/2026",
+      "dow": "Wed",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "368",
+      "alternates": [
+        "246",
+        "579",
+        "259"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "003",
+      "actualAnk": 3,
+      "actualJodi": "30",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "15/10/2026",
+      "dow": "Thu",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "368",
+      "alternates": [
+        "135",
+        "246",
+        "579"
+      ],
+      "predictedAnk": 7,
+      "actualPanel": "346",
+      "actualAnk": 3,
+      "actualJodi": "38",
+      "actualClosePanel": "369",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "16/10/2026",
+      "dow": "Fri",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "189",
+      "alternates": [
+        "369",
+        "267",
+        "238"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "159",
+      "actualAnk": 5,
+      "actualJodi": "52",
+      "actualClosePanel": "246",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "19/10/2026",
+      "dow": "Mon",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "679",
+      "alternates": [
+        "129",
+        "788",
+        "239"
+      ],
+      "predictedAnk": 2,
+      "actualPanel": "278",
+      "actualAnk": 7,
+      "actualJodi": "70",
+      "actualClosePanel": "145",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "20/10/2026",
+      "dow": "Tue",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "134",
+      "alternates": [
+        "457",
+        "114",
+        "268"
+      ],
+      "predictedAnk": 8,
+      "actualPanel": "179",
+      "actualAnk": 7,
+      "actualJodi": "75",
+      "actualClosePanel": "249",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "21/10/2026",
+      "dow": "Wed",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "258",
+      "alternates": [
+        "169",
+        "289",
+        "134"
+      ],
+      "predictedAnk": 5,
+      "actualPanel": "245",
+      "actualAnk": 1,
+      "actualJodi": "17",
+      "actualClosePanel": "467",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "22/10/2026",
+      "dow": "Thu",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "135",
+      "alternates": [
+        "137",
+        "778",
+        "489"
+      ],
+      "predictedAnk": 9,
+      "actualPanel": "168",
+      "actualAnk": 5,
+      "actualJodi": "53",
+      "actualClosePanel": "599",
+      "hitPanel": false,
+      "hitAlternate": false
+    },
+    {
+      "date": "23/10/2026",
+      "dow": "Fri",
+      "market": "MAIN BAZAR",
+      "predictedPanel": "599",
+      "alternates": [
+        "256",
+        "134",
+        "138"
+      ],
+      "predictedAnk": 3,
+      "actualPanel": "024",
+      "actualAnk": 6,
+      "actualJodi": "61",
+      "actualClosePanel": "---",
+      "hitPanel": false,
+      "hitAlternate": false
+    }
+  ]
+}

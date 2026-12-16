@@ -1,0 +1,1382 @@
+{
+  "SRIDEVI": {
+    "days": 3075,
+    "exO": 34,
+    "exC": 32,
+    "famH": 165,
+    "oaH": 662,
+    "caH": 563,
+    "jH": 62,
+    "cons": {
+      "wins": 64,
+      "losses": 3011,
+      "rate": "2.1",
+      "recent": "5.0",
+      "streak": -9,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 3075,
+      "wins": 64,
+      "net": -2435,
+      "ev": "-0.79",
+      "roi": "-79.2"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 15,
+        "total": 2911
+      },
+      "ANK": {
+        "hits": 19,
+        "total": 3075
+      },
+      "FAMILY": {
+        "hits": 9,
+        "total": 2329
+      },
+      "CHAIN2": {
+        "hits": 0,
+        "total": 134
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 0
+      },
+      "DOW": {
+        "hits": 13,
+        "total": 3075
+      },
+      "ROT": {
+        "hits": 16,
+        "total": 2974
+      },
+      "CUT": {
+        "hits": 4,
+        "total": 3075
+      },
+      "CP": {
+        "hits": 15,
+        "total": 3075
+      },
+      "JODI": {
+        "hits": 9,
+        "total": 3019
+      },
+      "RECENT": {
+        "hits": 8,
+        "total": 3075
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 0
+      },
+      "AFTER_HALF": {
+        "hits": 1,
+        "total": 45
+      },
+      "FREQ_PANEL": {
+        "hits": 23,
+        "total": 3075
+      },
+      "FREQ_ANK": {
+        "hits": 19,
+        "total": 3075
+      },
+      "FREQ_JODI": {
+        "hits": 11,
+        "total": 3075
+      },
+      "FREQ_FAM": {
+        "hits": 16,
+        "total": 3075
+      },
+      "POS_CHANGE": {
+        "hits": 0,
+        "total": 2
+      },
+      "BACKWARD": {
+        "hits": 9,
+        "total": 3075
+      },
+      "FORWARD_LOG": {
+        "hits": 15,
+        "total": 2911
+      },
+      "BERIJ": {
+        "hits": 11,
+        "total": 3075
+      },
+      "FARAK": {
+        "hits": 6,
+        "total": 3075
+      },
+      "MULTI_DAY": {
+        "hits": 9,
+        "total": 3075
+      },
+      "IMAGINE": {
+        "hits": 23,
+        "total": 3075
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "TIME BAZAR": {
+    "days": 2894,
+    "exO": 30,
+    "exC": 23,
+    "famH": 231,
+    "oaH": 590,
+    "caH": 467,
+    "jH": 44,
+    "cons": {
+      "wins": 53,
+      "losses": 2841,
+      "rate": "1.8",
+      "recent": "3.0",
+      "streak": -15,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 2894,
+      "wins": 53,
+      "net": -2364,
+      "ev": "-0.82",
+      "roi": "-81.7"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 17,
+        "total": 2733
+      },
+      "ANK": {
+        "hits": 23,
+        "total": 2894
+      },
+      "FAMILY": {
+        "hits": 8,
+        "total": 2099
+      },
+      "CHAIN2": {
+        "hits": 1,
+        "total": 116
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 1
+      },
+      "DOW": {
+        "hits": 16,
+        "total": 2894
+      },
+      "ROT": {
+        "hits": 18,
+        "total": 2824
+      },
+      "CUT": {
+        "hits": 19,
+        "total": 2894
+      },
+      "CP": {
+        "hits": 12,
+        "total": 2894
+      },
+      "JODI": {
+        "hits": 12,
+        "total": 2841
+      },
+      "RECENT": {
+        "hits": 13,
+        "total": 2894
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 15
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 40
+      },
+      "FREQ_PANEL": {
+        "hits": 13,
+        "total": 2894
+      },
+      "FREQ_ANK": {
+        "hits": 15,
+        "total": 2894
+      },
+      "FREQ_JODI": {
+        "hits": 12,
+        "total": 2894
+      },
+      "FREQ_FAM": {
+        "hits": 22,
+        "total": 2894
+      },
+      "POS_CHANGE": {
+        "hits": 1,
+        "total": 59
+      },
+      "BACKWARD": {
+        "hits": 22,
+        "total": 2894
+      },
+      "FORWARD_LOG": {
+        "hits": 17,
+        "total": 2733
+      },
+      "BERIJ": {
+        "hits": 22,
+        "total": 2894
+      },
+      "FARAK": {
+        "hits": 8,
+        "total": 2894
+      },
+      "MULTI_DAY": {
+        "hits": 26,
+        "total": 2894
+      },
+      "IMAGINE": {
+        "hits": 13,
+        "total": 2894
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "MUMBAI MORNING": {
+    "days": 3352,
+    "exO": 41,
+    "exC": 68,
+    "famH": 201,
+    "oaH": 797,
+    "caH": 564,
+    "jH": 85,
+    "cons": {
+      "wins": 108,
+      "losses": 3244,
+      "rate": "3.2",
+      "recent": "1.0",
+      "streak": -67,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 3352,
+      "wins": 108,
+      "net": -2272,
+      "ev": "-0.68",
+      "roi": "-67.8"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 18,
+        "total": 3185
+      },
+      "ANK": {
+        "hits": 31,
+        "total": 3351
+      },
+      "FAMILY": {
+        "hits": 18,
+        "total": 2166
+      },
+      "CHAIN2": {
+        "hits": 1,
+        "total": 181
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 1
+      },
+      "DOW": {
+        "hits": 25,
+        "total": 3351
+      },
+      "ROT": {
+        "hits": 19,
+        "total": 3351
+      },
+      "CUT": {
+        "hits": 21,
+        "total": 3351
+      },
+      "CP": {
+        "hits": 19,
+        "total": 3351
+      },
+      "JODI": {
+        "hits": 23,
+        "total": 3295
+      },
+      "RECENT": {
+        "hits": 25,
+        "total": 3351
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 11
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 62
+      },
+      "FREQ_PANEL": {
+        "hits": 35,
+        "total": 3351
+      },
+      "FREQ_ANK": {
+        "hits": 27,
+        "total": 3351
+      },
+      "FREQ_JODI": {
+        "hits": 23,
+        "total": 3351
+      },
+      "FREQ_FAM": {
+        "hits": 31,
+        "total": 3351
+      },
+      "POS_CHANGE": {
+        "hits": 0,
+        "total": 4
+      },
+      "BACKWARD": {
+        "hits": 9,
+        "total": 3351
+      },
+      "FORWARD_LOG": {
+        "hits": 18,
+        "total": 3185
+      },
+      "BERIJ": {
+        "hits": 42,
+        "total": 3351
+      },
+      "FARAK": {
+        "hits": 3,
+        "total": 3351
+      },
+      "MULTI_DAY": {
+        "hits": 14,
+        "total": 3351
+      },
+      "IMAGINE": {
+        "hits": 27,
+        "total": 3351
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "RAJDHANI DAY": {
+    "days": 4038,
+    "exO": 58,
+    "exC": 53,
+    "famH": 282,
+    "oaH": 870,
+    "caH": 670,
+    "jH": 88,
+    "cons": {
+      "wins": 109,
+      "losses": 3929,
+      "rate": "2.7",
+      "recent": "2.0",
+      "streak": -29,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 4038,
+      "wins": 109,
+      "net": -2948,
+      "ev": "-0.73",
+      "roi": "-73.0"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 28,
+        "total": 3878
+      },
+      "ANK": {
+        "hits": 30,
+        "total": 4038
+      },
+      "FAMILY": {
+        "hits": 13,
+        "total": 2806
+      },
+      "CHAIN2": {
+        "hits": 1,
+        "total": 258
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 1
+      },
+      "DOW": {
+        "hits": 25,
+        "total": 4038
+      },
+      "ROT": {
+        "hits": 23,
+        "total": 3883
+      },
+      "CUT": {
+        "hits": 2,
+        "total": 4038
+      },
+      "CP": {
+        "hits": 20,
+        "total": 4038
+      },
+      "JODI": {
+        "hits": 31,
+        "total": 3982
+      },
+      "RECENT": {
+        "hits": 15,
+        "total": 4038
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 0
+      },
+      "AFTER_HALF": {
+        "hits": 1,
+        "total": 83
+      },
+      "FREQ_PANEL": {
+        "hits": 33,
+        "total": 4038
+      },
+      "FREQ_ANK": {
+        "hits": 19,
+        "total": 4038
+      },
+      "FREQ_JODI": {
+        "hits": 28,
+        "total": 4038
+      },
+      "FREQ_FAM": {
+        "hits": 12,
+        "total": 4038
+      },
+      "POS_CHANGE": {
+        "hits": 7,
+        "total": 474
+      },
+      "BACKWARD": {
+        "hits": 28,
+        "total": 4038
+      },
+      "FORWARD_LOG": {
+        "hits": 28,
+        "total": 3878
+      },
+      "BERIJ": {
+        "hits": 27,
+        "total": 4038
+      },
+      "FARAK": {
+        "hits": 12,
+        "total": 4038
+      },
+      "MULTI_DAY": {
+        "hits": 9,
+        "total": 4038
+      },
+      "IMAGINE": {
+        "hits": 36,
+        "total": 4038
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "MILAN DAY": {
+    "days": 2431,
+    "exO": 33,
+    "exC": 18,
+    "famH": 169,
+    "oaH": 473,
+    "caH": 380,
+    "jH": 41,
+    "cons": {
+      "wins": 51,
+      "losses": 2380,
+      "rate": "2.1",
+      "recent": "2.0",
+      "streak": -2,
+      "risk": "MED"
+    },
+    "profit": {
+      "trades": 2431,
+      "wins": 51,
+      "net": -1921,
+      "ev": "-0.79",
+      "roi": "-79.0"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 15,
+        "total": 2270
+      },
+      "ANK": {
+        "hits": 21,
+        "total": 2431
+      },
+      "FAMILY": {
+        "hits": 9,
+        "total": 1718
+      },
+      "CHAIN2": {
+        "hits": 0,
+        "total": 90
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 0
+      },
+      "DOW": {
+        "hits": 14,
+        "total": 2431
+      },
+      "ROT": {
+        "hits": 16,
+        "total": 2431
+      },
+      "CUT": {
+        "hits": 17,
+        "total": 2431
+      },
+      "CP": {
+        "hits": 13,
+        "total": 2431
+      },
+      "JODI": {
+        "hits": 10,
+        "total": 2375
+      },
+      "RECENT": {
+        "hits": 9,
+        "total": 2431
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 12
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 36
+      },
+      "FREQ_PANEL": {
+        "hits": 18,
+        "total": 2431
+      },
+      "FREQ_ANK": {
+        "hits": 16,
+        "total": 2431
+      },
+      "FREQ_JODI": {
+        "hits": 18,
+        "total": 2431
+      },
+      "FREQ_FAM": {
+        "hits": 16,
+        "total": 2431
+      },
+      "POS_CHANGE": {
+        "hits": 0,
+        "total": 0
+      },
+      "BACKWARD": {
+        "hits": 10,
+        "total": 2431
+      },
+      "FORWARD_LOG": {
+        "hits": 15,
+        "total": 2270
+      },
+      "BERIJ": {
+        "hits": 17,
+        "total": 2431
+      },
+      "FARAK": {
+        "hits": 4,
+        "total": 2431
+      },
+      "MULTI_DAY": {
+        "hits": 14,
+        "total": 2431
+      },
+      "IMAGINE": {
+        "hits": 17,
+        "total": 2431
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "KALYAN": {
+    "days": 4069,
+    "exO": 47,
+    "exC": 56,
+    "famH": 235,
+    "oaH": 787,
+    "caH": 679,
+    "jH": 77,
+    "cons": {
+      "wins": 102,
+      "losses": 3967,
+      "rate": "2.5",
+      "recent": "2.0",
+      "streak": -26,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 4069,
+      "wins": 102,
+      "net": -3049,
+      "ev": "-0.75",
+      "roi": "-74.9"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 22,
+        "total": 3902
+      },
+      "ANK": {
+        "hits": 23,
+        "total": 4062
+      },
+      "FAMILY": {
+        "hits": 14,
+        "total": 3013
+      },
+      "CHAIN2": {
+        "hits": 2,
+        "total": 257
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 2
+      },
+      "DOW": {
+        "hits": 28,
+        "total": 4061
+      },
+      "ROT": {
+        "hits": 19,
+        "total": 3493
+      },
+      "CUT": {
+        "hits": 25,
+        "total": 4062
+      },
+      "CP": {
+        "hits": 20,
+        "total": 4062
+      },
+      "JODI": {
+        "hits": 19,
+        "total": 4003
+      },
+      "RECENT": {
+        "hits": 26,
+        "total": 4062
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 9
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 64
+      },
+      "FREQ_PANEL": {
+        "hits": 18,
+        "total": 4062
+      },
+      "FREQ_ANK": {
+        "hits": 23,
+        "total": 4062
+      },
+      "FREQ_JODI": {
+        "hits": 16,
+        "total": 4062
+      },
+      "FREQ_FAM": {
+        "hits": 22,
+        "total": 4062
+      },
+      "POS_CHANGE": {
+        "hits": 0,
+        "total": 0
+      },
+      "BACKWARD": {
+        "hits": 21,
+        "total": 4062
+      },
+      "FORWARD_LOG": {
+        "hits": 22,
+        "total": 3902
+      },
+      "BERIJ": {
+        "hits": 24,
+        "total": 4061
+      },
+      "FARAK": {
+        "hits": 7,
+        "total": 4061
+      },
+      "MULTI_DAY": {
+        "hits": 27,
+        "total": 4062
+      },
+      "IMAGINE": {
+        "hits": 17,
+        "total": 4062
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "SRIDEVI NIGHT": {
+    "days": 2749,
+    "exO": 24,
+    "exC": 27,
+    "famH": 156,
+    "oaH": 579,
+    "caH": 432,
+    "jH": 66,
+    "cons": {
+      "wins": 50,
+      "losses": 2699,
+      "rate": "1.8",
+      "recent": "3.0",
+      "streak": -63,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 2749,
+      "wins": 50,
+      "net": -2249,
+      "ev": "-0.82",
+      "roi": "-81.8"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 10,
+        "total": 2586
+      },
+      "ANK": {
+        "hits": 17,
+        "total": 2749
+      },
+      "FAMILY": {
+        "hits": 5,
+        "total": 2027
+      },
+      "CHAIN2": {
+        "hits": 3,
+        "total": 102
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 3
+      },
+      "DOW": {
+        "hits": 20,
+        "total": 2749
+      },
+      "ROT": {
+        "hits": 8,
+        "total": 2749
+      },
+      "CUT": {
+        "hits": 1,
+        "total": 2749
+      },
+      "CP": {
+        "hits": 15,
+        "total": 2749
+      },
+      "JODI": {
+        "hits": 10,
+        "total": 2693
+      },
+      "RECENT": {
+        "hits": 6,
+        "total": 2749
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 1
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 54
+      },
+      "FREQ_PANEL": {
+        "hits": 13,
+        "total": 2749
+      },
+      "FREQ_ANK": {
+        "hits": 23,
+        "total": 2749
+      },
+      "FREQ_JODI": {
+        "hits": 22,
+        "total": 2749
+      },
+      "FREQ_FAM": {
+        "hits": 5,
+        "total": 2749
+      },
+      "POS_CHANGE": {
+        "hits": 1,
+        "total": 836
+      },
+      "BACKWARD": {
+        "hits": 14,
+        "total": 2749
+      },
+      "FORWARD_LOG": {
+        "hits": 10,
+        "total": 2586
+      },
+      "BERIJ": {
+        "hits": 10,
+        "total": 2749
+      },
+      "FARAK": {
+        "hits": 8,
+        "total": 2749
+      },
+      "MULTI_DAY": {
+        "hits": 5,
+        "total": 2749
+      },
+      "IMAGINE": {
+        "hits": 15,
+        "total": 2749
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "MILAN NIGHT": {
+    "days": 2289,
+    "exO": 24,
+    "exC": 32,
+    "famH": 136,
+    "oaH": 451,
+    "caH": 391,
+    "jH": 51,
+    "cons": {
+      "wins": 56,
+      "losses": 2233,
+      "rate": "2.4",
+      "recent": "1.0",
+      "streak": -43,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 2289,
+      "wins": 56,
+      "net": -1729,
+      "ev": "-0.76",
+      "roi": "-75.5"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 15,
+        "total": 2125
+      },
+      "ANK": {
+        "hits": 18,
+        "total": 2289
+      },
+      "FAMILY": {
+        "hits": 12,
+        "total": 1636
+      },
+      "CHAIN2": {
+        "hits": 0,
+        "total": 68
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 0
+      },
+      "DOW": {
+        "hits": 15,
+        "total": 2289
+      },
+      "ROT": {
+        "hits": 18,
+        "total": 2289
+      },
+      "CUT": {
+        "hits": 18,
+        "total": 2289
+      },
+      "CP": {
+        "hits": 5,
+        "total": 2289
+      },
+      "JODI": {
+        "hits": 11,
+        "total": 2233
+      },
+      "RECENT": {
+        "hits": 7,
+        "total": 2289
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 11
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 40
+      },
+      "FREQ_PANEL": {
+        "hits": 10,
+        "total": 2289
+      },
+      "FREQ_ANK": {
+        "hits": 11,
+        "total": 2289
+      },
+      "FREQ_JODI": {
+        "hits": 18,
+        "total": 2289
+      },
+      "FREQ_FAM": {
+        "hits": 14,
+        "total": 2289
+      },
+      "POS_CHANGE": {
+        "hits": 0,
+        "total": 0
+      },
+      "BACKWARD": {
+        "hits": 17,
+        "total": 2289
+      },
+      "FORWARD_LOG": {
+        "hits": 15,
+        "total": 2125
+      },
+      "BERIJ": {
+        "hits": 12,
+        "total": 2289
+      },
+      "FARAK": {
+        "hits": 6,
+        "total": 2288
+      },
+      "MULTI_DAY": {
+        "hits": 17,
+        "total": 2289
+      },
+      "IMAGINE": {
+        "hits": 11,
+        "total": 2289
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "RAJDHANI NIGHT": {
+    "days": 2573,
+    "exO": 27,
+    "exC": 24,
+    "famH": 138,
+    "oaH": 498,
+    "caH": 430,
+    "jH": 47,
+    "cons": {
+      "wins": 51,
+      "losses": 2522,
+      "rate": "2.0",
+      "recent": "2.0",
+      "streak": 1,
+      "risk": "MED"
+    },
+    "profit": {
+      "trades": 2573,
+      "wins": 51,
+      "net": -2063,
+      "ev": "-0.80",
+      "roi": "-80.2"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 8,
+        "total": 2411
+      },
+      "ANK": {
+        "hits": 16,
+        "total": 2573
+      },
+      "FAMILY": {
+        "hits": 4,
+        "total": 1820
+      },
+      "CHAIN2": {
+        "hits": 1,
+        "total": 85
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 1
+      },
+      "DOW": {
+        "hits": 11,
+        "total": 2573
+      },
+      "ROT": {
+        "hits": 20,
+        "total": 2535
+      },
+      "CUT": {
+        "hits": 4,
+        "total": 2573
+      },
+      "CP": {
+        "hits": 20,
+        "total": 2573
+      },
+      "JODI": {
+        "hits": 25,
+        "total": 2513
+      },
+      "RECENT": {
+        "hits": 8,
+        "total": 2573
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 0
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 53
+      },
+      "FREQ_PANEL": {
+        "hits": 16,
+        "total": 2573
+      },
+      "FREQ_ANK": {
+        "hits": 12,
+        "total": 2573
+      },
+      "FREQ_JODI": {
+        "hits": 14,
+        "total": 2573
+      },
+      "FREQ_FAM": {
+        "hits": 16,
+        "total": 2573
+      },
+      "POS_CHANGE": {
+        "hits": 2,
+        "total": 148
+      },
+      "BACKWARD": {
+        "hits": 17,
+        "total": 2573
+      },
+      "FORWARD_LOG": {
+        "hits": 8,
+        "total": 2411
+      },
+      "BERIJ": {
+        "hits": 15,
+        "total": 2573
+      },
+      "FARAK": {
+        "hits": 7,
+        "total": 2572
+      },
+      "MULTI_DAY": {
+        "hits": 9,
+        "total": 2573
+      },
+      "IMAGINE": {
+        "hits": 22,
+        "total": 2573
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  },
+  "MAIN BAZAR": {
+    "days": 2556,
+    "exO": 27,
+    "exC": 33,
+    "famH": 121,
+    "oaH": 515,
+    "caH": 424,
+    "jH": 59,
+    "cons": {
+      "wins": 60,
+      "losses": 2496,
+      "rate": "2.3",
+      "recent": "2.0",
+      "streak": -19,
+      "risk": "HIGH"
+    },
+    "profit": {
+      "trades": 2556,
+      "wins": 60,
+      "net": -1956,
+      "ev": "-0.77",
+      "roi": "-76.5"
+    },
+    "learn": {
+      "PANEL": {
+        "hits": 20,
+        "total": 2393
+      },
+      "ANK": {
+        "hits": 17,
+        "total": 2556
+      },
+      "FAMILY": {
+        "hits": 8,
+        "total": 1786
+      },
+      "CHAIN2": {
+        "hits": 1,
+        "total": 104
+      },
+      "CHAIN3": {
+        "hits": 0,
+        "total": 1
+      },
+      "DOW": {
+        "hits": 15,
+        "total": 2556
+      },
+      "ROT": {
+        "hits": 13,
+        "total": 2256
+      },
+      "CUT": {
+        "hits": 6,
+        "total": 2556
+      },
+      "CP": {
+        "hits": 10,
+        "total": 2556
+      },
+      "JODI": {
+        "hits": 13,
+        "total": 2493
+      },
+      "RECENT": {
+        "hits": 9,
+        "total": 2556
+      },
+      "AFTER_SANGAM": {
+        "hits": 0,
+        "total": 5
+      },
+      "AFTER_HALF": {
+        "hits": 0,
+        "total": 27
+      },
+      "FREQ_PANEL": {
+        "hits": 14,
+        "total": 2556
+      },
+      "FREQ_ANK": {
+        "hits": 13,
+        "total": 2556
+      },
+      "FREQ_JODI": {
+        "hits": 16,
+        "total": 2556
+      },
+      "FREQ_FAM": {
+        "hits": 14,
+        "total": 2556
+      },
+      "POS_CHANGE": {
+        "hits": 1,
+        "total": 56
+      },
+      "BACKWARD": {
+        "hits": 14,
+        "total": 2556
+      },
+      "FORWARD_LOG": {
+        "hits": 20,
+        "total": 2393
+      },
+      "BERIJ": {
+        "hits": 11,
+        "total": 2551
+      },
+      "FARAK": {
+        "hits": 4,
+        "total": 2551
+      },
+      "MULTI_DAY": {
+        "hits": 14,
+        "total": 2556
+      },
+      "IMAGINE": {
+        "hits": 13,
+        "total": 2556
+      },
+      "CROSS_MARKET": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_PANEL": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_ANK": {
+        "hits": 0,
+        "total": 0
+      },
+      "LINE_FAM": {
+        "hits": 0,
+        "total": 0
+      }
+    }
+  }
+}

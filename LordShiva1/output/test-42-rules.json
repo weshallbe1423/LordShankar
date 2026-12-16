@@ -1,0 +1,1016 @@
+{
+  "generatedAt": "2026-10-21T15:46:51.942Z",
+  "window": "90 days",
+  "random": {
+    "panel": 0.002789400278940028,
+    "ank": 0.12273361227336123,
+    "fam": 0.02789400278940028,
+    "cp": 0.10460251046025104
+  },
+  "rules": {
+    "random": {
+      "total": 717,
+      "panelRate": 0.002789400278940028,
+      "ankRate": 0.12273361227336123,
+      "famRate": 0.02789400278940028,
+      "cpRate": 0.10460251046025104,
+      "lift": 1,
+      "sangamTests": 1,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 70,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 62,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 62,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 69,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 66,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 67,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 64,
+          "panel": 1
+        },
+        "SRIDEVI NIGHT": {
+          "total": 57,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 71,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 66,
+          "panel": 1
+        },
+        "MAIN BAZAR": {
+          "total": 63,
+          "panel": 0
+        }
+      }
+    },
+    "last-panel": {
+      "total": 990,
+      "panelRate": 0.00202020202020202,
+      "ankRate": 0.11414141414141414,
+      "famRate": 0.024242424242424242,
+      "cpRate": 0.1383838383838384,
+      "lift": 0.7242424242424242,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 1
+        }
+      }
+    },
+    "panel-trans": {
+      "total": 988,
+      "panelRate": 0.006072874493927126,
+      "ankRate": 0.10425101214574899,
+      "famRate": 0.032388663967611336,
+      "cpRate": 0.12854251012145748,
+      "lift": 2.1771255060728745,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 1
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 1
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 2
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 88,
+          "panel": 1
+        }
+      }
+    },
+    "fam-trans": {
+      "total": 914,
+      "panelRate": 0.00437636761487965,
+      "ankRate": 0.1050328227571116,
+      "famRate": 0.03938730853391685,
+      "cpRate": 0.12800875273522977,
+      "lift": 1.5689277899343546,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 86,
+          "panel": 1
+        },
+        "TIME BAZAR": {
+          "total": 83,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 78,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 82,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 87,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 82,
+          "panel": 2
+        },
+        "KALYAN": {
+          "total": 86,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 86,
+          "panel": 1
+        },
+        "MILAN NIGHT": {
+          "total": 71,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 87,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 86,
+          "panel": 0
+        }
+      }
+    },
+    "cp-trans": {
+      "total": 990,
+      "panelRate": 0.0030303030303030303,
+      "ankRate": 0.07272727272727272,
+      "famRate": 0.014141414141414142,
+      "cpRate": 0.13434343434343435,
+      "lift": 1.0863636363636364,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 1
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 0
+        }
+      }
+    },
+    "jfam-trans": {
+      "total": 955,
+      "panelRate": 0.007329842931937173,
+      "ankRate": 0.09842931937172775,
+      "famRate": 0.027225130890052355,
+      "cpRate": 0.16858638743455498,
+      "lift": 2.6277486910994767,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 82,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 80,
+          "panel": 1
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 85,
+          "panel": 2
+        },
+        "RAJDHANI NIGHT": {
+          "total": 78,
+          "panel": 1
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 1
+        }
+      }
+    },
+    "chain2": {
+      "total": 107,
+      "panelRate": 0,
+      "ankRate": 0.07476635514018691,
+      "famRate": 0.028037383177570093,
+      "cpRate": 0.1588785046728972,
+      "lift": 0,
+      "sangamTests": 0,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 18,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 8,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 2,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 7,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 18,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 7,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 14,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 9,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 8,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 5,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 11,
+          "panel": 0
+        }
+      }
+    },
+    "dow-freq": {
+      "total": 990,
+      "panelRate": 0.005050505050505051,
+      "ankRate": 0.1191919191919192,
+      "famRate": 0.02727272727272727,
+      "cpRate": 0.15656565656565657,
+      "lift": 1.8106060606060608,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 1
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 1
+        }
+      }
+    },
+    "cp-repeat": {
+      "total": 990,
+      "panelRate": 0.007070707070707071,
+      "ankRate": 0.09292929292929293,
+      "famRate": 0.029292929292929294,
+      "cpRate": 0.13333333333333333,
+      "lift": 2.534848484848485,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 2
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 1
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 2
+        }
+      }
+    },
+    "cp-1digit-drop": {
+      "total": 990,
+      "panelRate": 0.0030303030303030303,
+      "ankRate": 0.09898989898989899,
+      "famRate": 0.03232323232323232,
+      "cpRate": 0.1494949494949495,
+      "lift": 1.0863636363636364,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 1
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 1
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 0
+        }
+      }
+    },
+    "cut": {
+      "total": 675,
+      "panelRate": 0,
+      "ankRate": 0.10222222222222223,
+      "famRate": 0.023703703703703703,
+      "cpRate": 0.12,
+      "lift": 0,
+      "sangamTests": 1,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 57,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 61,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 58,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 56,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 72,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 67,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 62,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 52,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 69,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 57,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 64,
+          "panel": 0
+        }
+      }
+    },
+    "fwd1": {
+      "total": 682,
+      "panelRate": 0.005865102639296188,
+      "ankRate": 0.0967741935483871,
+      "famRate": 0.02785923753665689,
+      "cpRate": 0.13343108504398826,
+      "lift": 2.102639296187683,
+      "sangamTests": 1,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 57,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 63,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 62,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 58,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 53,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 74,
+          "panel": 2
+        },
+        "KALYAN": {
+          "total": 65,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 61,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 63,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 60,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 66,
+          "panel": 2
+        }
+      }
+    },
+    "same-dow-7": {
+      "total": 990,
+      "panelRate": 0.00404040404040404,
+      "ankRate": 0.10505050505050505,
+      "famRate": 0.022222222222222223,
+      "cpRate": 0.13131313131313133,
+      "lift": 1.4484848484848485,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 1
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 0
+        }
+      }
+    },
+    "top-freq-30": {
+      "total": 990,
+      "panelRate": 0.00202020202020202,
+      "ankRate": 0.09090909090909091,
+      "famRate": 0.025252525252525252,
+      "cpRate": 0.1404040404040404,
+      "lift": 0.7242424242424242,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 1
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 0
+        }
+      }
+    },
+    "top-freq-90": {
+      "total": 990,
+      "panelRate": 0.005050505050505051,
+      "ankRate": 0.10202020202020202,
+      "famRate": 0.026262626262626262,
+      "cpRate": 0.15151515151515152,
+      "lift": 1.8106060606060608,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 1
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 1
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 2
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 0
+        }
+      }
+    },
+    "top-ank-90": {
+      "total": 722,
+      "panelRate": 0.008310249307479225,
+      "ankRate": 0.09418282548476455,
+      "famRate": 0.037396121883656507,
+      "cpRate": 0.15373961218836565,
+      "lift": 2.979224376731302,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 56,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 1
+        },
+        "PUNA BAZAR": {
+          "total": 57,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 82,
+          "panel": 1
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 60,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 83,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 77,
+          "panel": 1
+        },
+        "RAJDHANI NIGHT": {
+          "total": 37,
+          "panel": 1
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 2
+        }
+      }
+    },
+    "top-fam-90": {
+      "total": 973,
+      "panelRate": 0,
+      "ankRate": 0.09455292908530319,
+      "famRate": 0.03494347379239465,
+      "cpRate": 0.12949640287769784,
+      "lift": 0,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 80,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "KALYAN": {
+          "total": 84,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 89,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 0
+        }
+      }
+    },
+    "ensemble": {
+      "total": 990,
+      "panelRate": 0.005050505050505051,
+      "ankRate": 0.09797979797979799,
+      "famRate": 0.03434343434343434,
+      "cpRate": 0.14545454545454545,
+      "lift": 1.8106060606060608,
+      "sangamTests": 2,
+      "sangamRate": 0,
+      "perMarket": {
+        "SRIDEVI": {
+          "total": 90,
+          "panel": 0
+        },
+        "TIME BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "PUNA BAZAR": {
+          "total": 90,
+          "panel": 0
+        },
+        "MUMBAI MORNING": {
+          "total": 90,
+          "panel": 1
+        },
+        "RAJDHANI DAY": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN DAY": {
+          "total": 90,
+          "panel": 1
+        },
+        "KALYAN": {
+          "total": 90,
+          "panel": 0
+        },
+        "SRIDEVI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MILAN NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "RAJDHANI NIGHT": {
+          "total": 90,
+          "panel": 0
+        },
+        "MAIN BAZAR": {
+          "total": 90,
+          "panel": 3
+        }
+      }
+    }
+  }
+}

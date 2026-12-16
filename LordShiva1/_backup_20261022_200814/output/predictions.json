@@ -1,0 +1,683 @@
+[
+  {
+    "market": "KALYAN",
+    "lastDate": "17/10/2026",
+    "primaryOpenPanel": "149",
+    "alternatesOpen": [
+      "361",
+      "705",
+      "579"
+    ],
+    "openSingle": 4,
+    "openFamily": "144",
+    "primaryJodi": "44",
+    "primaryJodiFamily": "FULL_RED",
+    "alternatesJodi": [
+      "42",
+      "49",
+      "33"
+    ],
+    "primaryClosePanel": "133",
+    "closeSingle": 7,
+    "confidence": 762.2440102896686,
+    "sources": [
+      "POSITION",
+      "DOW_POSITION",
+      "ROLLING",
+      "LINE",
+      "IMAGINE",
+      "C_ank-seen"
+    ],
+    "signalIds": [
+      "POS::149",
+      "DOWPOS::149",
+      "ROLL::149",
+      "LINE::EMERGENCY_BWD::149"
+    ],
+    "lineIds": [
+      "EMERGENCY_BWD"
+    ],
+    "traces": [
+      "EMERGENCY_ROTATION_BWD"
+    ],
+    "hasDominantLine": false,
+    "positionalInverted": false,
+    "lineBoost": 3.5,
+    "consensusMode": "WEIGHTED",
+    "frozenTarget": null,
+    "lineageEnforced": false,
+    "lineageTargets": [],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.030814380044020543,
+      "halfRate": 0.07338551859099804,
+      "fiftyRate": 0.3586105675146771
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.14285714285714285,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "MAIN BAZAR",
+    "lastDate": "16/10/2026",
+    "primaryOpenPanel": "160",
+    "alternatesOpen": [
+      "270",
+      "250",
+      "269"
+    ],
+    "openSingle": 7,
+    "openFamily": "115",
+    "primaryJodi": "77",
+    "primaryJodiFamily": "FULL_RED",
+    "alternatesJodi": [
+      "75",
+      "70",
+      "72"
+    ],
+    "primaryClosePanel": "148",
+    "closeSingle": 3,
+    "confidence": 1123.2732068663174,
+    "sources": [
+      "POSITION",
+      "ANK",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "POS::160",
+      "ANK::160",
+      "ROLL::160"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "WEIGHTED",
+    "frozenTarget": null,
+    "lineageEnforced": false,
+    "lineageTargets": [],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.029845107669059314,
+      "halfRate": 0.06311413454270597,
+      "fiftyRate": 0.35525321239606955
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.5714285714285714,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "MILAN DAY",
+    "lastDate": "17/10/2026",
+    "primaryOpenPanel": "458",
+    "alternatesOpen": [
+      "478",
+      "568",
+      "469"
+    ],
+    "openSingle": 7,
+    "openFamily": "345",
+    "primaryJodi": "77",
+    "primaryJodiFamily": "FULL_RED",
+    "alternatesJodi": [
+      "71",
+      "44",
+      "99"
+    ],
+    "primaryClosePanel": "137",
+    "closeSingle": 1,
+    "confidence": 721.2905627599123,
+    "sources": [
+      "POSITION",
+      "MARKOV",
+      "NGRAM",
+      "DOW_POSITION",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "POS::458",
+      "MK::458",
+      "NG::458",
+      "DOWPOS::458",
+      "ROLL::458"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "680",
+      "468",
+      "579"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.032639738882088945,
+      "halfRate": 0.08204081632653061,
+      "fiftyRate": 0.34938775510204084
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.42857142857142855,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "MILAN NIGHT",
+    "lastDate": "17/10/2026",
+    "primaryOpenPanel": "360",
+    "alternatesOpen": [
+      "470",
+      "270",
+      "379"
+    ],
+    "openSingle": 9,
+    "openFamily": "135",
+    "primaryJodi": "93",
+    "primaryJodiFamily": "34",
+    "alternatesJodi": [
+      "98",
+      "99",
+      "31"
+    ],
+    "primaryClosePanel": "199",
+    "closeSingle": 9,
+    "confidence": 629.1157365834681,
+    "sources": [
+      "POSITION",
+      "FAMILY",
+      "DOW_POSITION",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "POS::360",
+      "FAM::360",
+      "DOWPOS::360",
+      "ROLL::360"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "370"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.04244261585101776,
+      "halfRate": 0.07192374350086655,
+      "fiftyRate": 0.35008665511265163
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.8571428571428571,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "MUMBAI MORNING",
+    "lastDate": "18/10/2026",
+    "primaryOpenPanel": "123",
+    "alternatesOpen": [
+      "677",
+      "112",
+      "222"
+    ],
+    "openSingle": 6,
+    "openFamily": "123",
+    "primaryJodi": "61",
+    "primaryJodiFamily": "HALF_RED",
+    "alternatesJodi": [
+      "05",
+      "50",
+      "49"
+    ],
+    "primaryClosePanel": "150",
+    "closeSingle": 6,
+    "confidence": 1140.3508148922635,
+    "sources": [
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "ROLL::123"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "WEIGHTED",
+    "frozenTarget": null,
+    "lineageEnforced": false,
+    "lineageTargets": [],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.045576407506702415,
+      "halfRate": 0.07717520858164481,
+      "fiftyRate": 0.34177592371871274
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.5714285714285714,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "PUNA BAZAR",
+    "lastDate": "18/10/2026",
+    "primaryOpenPanel": "368",
+    "alternatesOpen": [
+      "478",
+      "278",
+      "379"
+    ],
+    "openSingle": 7,
+    "openFamily": "133",
+    "primaryJodi": "75",
+    "primaryJodiFamily": "25",
+    "alternatesJodi": [
+      "78",
+      "77",
+      "14"
+    ],
+    "primaryClosePanel": "234",
+    "closeSingle": 9,
+    "confidence": 684.1353317102732,
+    "sources": [
+      "POSITION",
+      "ANK",
+      "DOW_POSITION",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "POS::368",
+      "ANK::368",
+      "DOWPOS::368",
+      "ROLL::368"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "378"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.019538882375928098,
+      "halfRate": 0.063721657544957,
+      "fiftyRate": 0.3264268960125098
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.7142857142857143,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "RAJDHANI DAY",
+    "lastDate": "17/10/2026",
+    "primaryOpenPanel": "147",
+    "alternatesOpen": [
+      "129",
+      "179",
+      "360"
+    ],
+    "openSingle": 2,
+    "openFamily": "124",
+    "primaryJodi": "27",
+    "primaryJodiFamily": "HALF_RED",
+    "alternatesJodi": [
+      "24",
+      "05",
+      "16"
+    ],
+    "primaryClosePanel": "159",
+    "closeSingle": 5,
+    "confidence": 551.6519455538654,
+    "sources": [
+      "POSITION",
+      "ROLLING",
+      "PANEL_TO_JODI",
+      "LINE",
+      "SANGAM",
+      "HALF_SANGAM",
+      "50_PCT",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_sangam-aligned",
+      "C_fam-warm",
+      "LINEAGE"
+    ],
+    "signalIds": [
+      "POS::147",
+      "ROLL::147",
+      "PTJ::147",
+      "LINE::L_RAJDHANI_DAY_0021::147",
+      "SANGAM::147",
+      "HALF::147",
+      "FIFTY::147"
+    ],
+    "lineIds": [
+      "L_RAJDHANI_DAY_0021"
+    ],
+    "traces": [
+      "BASE=jumping|openPanel|gap=7|t=SORTED->TRIGGER=147->TRANSFORM=SORTED->TARGET=147"
+    ],
+    "hasDominantLine": false,
+    "positionalInverted": false,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "147"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.04115327747658945,
+      "halfRate": 0.06236135075178703,
+      "fiftyRate": 0.31451811683509984
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.14285714285714285,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "RAJDHANI NIGHT",
+    "lastDate": "16/10/2026",
+    "primaryOpenPanel": "157",
+    "alternatesOpen": [
+      "247",
+      "267",
+      "256"
+    ],
+    "openSingle": 3,
+    "openFamily": "125",
+    "primaryJodi": "31",
+    "primaryJodiFamily": "13",
+    "alternatesJodi": [
+      "38",
+      "33",
+      "22"
+    ],
+    "primaryClosePanel": "120",
+    "closeSingle": 3,
+    "confidence": 694.3799374931052,
+    "sources": [
+      "POSITION",
+      "MARKOV",
+      "NGRAM",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "POS::157",
+      "MK::157",
+      "NG::157",
+      "ROLL::157"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "257",
+      "146"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.0357829934590227,
+      "halfRate": 0.06851424172440339,
+      "fiftyRate": 0.32832948421862973
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.8571428571428571,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "SRIDEVI",
+    "lastDate": "18/10/2026",
+    "primaryOpenPanel": "245",
+    "alternatesOpen": [
+      "256",
+      "146",
+      "247"
+    ],
+    "openSingle": 1,
+    "openFamily": "245",
+    "primaryJodi": "17",
+    "primaryJodiFamily": "12",
+    "alternatesJodi": [
+      "11",
+      "42",
+      "97"
+    ],
+    "primaryClosePanel": "167",
+    "closeSingle": 4,
+    "confidence": 704.7918272468271,
+    "sources": [
+      "FAMILY",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "FAM::245",
+      "ROLL::245"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "468",
+      "246"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.02727272727272727,
+      "halfRate": 0.0646313738226697,
+      "fiftyRate": 0.36797661578434554
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.8571428571428571,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "SRIDEVI NIGHT",
+    "lastDate": "18/10/2026",
+    "primaryOpenPanel": "357",
+    "alternatesOpen": [
+      "467",
+      "267",
+      "368"
+    ],
+    "openSingle": 5,
+    "openFamily": "235",
+    "primaryJodi": "55",
+    "primaryJodiFamily": "FULL_RED",
+    "alternatesJodi": [
+      "33",
+      "88",
+      "22"
+    ],
+    "primaryClosePanel": "127",
+    "closeSingle": 0,
+    "confidence": 674.4023736589553,
+    "sources": [
+      "POSITION",
+      "FAMILY",
+      "DOW_POSITION",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "POS::357",
+      "FAM::357",
+      "DOWPOS::357",
+      "ROLL::357"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "LINEAGE_BOOST",
+    "frozenTarget": null,
+    "lineageEnforced": true,
+    "lineageTargets": [
+      "367"
+    ],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.03231663035584604,
+      "halfRate": 0.06102433708681439,
+      "fiftyRate": 0.3221939702143117
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.5714285714285714,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  },
+  {
+    "market": "TIME BAZAR",
+    "lastDate": "17/10/2026",
+    "primaryOpenPanel": "236",
+    "alternatesOpen": [
+      "137",
+      "238",
+      "247"
+    ],
+    "openSingle": 1,
+    "openFamily": "123",
+    "primaryJodi": "16",
+    "primaryJodiFamily": "HALF_RED",
+    "alternatesJodi": [
+      "19",
+      "11",
+      "17"
+    ],
+    "primaryClosePanel": "170",
+    "closeSingle": 8,
+    "confidence": 1059.8503640424788,
+    "sources": [
+      "MARKOV",
+      "NGRAM",
+      "FAMILY",
+      "ROLLING",
+      "IMAGINE",
+      "C_ank-seen",
+      "C_fam-warm",
+      "POSITIONAL_INVERSION"
+    ],
+    "signalIds": [
+      "MK::236",
+      "NG::236",
+      "FAM::236",
+      "ROLL::236"
+    ],
+    "lineIds": [],
+    "traces": [],
+    "hasDominantLine": false,
+    "positionalInverted": true,
+    "lineBoost": 3.5,
+    "consensusMode": "WEIGHTED",
+    "frozenTarget": null,
+    "lineageEnforced": false,
+    "lineageTargets": [],
+    "verifiedLineTargets": [],
+    "sangam": {
+      "sangamRate": 0.033630748112560054,
+      "halfRate": 0.07346378304153793,
+      "fiftyRate": 0.34981119121180915
+    },
+    "diagnostic": {
+      "dominant": "POSITIONAL",
+      "cutShiftRate": 0,
+      "positionalRate": 0.42857142857142855,
+      "familyRate": 0,
+      "ankRate": 0
+    }
+  }
+]
