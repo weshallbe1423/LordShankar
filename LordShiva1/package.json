@@ -8,7 +8,9 @@
     "parse": "node lord-shiva-1.js --mode=parse",
     "backtest": "node lord-shiva-1.js --mode=backtest",
     "predict": "node lord-shiva-1.js --mode=predict",
-    "test": "node lord-shiva-1.js --mode=test"
+    "test": "node lord-shiva-1.js --mode=test",
+    "test:v28": "node --test lord-shiva-game-v28/test-v28.js",
+    "research:v29": "node lord-shiva-game-v28/research-v29.js"
   },
   "keywords": ["matka", "prediction", "historical-analysis", "pattern-discovery"],
   "author": "Lord Shiva 1 Engine",

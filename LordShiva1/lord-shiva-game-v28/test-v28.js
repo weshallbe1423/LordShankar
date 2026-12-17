@@ -1,11 +1,15 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const os=require('node:os');
+const path=require('node:path');
 const {
-C,LE,A2P,CUT_NUMBER,FULL_RED,HALF_RED,PURE_SP_FAMILY,PURE_DP_FAMILY,TP_FAMILY,
+C,LE,A2P,CUT_NUMBER,FULL_RED,HALF_RED,PURE_SP_FAMILY,PURE_DP_FAMILY,TP_FAMILY,isResultPlaceholder,
 digitRank,getCutNumber,getAnk,getJodi,getPanelType,getCyclePatti,getPanelFamily,
-getPureFamily,getJodiDetails,parseResult
+getPureFamily,getJodiDetails,parseResult,parseAll,parseAllDetailed,pR
 }=require('./core');
 const {Brain,crossMarketLearn,crossMarketBoost,persistedMarketState}=require('./brain-learn');
+const {analyzeMarket,evaluateLineWalkForward,sangamResearch}=require('./research-v29');
 
 function day(offset){
 return C.add('01/01/2020',offset);
@@ -86,4 +90,43 @@ assert.equal(result.closeResult.ank,1);
 assert.equal(result.closeResult.panelType,'DP');
 assert.equal(parseResult('157-3-100'),null);
 assert.equal(parseResult('013-31-100'),null);
+});
+
+test('detailed HTML parsing retains source/raw fields and reports invalid date ranges',()=>{
+const directory=fs.mkdtempSync(path.join(os.tmpdir(),'v28-parser-'));
+const file=path.join(directory,'sample.html');
+try{
+fs.writeFileSync(file,'<h1>TEST PANEL CHART</h1><table><tr><th>Date</th></tr><tr><td>01/02/2024 to 02/02/2024</td><td>157</td><td>31</td><td>100</td><td>bad</td><td>--</td><td>100</td></tr><tr><td>03/02/2024 to 03/02/2024</td><td>* * *</td><td>**</td><td>* * *</td></tr><tr><td>31/02/2024 to 02/03/2024</td><td>157</td><td>31</td><td>100</td></tr></table>');
+const parsed=parseAllDetailed(file);
+assert.equal(parsed.records.length,3);
+const compatible=parseAll(file);
+assert.equal(compatible.length,2);
+assert.deepEqual(Object.keys(compatible[0]),['date','marketName','openPanel','jodi','closePanel']);
+assert.equal(parsed.records[0].originalPosition.openPanel,'157');
+assert.equal(parsed.records[0].sourceFile,'sample.html');
+assert.equal(parsed.records[0].dayOfWeek,4);
+assert.equal(parsed.records[1].validationStatus,'INVALID');
+assert.equal(parsed.records[2].validationStatus,'INCOMPLETE');
+assert.equal(isResultPlaceholder('* * *'),true);
+assert.ok(parsed.issues.some(issue=>issue.type==='invalid_date_range'));
+assert.equal(pR('31/02/2024 to 02/03/2024'),null);
+}finally{
+fs.rmSync(directory,{recursive:true,force:true});
+}
+});
+
+test('historical reports keep weekly structure and label findings as descriptive',()=>{
+const rows=[
+{date:'01/01/2024',dayOfWeek:1,openPanel:'123',jodi:'31',closePanel:'100',openAnk:6,closeAnk:1,sourceRecordId:'r1',validationStatus:'VALID'},
+{date:'02/01/2024',dayOfWeek:2,openPanel:'123',jodi:'31',closePanel:'123',openAnk:6,closeAnk:6,sourceRecordId:'r2',validationStatus:'VALID'},
+{date:'03/01/2024',dayOfWeek:3,openPanel:'678',jodi:'86',closePanel:'100',openAnk:1,closeAnk:1,sourceRecordId:'r3',validationStatus:'VALID'}
+];
+const market=analyzeMarket('TEST',rows);
+assert.equal(market.weeklyHorizontal[0].weekStartingMonday,'01/01/2024');
+assert.equal(market.weeklyHorizontal[0].records.length,3);
+assert.equal(market.frequency.panel.find(x=>x.value==='123').count,2);
+const sangam=sangamResearch(rows);
+assert.equal(sangam.SANGAM.observations,1);
+const evaluation=evaluateLineWalkForward(rows,'TEST');
+assert.equal(evaluation.status,'EXPLORATORY; no acceptance threshold defined');
 });

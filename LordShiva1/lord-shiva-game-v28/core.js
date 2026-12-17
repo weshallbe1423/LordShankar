@@ -137,9 +137,11 @@ if(a.jodi&&a.jodi===b.jodi&&a.jodi!=='--')this.al({type:'SLIDING_JODI',gap,sourc
 for(const[tn,tf]of Object.entries(T)){const tr=tf(a.p);if(tr===b.p)this.al({type:'JUMP_'+tn,gap,source:a.p,targetValue:b.p,transform:tn,field:'openPanel',srcDate:a.date,tgtDate:b.date})}
 }
 for(let i=0;i+1<f.length;i++){const a=f[i],b=f[i+1];if([...a.p].filter((d,k)=>d!==b.p[k]).length===1)this.al({type:'ONE_DROP',gap:1,source:a.p,targetValue:b.p,field:'openPanel',srcDate:a.date,tgtDate:b.date})}
-for(const gd of[3,5,7,14,21])for(let i=0;i<f.length;i++){
-const tgt=C.add(f[i].date,gd);
-for(let j=i+1;j<f.length;j++){if(f[j].date===tgt){if(f[i].p===f[j].p)this.al({type:'CALENDAR_GAP',gap:gd,source:f[i].p,targetValue:f[j].p,field:'openPanel',srcDate:f[i].date,tgtDate:f[j].date});break}if(C.ms(f[j].date)>C.ms(tgt))break}
+const firstByDate=new Map();
+for(const row of f)if(!firstByDate.has(row.date))firstByDate.set(row.date,row);
+for(const gd of[3,5,7,14,21])for(const row of f){
+const target=firstByDate.get(C.add(row.date,gd));
+if(target&&row.p===target.p)this.al({type:'CALENDAR_GAP',gap:gd,source:row.p,targetValue:target.p,field:'openPanel',srcDate:row.date,tgtDate:target.date});
 }
 for(const dates of Object.values(this.byKey))dates.sort((a,b)=>a-b);
 return this;
@@ -184,9 +186,95 @@ bet(type,hit){const b=this.bets[type];if(!b)return;b.t++;if(hit){b.w++;b.n+=PAYO
 state(){const out={};for(const[k,b]of Object.entries(this.bets))out[k]={trades:b.t,wins:b.w,net:+b.n.toFixed(2),roi:b.t?+(b.n/b.t*100).toFixed(1):0};return out}
 }
 function nD(s){s=String(s).trim().replace(/\s+/g,'');const m=s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})$/);if(!m)return null;let[,d,mo,y]=m;if(y.length===2)y=(+y>50?'19':'20')+y;return d.padStart(2,'0')+'/'+mo.padStart(2,'0')+'/'+y}
-function pR(t){let s=String(t).trim().replace(/\s+/g,' ').replace(/\s*[Tt][Oo]\s*/g,' to ');const p=s.split(' to ');if(p.length!==2)return null;const a=nD(p[0]),b=nD(p[1]);return a&&b?{start:a,end:b}:null}
+function validDate(ds){const m=String(ds).match(/^(\d{2})\/(\d{2})\/(\d{4})$/);if(!m)return false;const d=+m[1],mo=+m[2],y=+m[3],dt=new Date(y,mo-1,d);return dt.getFullYear()===y&&dt.getMonth()===mo-1&&dt.getDate()===d}
+function pR(t){let s=String(t).trim().replace(/\s+/g,' ').replace(/\s*[Tt][Oo]\s*/g,' to ');const p=s.split(' to ');if(p.length!==2)return null;const a=nD(p[0]),b=nD(p[1]);return a&&b&&validDate(a)&&validDate(b)&&C.ms(b)>=C.ms(a)?{start:a,end:b}:null}
 function nP(t){const c=String(t).replace(/\s/g,'').trim();return/^\d{3}$/.test(c)?c:null}
 function nJ(t){const c=String(t).replace(/\s/g,'').trim();return/^\d{2}$/.test(c)?c:null}
-function parseAll(fp){const $=cheerio.load(fs.readFileSync(fp,'utf8'));const h1=$('h1').first().text().trim();const mk=h1?h1.replace(/\s*PANEL\s*CHART\s*/i,'').trim().toUpperCase():'UNKNOWN';const ts=$('table').toArray(),recs=[];for(const tEl of ts){const rows=$(tEl).find('tr').toArray();let hI=-1;for(let i=0;i<Math.min(8,rows.length);i++){const c=$(rows[i]).find('td,th').map((_,x)=>$(x).text().trim()).get();if(c[0]&&c[0].toLowerCase()==='date'){hI=i;break}}if(hI===-1)continue;for(let i=hI+1;i<rows.length;i++){const c=$(rows[i]).find('td').map((_,x)=>$(x).text().trim()).get();if(c.length<4)continue;const w=pR(c[0]);if(!w)continue;const days=Math.floor((c.length-1)/3);for(let d=0;d<days;d++){const oP=nP(c[1+d*3]),j=nJ(c[2+d*3]),cP=nP(c[3+d*3]);if(!oP&&!cP)continue;recs.push({date:C.add(w.start,d),marketName:mk,openPanel:oP||'---',jodi:j||'--',closePanel:cP||'---'})}}}return recs}
-function loadAll(){if(!fs.existsSync(HTML_DIR)){console.error('[ERROR] '+HTML_DIR+' not found');return{}}const files=fs.readdirSync(HTML_DIR).filter(x=>x.endsWith('.html')||x.endsWith('.htm')),all=[];for(const fi of files)all.push(...parseAll(path.join(HTML_DIR,fi)));const seen=new Set(),bm={};for(const r of all){const k=r.marketName+'|'+r.date;if(seen.has(k))continue;seen.add(k);if(!bm[r.marketName])bm[r.marketName]=[];bm[r.marketName].push(r)}for(const m of Object.keys(bm))bm[m].sort((a,b)=>C.ms(a.date)-C.ms(b.date));return bm}
-module.exports={CFG,P2F,J2F,A2P,ALL,MKTS,BOOT,DW,JTC,METRICS,SIGS,PAYOUT,LINETYPES,C,CUT_NUMBER,FULL_RED,HALF_RED,PURE_SP_FAMILY,PURE_DP_FAMILY,TP_FAMILY,digitRank,getCutNumber,getAnk,getJodi,getPanelType,getCyclePatti,getPanelFamily,getPureFamily,getJodiDetails,parseResult,LE,PatternLib,Profit,nD,pR,nP,nJ,parseAll,loadAll,ROOT,PARENT,HTML_DIR,OUT_DIR,BRAIN_FILE};
+function isResultPlaceholder(value){return !String(value||'').trim()||/^[\s*‐‑‒–—-]+$/.test(String(value))}
+function parseAllDetailed(fp){
+const $=cheerio.load(fs.readFileSync(fp,'utf8'));
+const h1=$('h1').first().text().trim(),marketName=h1?h1.replace(/\s*PANEL\s*CHART\s*/i,'').trim().toUpperCase():'UNKNOWN';
+const tables=$('table').toArray(),records=[],issues=[];
+for(let tableIndex=0;tableIndex<tables.length;tableIndex++){
+const rows=$(tables[tableIndex]).find('tr').toArray();
+let headerIndex=-1;
+for(let i=0;i<Math.min(8,rows.length);i++){
+const cells=$(rows[i]).find('td,th').map((_,x)=>$(x).text().trim()).get();
+if(cells[0]&&cells[0].toLowerCase()==='date'){headerIndex=i;break}
+}
+if(headerIndex<0)continue;
+for(let rowIndex=headerIndex+1;rowIndex<rows.length;rowIndex++){
+const cells=$(rows[rowIndex]).find('td').map((_,x)=>$(x).text().trim()).get();
+if(cells.length<4)continue;
+const sourceRecordId='table-'+(tableIndex+1)+'-row-'+(rowIndex+1);
+const range=pR(cells[0]);
+if(!range){issues.push({type:'invalid_date_range',sourceFile:path.basename(fp),sourceRecordId,value:cells[0]});continue}
+const dayCount=Math.floor((cells.length-1)/3);
+for(let offset=0;offset<dayCount;offset++){
+const rawOpen=cells[1+offset*3]||'',rawJodi=cells[2+offset*3]||'',rawClose=cells[3+offset*3]||'';
+const openPanel=nP(rawOpen),jodi=nJ(rawJodi),closePanel=nP(rawClose);
+if(!rawOpen&&!rawClose)continue;
+const date=C.add(range.start,offset),fieldIssues=[];
+if(!isResultPlaceholder(rawOpen)&&!openPanel)fieldIssues.push('invalid_open_panel');
+if(!isResultPlaceholder(rawJodi)&&!jodi)fieldIssues.push('invalid_jodi');
+if(!isResultPlaceholder(rawClose)&&!closePanel)fieldIssues.push('invalid_close_panel');
+if(!openPanel)fieldIssues.push('missing_open_panel');
+if(!jodi)fieldIssues.push('missing_jodi');
+if(!closePanel)fieldIssues.push('missing_close_panel');
+if(!openPanel&&!closePanel)fieldIssues.push('missing_panels');
+const invalidFields=fieldIssues.some(issue=>issue.startsWith('invalid_'));
+records.push({
+date,marketName,openPanel:openPanel||'---',jodi:jodi||'--',closePanel:closePanel||'---',
+openAnk:openPanel?C.ank(openPanel):null,closeAnk:closePanel?C.ank(closePanel):null,
+dayOfWeek:C.dow(date),sourceFile:path.basename(fp),sourceRecordId:sourceRecordId+'-day-'+offset,
+originalDateRange:cells[0],
+originalPosition:{openPanel:rawOpen,openPanelDigits:rawOpen.replace(/\D/g,''),jodi:rawJodi,closePanel:rawClose,closePanelDigits:rawClose.replace(/\D/g,'')},
+normalized:{openPanel:openPanel?C.sp(openPanel):null,closePanel:closePanel?C.sp(closePanel):null},
+validationStatus:invalidFields?'INVALID':(fieldIssues.length?'INCOMPLETE':'VALID'),validationIssues:fieldIssues
+});
+}
+}
+}
+return{marketName,records,issues};
+}
+function parseAll(fp){
+return parseAllDetailed(fp).records
+.filter(record=>record.openPanel!=='---'||record.closePanel!=='---')
+.map(({date,marketName,openPanel,jodi,closePanel})=>({date,marketName,openPanel,jodi,closePanel}));
+}
+function loadAllDetailed(){
+if(!fs.existsSync(HTML_DIR))throw new Error(HTML_DIR+' not found');
+const files=fs.readdirSync(HTML_DIR).filter(x=>/\.html?$/i.test(x)).sort(),records=[],fileErrors=[];
+const parseIssues=[];
+for(const file of files){try{const parsed=parseAllDetailed(path.join(HTML_DIR,file));records.push(...parsed.records);parseIssues.push(...parsed.issues)}catch(error){fileErrors.push({sourceFile:file,message:error.message})}}
+const duplicateKeys=new Set(),seen=new Set(),byMarket={},chronologicalErrors=[];
+for(const record of records){
+const key=record.marketName+'|'+record.date;
+if(seen.has(key)){duplicateKeys.add(key);record.validationIssues.push('duplicate_market_date');record.validationStatus='INVALID';continue}
+seen.add(key);
+if(!byMarket[record.marketName])byMarket[record.marketName]=[];
+byMarket[record.marketName].push(record);
+}
+for(const market of Object.keys(byMarket)){
+const rows=byMarket[market];
+for(let i=1;i<rows.length;i++)if(C.ms(rows[i].date)<C.ms(rows[i-1].date))chronologicalErrors.push({market,previous:rows[i-1].date,current:rows[i].date,sourceRecordId:rows[i].sourceRecordId});
+rows.sort((a,b)=>C.ms(a.date)-C.ms(b.date));
+}
+return{files,records,byMarket,duplicateKeys:[...duplicateKeys],chronologicalErrors,fileErrors,parseIssues};
+}
+function loadAll(){
+if(!fs.existsSync(HTML_DIR)){console.error('[ERROR] '+HTML_DIR+' not found');return{}}
+const files=fs.readdirSync(HTML_DIR).filter(file=>file.endsWith('.html')||file.endsWith('.htm')),all=[];
+for(const file of files)all.push(...parseAll(path.join(HTML_DIR,file)));
+const seen=new Set(),byMarket={};
+for(const record of all){
+const key=record.marketName+'|'+record.date;
+if(seen.has(key))continue;
+seen.add(key);
+if(!byMarket[record.marketName])byMarket[record.marketName]=[];
+byMarket[record.marketName].push(record);
+}
+for(const market of Object.keys(byMarket))byMarket[market].sort((a,b)=>C.ms(a.date)-C.ms(b.date));
+return byMarket;
+}
+module.exports={CFG,P2F,J2F,A2P,ALL,MKTS,BOOT,DW,JTC,METRICS,SIGS,PAYOUT,LINETYPES,C,CUT_NUMBER,FULL_RED,HALF_RED,PURE_SP_FAMILY,PURE_DP_FAMILY,TP_FAMILY,digitRank,getCutNumber,getAnk,getJodi,getPanelType,getCyclePatti,getPanelFamily,getPureFamily,getJodiDetails,parseResult,LE,PatternLib,Profit,nD,pR,nP,nJ,parseAll,parseAllDetailed,loadAll,loadAllDetailed,validDate,isResultPlaceholder,ROOT,PARENT,HTML_DIR,OUT_DIR,BRAIN_FILE};
