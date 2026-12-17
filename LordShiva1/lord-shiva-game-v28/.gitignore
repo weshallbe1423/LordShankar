@@ -1,0 +1,8 @@
+/output-v28/brain-knowledge-v29.json
+/output-v28/research-state-v29.json
+/output-v28/research-v29/*.json
+!/output-v28/research-v29/source-manifest-v29.json
+/output-v28/research-v29/*.md
+/output-v28/research-v29/source-backup/**
+!/output-v28/research-v29/source-backup/
+!/output-v28/research-v29/source-backup/**
