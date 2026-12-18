@@ -1,43 +1,43 @@
 {
-  "generated": "2026-12-15T09:12:47.680Z",
+  "generated": "2026-12-16T12:00:59.159Z",
   "markets": {
     "SRIDEVI": {
-      "predictFor": "15/12/2026",
+      "predictFor": "16/12/2026",
       "set": {
         "openPanel": {
           "values": [
-            "136",
-            "163"
+            "234",
+            "243"
           ],
           "confidence": {
-            "score": 53.5,
+            "score": 36.5,
             "level": "MED"
           }
         },
         "closePanel": {
           "values": [
-            "136",
+            "234",
             "579"
           ],
           "confidence": {
-            "score": 65.2,
-            "level": "HIGH"
+            "score": 41.1,
+            "level": "MED"
           }
         },
         "openAnk": {
           "values": [
-            0,
-            9
+            9,
+            0
           ],
           "confidence": {
-            "score": 30.7,
+            "score": 32.4,
             "level": "LOW"
           }
         },
         "closeAnk": {
           "values": [
-            0,
-            9
+            9,
+            4
           ],
           "confidence": {
             "score": 100,
@@ -46,8 +46,89 @@
         },
         "jodi": {
           "values": [
-            "98",
-            "81"
+            "92",
+            "47"
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "openCP": {
+          "values": [
+            "12",
+            "23"
+          ],
+          "confidence": {
+            "score": 30.4,
+            "level": "LOW"
+          }
+        },
+        "closeCP": {
+          "values": [
+            "12",
+            "23"
+          ],
+          "confidence": {
+            "score": 30.1,
+            "level": "LOW"
+          }
+        }
+      },
+      "risk": "HIGH",
+      "integrity": {
+        "ok": true,
+        "issues": []
+      },
+      "nbProbability": 0.6
+    },
+    "TIME BAZAR": {
+      "predictFor": "16/12/2026",
+      "set": {
+        "openPanel": {
+          "values": [
+            "488",
+            "848"
+          ],
+          "confidence": {
+            "score": 26.2,
+            "level": "LOW"
+          }
+        },
+        "closePanel": {
+          "values": [
+            "127",
+            "236"
+          ],
+          "confidence": {
+            "score": 34.7,
+            "level": "LOW"
+          }
+        },
+        "openAnk": {
+          "values": [
+            8,
+            0
+          ],
+          "confidence": {
+            "score": 38.5,
+            "level": "MED"
+          }
+        },
+        "closeAnk": {
+          "values": [
+            8,
+            0
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "jodi": {
+          "values": [
+            "85",
+            "14"
           ],
           "confidence": {
             "score": 100,
@@ -60,7 +141,416 @@
             "13"
           ],
           "confidence": {
-            "score": 28.3,
+            "score": 32.5,
+            "level": "LOW"
+          }
+        },
+        "closeCP": {
+          "values": [
+            "12",
+            "13"
+          ],
+          "confidence": {
+            "score": 35.9,
+            "level": "MED"
+          }
+        }
+      },
+      "risk": "HIGH",
+      "integrity": {
+        "ok": true,
+        "issues": []
+      },
+      "nbProbability": 4.5
+    },
+    "MUMBAI MORNING": {
+      "predictFor": "16/12/2026",
+      "set": {
+        "openPanel": {
+          "values": [
+            "124",
+            "142"
+          ],
+          "confidence": {
+            "score": 98.7,
+            "level": "HIGH"
+          }
+        },
+        "closePanel": {
+          "values": [
+            "124",
+            "128"
+          ],
+          "confidence": {
+            "score": 81,
+            "level": "HIGH"
+          }
+        },
+        "openAnk": {
+          "values": [
+            1,
+            2
+          ],
+          "confidence": {
+            "score": 58,
+            "level": "MED"
+          }
+        },
+        "closeAnk": {
+          "values": [
+            1,
+            2
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "jodi": {
+          "values": [
+            "21",
+            "56"
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "openCP": {
+          "values": [
+            "12",
+            "01"
+          ],
+          "confidence": {
+            "score": 73.9,
+            "level": "HIGH"
+          }
+        },
+        "closeCP": {
+          "values": [
+            "12",
+            "01"
+          ],
+          "confidence": {
+            "score": 65.5,
+            "level": "HIGH"
+          }
+        }
+      },
+      "risk": "HIGH",
+      "integrity": {
+        "ok": false,
+        "issues": [
+          "jodi_ank_mismatch"
+        ]
+      },
+      "nbProbability": 4.1
+    },
+    "RAJDHANI DAY": {
+      "predictFor": "16/12/2026",
+      "set": {
+        "openPanel": {
+          "values": [
+            "127",
+            "172"
+          ],
+          "confidence": {
+            "score": 43.5,
+            "level": "MED"
+          }
+        },
+        "closePanel": {
+          "values": [
+            "127",
+            "128"
+          ],
+          "confidence": {
+            "score": 35.4,
+            "level": "MED"
+          }
+        },
+        "openAnk": {
+          "values": [
+            5,
+            0
+          ],
+          "confidence": {
+            "score": 33.2,
+            "level": "LOW"
+          }
+        },
+        "closeAnk": {
+          "values": [
+            5,
+            0
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "jodi": {
+          "values": [
+            "52",
+            "16"
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "openCP": {
+          "values": [
+            "12",
+            "02"
+          ],
+          "confidence": {
+            "score": 28.4,
+            "level": "LOW"
+          }
+        },
+        "closeCP": {
+          "values": [
+            "12",
+            "11"
+          ],
+          "confidence": {
+            "score": 28.1,
+            "level": "LOW"
+          }
+        }
+      },
+      "risk": "HIGH",
+      "integrity": {
+        "ok": true,
+        "issues": []
+      },
+      "nbProbability": 0.6
+    },
+    "MILAN DAY": {
+      "predictFor": "16/12/2026",
+      "set": {
+        "openPanel": {
+          "values": [
+            "157",
+            "175"
+          ],
+          "confidence": {
+            "score": 43.9,
+            "level": "MED"
+          }
+        },
+        "closePanel": {
+          "values": [
+            "137",
+            "157"
+          ],
+          "confidence": {
+            "score": 25,
+            "level": "LOW"
+          }
+        },
+        "openAnk": {
+          "values": [
+            1,
+            7
+          ],
+          "confidence": {
+            "score": 41.9,
+            "level": "MED"
+          }
+        },
+        "closeAnk": {
+          "values": [
+            1,
+            7
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "jodi": {
+          "values": [
+            "79",
+            "10"
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "openCP": {
+          "values": [
+            "12",
+            "15"
+          ],
+          "confidence": {
+            "score": 28.5,
+            "level": "LOW"
+          }
+        },
+        "closeCP": {
+          "values": [
+            "12",
+            "15"
+          ],
+          "confidence": {
+            "score": 32.1,
+            "level": "LOW"
+          }
+        }
+      },
+      "risk": "HIGH",
+      "integrity": {
+        "ok": false,
+        "issues": [
+          "jodi_ank_mismatch"
+        ]
+      },
+      "nbProbability": 0.6
+    },
+    "KALYAN": {
+      "predictFor": "16/12/2026",
+      "set": {
+        "openPanel": {
+          "values": [
+            "368",
+            "386"
+          ],
+          "confidence": {
+            "score": 30.3,
+            "level": "LOW"
+          }
+        },
+        "closePanel": {
+          "values": [
+            "368",
+            "379"
+          ],
+          "confidence": {
+            "score": 25.1,
+            "level": "LOW"
+          }
+        },
+        "openAnk": {
+          "values": [
+            5,
+            9
+          ],
+          "confidence": {
+            "score": 42.2,
+            "level": "MED"
+          }
+        },
+        "closeAnk": {
+          "values": [
+            5,
+            9
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "jodi": {
+          "values": [
+            "50",
+            "21"
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "openCP": {
+          "values": [
+            "12",
+            "24"
+          ],
+          "confidence": {
+            "score": 18.2,
+            "level": "LOW"
+          }
+        },
+        "closeCP": {
+          "values": [
+            "12",
+            "24"
+          ],
+          "confidence": {
+            "score": 18.1,
+            "level": "LOW"
+          }
+        }
+      },
+      "risk": "HIGH",
+      "integrity": {
+        "ok": true,
+        "issues": []
+      },
+      "nbProbability": 0.6
+    },
+    "SRIDEVI NIGHT": {
+      "predictFor": "16/12/2026",
+      "set": {
+        "openPanel": {
+          "values": [
+            "457",
+            "475"
+          ],
+          "confidence": {
+            "score": 29.5,
+            "level": "LOW"
+          }
+        },
+        "closePanel": {
+          "values": [
+            "127",
+            "123"
+          ],
+          "confidence": {
+            "score": 24.8,
+            "level": "LOW"
+          }
+        },
+        "openAnk": {
+          "values": [
+            8,
+            6
+          ],
+          "confidence": {
+            "score": 32.9,
+            "level": "LOW"
+          }
+        },
+        "closeAnk": {
+          "values": [
+            8,
+            6
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "jodi": {
+          "values": [
+            "84",
+            "33"
+          ],
+          "confidence": {
+            "score": 100,
+            "level": "HIGH"
+          }
+        },
+        "openCP": {
+          "values": [
+            "12",
+            "13"
+          ],
+          "confidence": {
+            "score": 28.4,
             "level": "LOW"
           }
         },
@@ -77,144 +567,58 @@
       },
       "risk": "HIGH",
       "integrity": {
-        "ok": false,
-        "issues": [
-          "jodi_ank_mismatch"
-        ]
+        "ok": true,
+        "issues": []
       },
-      "nbProbability": 0.5
+      "nbProbability": 0.6
     },
-    "TIME BAZAR": {
-      "predictFor": "15/12/2026",
+    "MILAN NIGHT": {
+      "predictFor": "16/12/2026",
       "set": {
         "openPanel": {
           "values": [
-            "018",
-            "563"
-          ],
-          "confidence": {
-            "score": 26.2,
-            "level": "LOW"
-          }
-        },
-        "closePanel": {
-          "values": [
-            "236",
-            "130"
-          ],
-          "confidence": {
-            "score": 25.4,
-            "level": "LOW"
-          }
-        },
-        "openAnk": {
-          "values": [
-            1,
-            4
-          ],
-          "confidence": {
-            "score": 38,
-            "level": "MED"
-          }
-        },
-        "closeAnk": {
-          "values": [
-            1,
-            4
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "jodi": {
-          "values": [
-            "46",
-            "11"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "openCP": {
-          "values": [
-            "01",
-            "12"
-          ],
-          "confidence": {
-            "score": 33.9,
-            "level": "LOW"
-          }
-        },
-        "closeCP": {
-          "values": [
-            "01",
-            "12"
+            "138",
+            "183"
           ],
           "confidence": {
             "score": 24.3,
-            "level": "LOW"
-          }
-        }
-      },
-      "risk": "HIGH",
-      "integrity": {
-        "ok": false,
-        "issues": [
-          "openPanel:invalid",
-          "jodi_ank_mismatch"
-        ]
-      },
-      "nbProbability": 5.3
-    },
-    "MUMBAI MORNING": {
-      "predictFor": "15/12/2026",
-      "set": {
-        "openPanel": {
-          "values": [
-            "033",
-            "588"
-          ],
-          "confidence": {
-            "score": 29.9,
             "level": "LOW"
           }
         },
         "closePanel": {
           "values": [
             "124",
-            "128"
+            "568"
           ],
           "confidence": {
-            "score": 60,
+            "score": 35.4,
             "level": "MED"
           }
         },
         "openAnk": {
           "values": [
-            7,
-            1
+            2,
+            0
           ],
           "confidence": {
-            "score": 29.6,
+            "score": 29,
             "level": "LOW"
           }
         },
         "closeAnk": {
           "values": [
-            7,
-            1
+            8,
+            2
           ],
           "confidence": {
-            "score": 100,
+            "score": 87.7,
             "level": "HIGH"
           }
         },
         "jodi": {
           "values": [
-            "70",
-            "17"
+            "02",
+            "60"
           ],
           "confidence": {
             "score": 100,
@@ -224,20 +628,20 @@
         "openCP": {
           "values": [
             "12",
-            "03"
+            "13"
           ],
           "confidence": {
-            "score": 37.1,
+            "score": 36.6,
             "level": "MED"
           }
         },
         "closeCP": {
           "values": [
             "12",
-            "03"
+            "13"
           ],
           "confidence": {
-            "score": 37.1,
+            "score": 36,
             "level": "MED"
           }
         }
@@ -246,213 +650,48 @@
       "integrity": {
         "ok": false,
         "issues": [
-          "openPanel:invalid"
+          "jodi_ank_mismatch"
         ]
       },
-      "nbProbability": 5.2
+      "nbProbability": 4.5
     },
-    "RAJDHANI DAY": {
-      "predictFor": "15/12/2026",
+    "RAJDHANI NIGHT": {
+      "predictFor": "16/12/2026",
       "set": {
         "openPanel": {
           "values": [
-            "024",
-            "579"
+            "069",
+            "514"
           ],
           "confidence": {
-            "score": 23.9,
+            "score": 30.1,
             "level": "LOW"
           }
         },
         "closePanel": {
           "values": [
-            "127",
-            "158"
+            "069",
+            "124"
           ],
           "confidence": {
-            "score": 36.7,
-            "level": "MED"
+            "score": 25.3,
+            "level": "LOW"
           }
         },
         "openAnk": {
           "values": [
-            6,
-            4
-          ],
-          "confidence": {
-            "score": 33.5,
-            "level": "LOW"
-          }
-        },
-        "closeAnk": {
-          "values": [
-            4,
-            6
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "jodi": {
-          "values": [
-            "17",
-            "44"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "openCP": {
-          "values": [
-            "12",
-            "02"
+            7,
+            0
           ],
           "confidence": {
             "score": 32.4,
             "level": "LOW"
           }
         },
-        "closeCP": {
-          "values": [
-            "12",
-            "02"
-          ],
-          "confidence": {
-            "score": 32.3,
-            "level": "LOW"
-          }
-        }
-      },
-      "risk": "HIGH",
-      "integrity": {
-        "ok": false,
-        "issues": [
-          "openPanel:invalid",
-          "jodi_ank_mismatch"
-        ]
-      },
-      "nbProbability": 5.2
-    },
-    "MILAN DAY": {
-      "predictFor": "15/12/2026",
-      "set": {
-        "openPanel": {
-          "values": [
-            "137",
-            "173"
-          ],
-          "confidence": {
-            "score": 45,
-            "level": "MED"
-          }
-        },
-        "closePanel": {
-          "values": [
-            "137",
-            "157"
-          ],
-          "confidence": {
-            "score": 36.3,
-            "level": "MED"
-          }
-        },
-        "openAnk": {
-          "values": [
-            3,
-            1
-          ],
-          "confidence": {
-            "score": 38,
-            "level": "MED"
-          }
-        },
         "closeAnk": {
           "values": [
-            3,
-            1
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "jodi": {
-          "values": [
-            "30",
-            "27"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "openCP": {
-          "values": [
-            "12",
-            "13"
-          ],
-          "confidence": {
-            "score": 30.6,
-            "level": "LOW"
-          }
-        },
-        "closeCP": {
-          "values": [
-            "12",
-            "13"
-          ],
-          "confidence": {
-            "score": 30.3,
-            "level": "LOW"
-          }
-        }
-      },
-      "risk": "HIGH",
-      "integrity": {
-        "ok": true,
-        "issues": []
-      },
-      "nbProbability": 0.6
-    },
-    "KALYAN": {
-      "predictFor": "15/12/2026",
-      "set": {
-        "openPanel": {
-          "values": [
-            "136",
-            "163"
-          ],
-          "confidence": {
-            "score": 70.6,
-            "level": "HIGH"
-          }
-        },
-        "closePanel": {
-          "values": [
-            "126",
-            "368"
-          ],
-          "confidence": {
-            "score": 35.2,
-            "level": "MED"
-          }
-        },
-        "openAnk": {
-          "values": [
-            9,
-            6
-          ],
-          "confidence": {
-            "score": 29.1,
-            "level": "LOW"
-          }
-        },
-        "closeAnk": {
-          "values": [
-            9,
-            6
+            7,
+            0
           ],
           "confidence": {
             "score": 100,
@@ -462,7 +701,7 @@
         "jodi": {
           "values": [
             "62",
-            "97"
+            "11"
           ],
           "confidence": {
             "score": 100,
@@ -471,11 +710,11 @@
         },
         "openCP": {
           "values": [
-            "13",
-            "12"
+            "12",
+            "13"
           ],
           "confidence": {
-            "score": 21.1,
+            "score": 28.5,
             "level": "LOW"
           }
         },
@@ -485,256 +724,7 @@
             "13"
           ],
           "confidence": {
-            "score": 30.3,
-            "level": "LOW"
-          }
-        }
-      },
-      "risk": "HIGH",
-      "integrity": {
-        "ok": false,
-        "issues": [
-          "jodi_ank_mismatch"
-        ]
-      },
-      "nbProbability": 5.2
-    },
-    "SRIDEVI NIGHT": {
-      "predictFor": "15/12/2026",
-      "set": {
-        "openPanel": {
-          "values": [
-            "059",
-            "127"
-          ],
-          "confidence": {
-            "score": 25.7,
-            "level": "LOW"
-          }
-        },
-        "closePanel": {
-          "values": [
-            "127",
-            "113"
-          ],
-          "confidence": {
-            "score": 48.3,
-            "level": "MED"
-          }
-        },
-        "openAnk": {
-          "values": [
-            0,
-            4
-          ],
-          "confidence": {
-            "score": 36.3,
-            "level": "MED"
-          }
-        },
-        "closeAnk": {
-          "values": [
-            0,
-            1
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "jodi": {
-          "values": [
-            "01",
-            "44"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "openCP": {
-          "values": [
-            "12",
-            "05"
-          ],
-          "confidence": {
-            "score": 32.3,
-            "level": "LOW"
-          }
-        },
-        "closeCP": {
-          "values": [
-            "12",
-            "01"
-          ],
-          "confidence": {
-            "score": 32.1,
-            "level": "LOW"
-          }
-        }
-      },
-      "risk": "HIGH",
-      "integrity": {
-        "ok": false,
-        "issues": [
-          "openPanel:invalid"
-        ]
-      },
-      "nbProbability": 5.2
-    },
-    "MILAN NIGHT": {
-      "predictFor": "15/12/2026",
-      "set": {
-        "openPanel": {
-          "values": [
-            "358",
-            "385"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "closePanel": {
-          "values": [
-            "129",
-            "568"
-          ],
-          "confidence": {
-            "score": 46.8,
-            "level": "MED"
-          }
-        },
-        "openAnk": {
-          "values": [
-            6,
-            2
-          ],
-          "confidence": {
-            "score": 33.1,
-            "level": "LOW"
-          }
-        },
-        "closeAnk": {
-          "values": [
-            2,
-            9
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "jodi": {
-          "values": [
-            "93",
-            "84"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "openCP": {
-          "values": [
-            "12",
-            "35"
-          ],
-          "confidence": {
-            "score": 44.8,
-            "level": "MED"
-          }
-        },
-        "closeCP": {
-          "values": [
-            "12",
-            "56"
-          ],
-          "confidence": {
-            "score": 44.1,
-            "level": "MED"
-          }
-        }
-      },
-      "risk": "HIGH",
-      "integrity": {
-        "ok": false,
-        "issues": [
-          "jodi_ank_mismatch"
-        ]
-      },
-      "nbProbability": 5.2
-    },
-    "RAJDHANI NIGHT": {
-      "predictFor": "15/12/2026",
-      "set": {
-        "openPanel": {
-          "values": [
-            "069",
-            "514"
-          ],
-          "confidence": {
-            "score": 45.5,
-            "level": "MED"
-          }
-        },
-        "closePanel": {
-          "values": [
-            "069",
-            "124"
-          ],
-          "confidence": {
-            "score": 37.4,
-            "level": "MED"
-          }
-        },
-        "openAnk": {
-          "values": [
-            0,
-            5
-          ],
-          "confidence": {
-            "score": 30.5,
-            "level": "LOW"
-          }
-        },
-        "closeAnk": {
-          "values": [
-            0,
-            7
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "jodi": {
-          "values": [
-            "68",
-            "36"
-          ],
-          "confidence": {
-            "score": 100,
-            "level": "HIGH"
-          }
-        },
-        "openCP": {
-          "values": [
-            "12",
-            "06"
-          ],
-          "confidence": {
-            "score": 30.6,
-            "level": "LOW"
-          }
-        },
-        "closeCP": {
-          "values": [
-            "12",
-            "13"
-          ],
-          "confidence": {
-            "score": 30.2,
+            "score": 28.1,
             "level": "LOW"
           }
         }
@@ -750,42 +740,42 @@
       "nbProbability": 0.6
     },
     "MAIN BAZAR": {
-      "predictFor": "12/12/2026",
+      "predictFor": "16/12/2026",
       "set": {
         "openPanel": {
           "values": [
-            "129",
-            "192"
+            "016",
+            "561"
           ],
           "confidence": {
-            "score": 100,
-            "level": "HIGH"
+            "score": 30.5,
+            "level": "LOW"
           }
         },
         "closePanel": {
           "values": [
-            "129",
-            "016"
+            "016",
+            "130"
           ],
           "confidence": {
-            "score": 46.5,
-            "level": "MED"
+            "score": 25.2,
+            "level": "LOW"
           }
         },
         "openAnk": {
           "values": [
-            2,
-            8
+            6,
+            2
           ],
           "confidence": {
-            "score": 37.9,
+            "score": 40.9,
             "level": "MED"
           }
         },
         "closeAnk": {
           "values": [
-            2,
-            8
+            6,
+            3
           ],
           "confidence": {
             "score": 100,
@@ -794,8 +784,8 @@
         },
         "jodi": {
           "values": [
-            "21",
-            "26"
+            "68",
+            "32"
           ],
           "confidence": {
             "score": 100,
@@ -808,25 +798,27 @@
             "01"
           ],
           "confidence": {
-            "score": 24.4,
+            "score": 24.3,
             "level": "LOW"
           }
         },
         "closeCP": {
           "values": [
-            "12",
-            "49"
+            "01",
+            "12"
           ],
           "confidence": {
-            "score": 28.1,
+            "score": 24.2,
             "level": "LOW"
           }
         }
       },
       "risk": "HIGH",
       "integrity": {
-        "ok": true,
-        "issues": []
+        "ok": false,
+        "issues": [
+          "openPanel:invalid"
+        ]
       },
       "nbProbability": 0.6
     }
